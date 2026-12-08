@@ -64,7 +64,8 @@ class TemplateController extends Controller
             ->when($type, fn ($q) => $q->where('type', $type))
             ->when($search !== '', fn ($q) => $q->where('name', 'like', "%{$search}%"))
             ->latest('updated_at')
-            ->get()
+            // Never the payload: MySQL cannot sort rows carrying large JSON ("Out of sort memory").
+            ->get(['id', 'name', 'description', 'type', 'category', 'updated_at'])
             ->map(fn (BuilderTemplate $template) => $this->summary($template));
 
         $builtIn = array_reverse($this->builtInPages());

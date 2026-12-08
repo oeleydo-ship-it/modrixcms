@@ -13,6 +13,7 @@ use App\Models\User;
 use App\PageBuilder\PageBuilder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
@@ -232,6 +233,24 @@ class VisualBuilderTest extends TestCase
         $this->postJson('/api/v1/templates', ['name' => 'Whole page', 'type' => 'page', 'page_id' => $page->id])->assertCreated();
         $this->deleteJson("/api/v1/templates/{$saved['id']}")->assertNoContent();
         $this->assertSame(1, BuilderTemplate::query()->count());
+    }
+
+    public function test_the_templates_list_does_not_sort_payloads_so_mysql_cannot_run_out_of_sort_memory(): void
+    {
+        $queries = [];
+        DB::listen(function ($query) use (&$queries): void {
+            $queries[] = str_replace('`', '"', $query->sql);
+        });
+
+        $this->actingAs($this->admin())->getJson('/api/v1/templates')->assertOk();
+
+        $sorted = array_values(array_filter($queries, fn (string $sql): bool => str_contains($sql, 'from "builder_templates"') && str_contains($sql, 'order by')));
+
+        $this->assertNotEmpty($sorted);
+        foreach ($sorted as $sql) {
+            $this->assertStringNotContainsString('*', $sql);
+            $this->assertStringNotContainsString('"payload"', $sql);
+        }
     }
 
     public function test_media_library_uploads_lists_and_deletes(): void

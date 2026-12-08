@@ -40,7 +40,7 @@ class ThemeDemoImportTest extends TestCase
             ->assertRedirect(route('admin.themes.index'))
             ->assertSessionHas('status', fn ($status) => str_contains($status, '5 new and 0 updated pages'));
 
-        $pages = Page::query()->regular()->where('theme', 'modrix/pebblewood')->orderBy('menu_order')->get();
+        $pages = Page::query()->regular()->where('theme', 'modrix/pebblewood')->get()->sortBy('menu_order')->values();
         $this->assertSame(['home', 'about', 'programs', 'news', 'contact'], $pages->pluck('slug')->all());
         $this->assertTrue($pages->every(fn (Page $page) => $page->is_published && $page->published_document !== null && $page->show_in_menu));
         $this->assertTrue($pages->first()->is_home);
@@ -112,7 +112,7 @@ class ThemeDemoImportTest extends TestCase
         $this->post(route('admin.themes.demo', ['modrix', 'nexus-ai']), ['set_home' => true])
             ->assertSessionHas('status', fn ($status) => str_contains($status, '5 new and 0 updated pages'));
 
-        $pages = Page::query()->regular()->where('theme', 'modrix/nexus-ai')->orderBy('menu_order')->get();
+        $pages = Page::query()->regular()->where('theme', 'modrix/nexus-ai')->get()->sortBy('menu_order')->values();
         $this->assertSame(['home', 'about', 'services', 'faqs', 'blogs'], $pages->pluck('slug')->all());
         $this->assertTrue($pages->first()->is_home);
         $this->assertSame(2, Page::query()->whereNotNull('role')->where('theme', 'modrix/nexus-ai')->whereNotNull('published_document')->count());

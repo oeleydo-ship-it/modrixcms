@@ -60,7 +60,7 @@ class LumikinThemeTest extends TestCase
         $this->post(route('admin.themes.demo', ['modrix', 'lumikin']), ['set_home' => true])
             ->assertSessionHas('status', fn ($status) => str_contains($status, '6 new and 0 updated pages'));
 
-        $pages = Page::query()->regular()->where('theme', 'modrix/lumikin')->orderBy('menu_order')->get();
+        $pages = Page::query()->regular()->where('theme', 'modrix/lumikin')->get()->sortBy('menu_order')->values();
         $this->assertSame(['home', 'about', 'programs', 'fees', 'stories', 'contact'], $pages->pluck('slug')->all());
         $this->assertTrue($pages->first()->is_home);
         $this->assertSame(2, Page::query()->whereNotNull('role')->where('theme', 'modrix/lumikin')->whereNotNull('published_document')->count());

@@ -111,8 +111,9 @@ class PageManagementTest extends TestCase
                 ->where('pages.data.0.block_count', 1));
 
         // MySQL sorts the selected columns in a small buffer, so the sorted query must not select the big JSON columns.
+        // MySQL quotes names with backticks and SQLite with double quotes.
         $sorted = array_values(array_filter(
-            $queries,
+            str_replace('`', '"', $queries),
             fn (string $sql): bool => str_contains($sql, 'from "pages"') && str_contains($sql, 'order by') && str_contains($sql, '"title"'),
         ));
 
