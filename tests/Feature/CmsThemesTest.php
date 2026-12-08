@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 use App\Models\Extension;
 use App\Support\Settings;
+use ErrorException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\File;
 use Tests\Concerns\InteractsWithCms;
@@ -171,17 +172,32 @@ class CmsThemesTest extends TestCase
         $this->assertStringContainsString('/* changed */', File::get($published));
     }
 
-    public function test_activating_explains_when_theme_files_cannot_be_published(): void
+    public function test_a_theme_activates_when_the_public_folder_cannot_be_written(): void
     {
         $this->confirmedAdmin();
 
-        // A file where the theme's folder should go makes the copy fail, like a folder the web user cannot write to.
-        File::ensureDirectoryExists(config('cms.public_path').'/themes/modrix');
-        File::put(config('cms.public_path').'/themes/modrix/minimal', 'in the way');
+        // A file where a folder should go makes every write fail, like a read-only public folder.
+        File::ensureDirectoryExists(config('cms.public_path'));
+        File::put(config('cms.public_path').'/themes', 'in the way');
+
+        $this->post(route('admin.themes.activate', ['modrix', 'minimal']), ['trust' => 1])->assertSessionHasNoErrors();
+
+        $this->assertSame('modrix/minimal', app(Settings::class)->get('active_theme'));
+        $this->get('/extensions/themes/modrix/minimal/theme.css')->assertOk();
+    }
+
+    public function test_activating_explains_when_an_old_published_copy_cannot_be_replaced(): void
+    {
+        $this->confirmedAdmin();
+        File::ensureDirectoryExists(config('cms.public_path').'/themes/modrix/minimal');
+        File::put(config('cms.public_path').'/themes/modrix/minimal/theme.css', 'old');
+
+        File::partialMock()->shouldReceive('deleteDirectory')->andReturn(false);
+        File::shouldReceive('copyDirectory')->andThrow(new ErrorException('copy(): Permission denied'));
 
         $this->post(route('admin.themes.activate', ['modrix', 'minimal']), ['trust' => 1])->assertRedirect();
 
-        $this->assertSessionErrorContains('theme', 'could not write');
+        $this->assertSessionErrorContains('theme', 'could not replace');
         $this->assertSame('modrix/default', app(Settings::class)->get('active_theme'));
     }
 

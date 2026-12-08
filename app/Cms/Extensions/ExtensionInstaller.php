@@ -355,6 +355,8 @@ class ExtensionInstaller
     /**
      * Copies the package's public/ folder to public/extensions/… (PHP files are refused at upload).
      * An up-to-date copy is left alone: the web user often may not write over what a deploy published.
+     * The copy is only a shortcut: without one, ExtensionAssetController serves the package's files,
+     * so a read-only public folder is not an error. A leftover old copy that stays in the way is.
      *
      * @throws InvalidPackage
      */
@@ -381,7 +383,14 @@ class ExtensionInstaller
         } catch (Throwable $e) {
             report($e);
 
-            throw new InvalidPackage("The server could not write the files of {$package->displayName()} to {$target}. Give the web server user write access to that folder, or run \"php artisan cms:sync\" on the server.");
+            // Removes a half-written copy, so that the web server does not serve it.
+            File::deleteDirectory($target);
+
+            if (! is_dir($target) || File::allFiles($target, true) === []) {
+                return;
+            }
+
+            throw new InvalidPackage("The server could not replace the old files of {$package->displayName()} in {$target}. Give the web server user write access to that folder, or run \"php artisan cms:sync\" on the server.");
         }
     }
 
