@@ -352,7 +352,12 @@ class ExtensionInstaller
         return $count;
     }
 
-    /** Copies the package's public/ folder to public/extensions/… (PHP files are refused at upload). */
+    /**
+     * Copies the package's public/ folder to public/extensions/… (PHP files are refused at upload).
+     * An up-to-date copy is left alone: the web user often may not write over what a deploy published.
+     *
+     * @throws InvalidPackage
+     */
     private function publishAssets(?Package $package): void
     {
         if ($package === null) {
@@ -362,12 +367,36 @@ class ExtensionInstaller
         $source = $package->path.DIRECTORY_SEPARATOR.'public';
         $target = $this->registry->publicPathFor($package->type, $package->name);
 
-        File::deleteDirectory($target);
-
-        if (is_dir($source)) {
-            File::ensureDirectoryExists(dirname($target));
-            File::copyDirectory($source, $target);
+        if (is_dir($source) && is_dir($target) && $this->fileHashes($source) === $this->fileHashes($target)) {
+            return;
         }
+
+        try {
+            File::deleteDirectory($target);
+
+            if (is_dir($source)) {
+                File::ensureDirectoryExists(dirname($target));
+                File::copyDirectory($source, $target);
+            }
+        } catch (Throwable $e) {
+            report($e);
+
+            throw new InvalidPackage("The server could not write the files of {$package->displayName()} to {$target}. Give the web server user write access to that folder, or run \"php artisan cms:sync\" on the server.");
+        }
+    }
+
+    /** @return array<string, string> relative path → content hash */
+    private function fileHashes(string $directory): array
+    {
+        $hashes = [];
+
+        foreach (File::allFiles($directory, true) as $file) {
+            $hashes[$file->getRelativePathname()] = hash_file('xxh128', $file->getPathname());
+        }
+
+        ksort($hashes);
+
+        return $hashes;
     }
 
     private function remove(string $type, string $name): void

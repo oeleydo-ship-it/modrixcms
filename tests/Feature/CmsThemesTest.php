@@ -150,6 +150,41 @@ class CmsThemesTest extends TestCase
         $this->get('/')->assertOk()->assertDontSee('minimal/theme.js', false);
     }
 
+    public function test_activating_does_not_rewrite_assets_the_deploy_already_published(): void
+    {
+        $this->confirmedAdmin();
+        $this->artisan('cms:sync')->assertSuccessful();
+
+        // On many servers the web user may not write over what the deploy user published.
+        $published = config('cms.public_path').'/themes/modrix/minimal/theme.css';
+        touch($published, 1_000_000);
+
+        $this->post(route('admin.themes.activate', ['modrix', 'minimal']), ['trust' => 1])->assertSessionHasNoErrors();
+
+        clearstatcache();
+        $this->assertSame(1_000_000, filemtime($published));
+
+        // A theme file that did change is published again.
+        File::append(config('cms.path').'/themes/modrix/minimal/public/theme.css', '/* changed */');
+        $this->post(route('admin.themes.activate', ['modrix', 'minimal']), ['trust' => 1])->assertSessionHasNoErrors();
+
+        $this->assertStringContainsString('/* changed */', File::get($published));
+    }
+
+    public function test_activating_explains_when_theme_files_cannot_be_published(): void
+    {
+        $this->confirmedAdmin();
+
+        // A file where the theme's folder should go makes the copy fail, like a folder the web user cannot write to.
+        File::ensureDirectoryExists(config('cms.public_path').'/themes/modrix');
+        File::put(config('cms.public_path').'/themes/modrix/minimal', 'in the way');
+
+        $this->post(route('admin.themes.activate', ['modrix', 'minimal']), ['trust' => 1])->assertRedirect();
+
+        $this->assertSessionErrorContains('theme', 'could not write');
+        $this->assertSame('modrix/default', app(Settings::class)->get('active_theme'));
+    }
+
     public function test_safe_mode_uses_the_default_theme(): void
     {
         $this->confirmedAdmin();
