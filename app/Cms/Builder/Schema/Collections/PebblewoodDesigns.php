@@ -235,10 +235,10 @@ final class PebblewoodDesigns
 
         $nav = $this->row([
             [
-                ...$this->column(3, [
+                ...$this->column(2, [
                     $this->logo(light: $overPhoto),
                 ], ['justifyContent' => $this->responsive('center')]),
-                'span' => ['desktop' => 3, 'tablet' => 4, 'mobile' => 8],
+                'span' => ['desktop' => 2, 'tablet' => 4, 'mobile' => 8],
             ],
             [
                 ...$this->column(5, [
@@ -272,16 +272,17 @@ final class PebblewoodDesigns
                         'fontSize' => $this->responsive('14px'),
                         'lineHeight' => $this->responsive('1.5'),
                         'margin' => $this->responsive('0'),
+                        'custom' => ['white-space' => 'nowrap'],
                     ]),
                 ], ['justifyContent' => $this->responsive('center')]),
                 'span' => ['desktop' => 2, 'tablet' => 6, 'mobile' => 12],
                 'visibility' => ['desktop' => true, 'tablet' => false, 'mobile' => false],
             ],
             [
-                ...$this->column(2, [
+                ...$this->column(3, [
                     $this->pill('Book a visit', '/contact', $overPhoto ? 'cream' : 'ink', 'calendar-check'),
                 ], ['justifyContent' => $this->responsive('center'), 'alignItems' => $this->responsive('flex-end')]),
-                'span' => ['desktop' => 2, 'tablet' => 6, 'mobile' => 12],
+                'span' => ['desktop' => 3, 'tablet' => 6, 'mobile' => 12],
                 'visibility' => ['desktop' => true, 'tablet' => false, 'mobile' => false],
             ],
         ], [

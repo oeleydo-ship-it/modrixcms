@@ -63,7 +63,7 @@ import {
     Baby,
     type LucideIcon,
 } from 'lucide-react';
-import { useEffect, useRef, useState, type CSSProperties } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react';
 import { bool, list, num, oneOf, optionalStr, record, recordList, safeHref, str } from '../props';
 import { resolveButtonAction, scrollToTarget, useFunnel } from '../funnel';
 import { CanvasAddButton, EditableText, Placeholder, stack, withItem, type BlockComponentProps } from './shared';
@@ -772,7 +772,71 @@ export function NavigationBlock({ block, mode, onPropsChange }: BlockComponentPr
     const behaviour = oneOf(block.props, 'mobileBehaviour', ['drawer', 'stack', 'hide', 'inline'] as const, 'drawer');
     const [open, setOpen] = useState(false);
     const navRef = useRef<HTMLElement>(null);
+    const listRef = useRef<HTMLUListElement>(null);
     const scope = `[data-fnl-nav="${block.id.replace(/[^A-Za-z0-9]/g, '')}"]`;
+
+    // A header row has room for only so many links: those that do not fit on one line move into a "More" menu.
+    const collapsible = orientation === 'horizontal' && mode !== 'editable';
+    const [fitting, setFitting] = useState(items.length);
+    const [, setMeasurements] = useState(0);
+    const visibleItems = collapsible ? items.slice(0, Math.max(1, Math.min(fitting, items.length))) : items;
+    const overflowItems = collapsible ? items.slice(visibleItems.length) : [];
+    const horizontal = orientation === 'horizontal';
+
+    // After every render until the links fit: drop the last one that wraps onto a second line.
+    useLayoutEffect(() => {
+        const list = listRef.current;
+        if (!collapsible || !list) {
+            return;
+        }
+
+        // On a phone the links live in the drawer, one under the other.
+        if (!window.matchMedia('(min-width: 641px)').matches || list.closest('[data-fnl-breakpoint="mobile"]')) {
+            if (fitting !== items.length) {
+                setFitting(items.length);
+            }
+            return;
+        }
+
+        const cells = Array.from(list.children) as HTMLElement[];
+        const firstLine = cells[0]?.offsetTop ?? 0;
+
+        if (cells.some((cell) => cell.offsetTop > firstLine + 2) && fitting > 1) {
+            setFitting(Math.min(fitting, items.length) - 1);
+        }
+    });
+
+    // Measure again when the room changes (window size, a late-loading font) or the links do.
+    useEffect(() => {
+        const column = navRef.current?.parentElement;
+        if (!collapsible || !column) {
+            return;
+        }
+
+        let width = column.getBoundingClientRect().width;
+        // Starting over from "all links shown" must render again even when that is already the state.
+        const measureAgain = (): void => {
+            setFitting(items.length);
+            setMeasurements((count) => count + 1);
+        };
+        const observer = typeof ResizeObserver === 'undefined' ? null : new ResizeObserver(() => {
+            const next = column.getBoundingClientRect().width;
+            if (Math.abs(next - width) > 0.5) {
+                width = next;
+                measureAgain();
+            }
+        });
+
+        observer?.observe(column);
+        window.addEventListener('resize', measureAgain);
+        void document.fonts?.ready.then(measureAgain);
+        measureAgain();
+
+        return () => {
+            observer?.disconnect();
+            window.removeEventListener('resize', measureAgain);
+        };
+    }, [collapsible, items.length]);
 
     const closeDetails = (except?: HTMLDetailsElement): void => {
         navRef.current?.querySelectorAll<HTMLDetailsElement>('details.fnl-nav-details[open]').forEach((details) => {
@@ -873,6 +937,7 @@ export function NavigationBlock({ block, mode, onPropsChange }: BlockComponentPr
                 )}
             </button>
             <ul
+                ref={listRef}
                 style={{
                     display: 'flex',
                     flexDirection: orientation === 'vertical' ? 'column' : 'row',
@@ -885,7 +950,7 @@ export function NavigationBlock({ block, mode, onPropsChange }: BlockComponentPr
                     padding: 0,
                 }}
             >
-                {items.map((item, index) => {
+                {visibleItems.map((item, index) => {
                     const label = typeof item['label'] === 'string' ? item['label'] : 'Link';
                     if (mode === 'editable' && onPropsChange) {
                         return (
@@ -903,7 +968,7 @@ export function NavigationBlock({ block, mode, onPropsChange }: BlockComponentPr
                       const submenu = recordList(item, 'children');
                       if (submenu.length > 0) {
                           return (
-                              <li key={`${label}-${index}`} className="fnl-nav-item-has-dropdown" style={{ position: 'relative' }}>
+                              <li key={`${label}-${index}`} className="fnl-nav-item-has-dropdown" style={{ position: 'relative', whiteSpace: horizontal ? 'nowrap' : undefined }}>
                                   <details
                                       className="fnl-nav-details"
                                       onToggle={(event) => {
@@ -989,7 +1054,7 @@ export function NavigationBlock({ block, mode, onPropsChange }: BlockComponentPr
                           );
                       }
                       return (
-                          <li key={`${label}-${index}`}>
+                          <li key={`${label}-${index}`} style={{ whiteSpace: horizontal ? 'nowrap' : undefined }}>
                             <a
                                 href={safeHref(item['url']) ?? '#'}
                                 onClick={() => {
@@ -1003,6 +1068,65 @@ export function NavigationBlock({ block, mode, onPropsChange }: BlockComponentPr
                         </li>
                     );
                 })}
+                {overflowItems.length > 0 && (
+                    <li className="fnl-nav-item-has-dropdown fnl-nav-more" style={{ position: 'relative', whiteSpace: 'nowrap' }}>
+                        <details
+                            className="fnl-nav-details"
+                            onToggle={(event) => {
+                                if (event.currentTarget.open) {
+                                    closeDetails(event.currentTarget);
+                                }
+                            }}
+                        >
+                            <summary className="fnl-nav-summary" style={{ cursor: 'pointer', listStyle: 'none', whiteSpace: 'nowrap' }}>More <span className="fnl-nav-caret" aria-hidden style={{ fontSize: '.7em' }}>▾</span></summary>
+                            <div
+                                className="fnl-nav-dropdown"
+                                data-fnl-dropdown
+                                style={{
+                                    position: 'absolute',
+                                    top: 'var(--fnl-dropdown-top, calc(100% + 18px))',
+                                    right: 0,
+                                    left: 'auto',
+                                    width: 'max-content',
+                                    minWidth: '190px',
+                                    maxWidth: 'min(280px, 85vw)',
+                                    boxSizing: 'border-box',
+                                    display: 'flex',
+                                    flexDirection: 'column',
+                                    gap: '12px',
+                                    padding: '18px 22px',
+                                    borderRadius: 'var(--fnl-dropdown-radius, 14px)',
+                                    border: 'var(--fnl-dropdown-border, none)',
+                                    background: 'var(--fnl-dropdown-bg, #ffffff)',
+                                    color: 'var(--fnl-dropdown-color, #444444)',
+                                    boxShadow: 'var(--fnl-dropdown-shadow, 0 8px 30px rgba(0,0,0,.16))',
+                                    zIndex: 60,
+                                    textAlign: 'left',
+                                }}
+                            >
+                                {overflowItems.flatMap((item, offset) => {
+                                    const label = typeof item['label'] === 'string' ? item['label'] : 'Link';
+                                    const children = recordList(item, 'children').map((child) => ({ child: true, entry: child }));
+
+                                    return [{ child: false, entry: item }, ...children].map(({ child, entry }, position) => (
+                                        <a
+                                            key={`${offset}-${position}`}
+                                            className="fnl-nav-dropdown-link"
+                                            href={safeHref(entry['url']) ?? '#'}
+                                            onClick={() => {
+                                                closeDetails();
+                                                setOpen(false);
+                                            }}
+                                            style={{ color: 'inherit', textDecoration: 'none', lineHeight: 1.4, paddingLeft: child ? '14px' : 0, opacity: child ? 0.8 : 1 }}
+                                        >
+                                            {typeof entry['label'] === 'string' ? entry['label'] : label}
+                                        </a>
+                                    ));
+                                })}
+                            </div>
+                        </details>
+                    </li>
+                )}
                 {mode === 'editable' && onPropsChange && (
                     <li>
                         <CanvasAddButton
