@@ -2,12 +2,16 @@
 
 namespace Tests\Feature;
 
+use App\Cms\Builder\PageDocuments;
+use App\Cms\Builder\SiteChrome;
+use App\Cms\Themes\ThemeManager;
 use App\Models\Category;
 use App\Models\Post;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Str;
 use Tests\TestCase;
 
 class BlogManagementTest extends TestCase
@@ -52,6 +56,30 @@ class BlogManagementTest extends TestCase
         $this->get(route('blog.show', $draft))->assertNotFound();
         $this->get(route('blog.show', $scheduled))->assertNotFound();
         $this->get(route('blog.show', $live))->assertOk();
+    }
+
+    public function test_blog_pages_get_the_active_themes_header_to_draw(): void
+    {
+        $post = Post::factory()->create();
+
+        $this->get(route('blog.show', $post))->assertOk()
+            ->assertInertia(fn ($page) => $page->component('Site/BlogPost')->where('chrome.header', null)->where('chrome.footer', null));
+
+        $document = PageDocuments::blank();
+        $document['sections'] = [[
+            'id' => (string) Str::ulid(), 'width' => 'full', 'sticky' => false, 'style' => [],
+            'rows' => [['id' => (string) Str::ulid(), 'stackBelow' => 'mobile', 'style' => [], 'columns' => [[
+                'id' => (string) Str::ulid(), 'span' => ['desktop' => 12, 'tablet' => 12, 'mobile' => 12], 'style' => [],
+                'blocks' => [['id' => (string) Str::ulid(), 'type' => 'heading', 'props' => ['text' => 'Theme header marker', 'level' => 'h2'], 'style' => []]],
+            ]]]],
+        ]];
+        app(SiteChrome::class)->install('header', app(ThemeManager::class)->name(), $document, app(PageDocuments::class));
+
+        foreach ([route('blog.show', $post), route('blog.index')] as $url) {
+            $this->get($url)->assertOk()->assertInertia(fn ($page) => $page
+                ->where('chrome.header.sections.0.rows.0.columns.0.blocks.0.props.text', 'Theme header marker')
+                ->where('chrome.footer', null));
+        }
     }
 
     public function test_scheduling_needs_a_date(): void

@@ -553,3 +553,6 @@ code { font-family: var(--mono); font-size: .88em; background: #ece9ff; color: v
   .stats-grid.cols-4, .stats-grid.cols-3, .timeline-track, .gallery-bento.cols-3, .gallery-bento.cols-2, .faq-wrap.faq-two_col .faq-list { grid-template-columns: 1fr; }
   .split-white .split-grid, .split-dark .split-grid, .newsletter-box { padding: 1.8rem; }
 }
+
+/* The theme's own header and footer around the blog: no box of their own, so a sticky header keeps sticking. */
+.site-chrome { display: contents; }

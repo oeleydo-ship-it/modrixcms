@@ -1,16 +1,21 @@
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { Head, usePage } from '@inertiajs/react';
 import { themeLayout } from '../runtime';
 import ErrorBoundary from '../ErrorBoundary';
 import Layout from './Layout';
 import PreviewBar from './PreviewBar';
 
+// Loaded only when the theme has a header or footer of its own, so other sites do not download the builder's renderer.
+const BuilderChrome = lazy(() => import('./BuilderChrome'));
+
 /**
- * Wraps every public page: the theme preview bar, then the theme's layout
- * (or the core layout if the theme has none, or if the theme's layout crashes).
+ * Wraps every public page: the theme preview bar, then the theme's own header and footer when it
+ * has published them in the builder, else the theme's layout (or the core layout if the theme has
+ * none, or if the theme's layout crashes).
  */
 export default function SiteShell({ children }) {
-    const { props: { meta, site, embed }, url } = usePage();
+    const { props: { meta, site, embed, chrome }, url } = usePage();
+    const hasChrome = Boolean(chrome?.header || chrome?.footer);
     const ThemeLayout = themeLayout();
     const title = meta?.title ?? `${site.name} — ${site.tagline ?? ''}`;
 
@@ -50,7 +55,13 @@ export default function SiteShell({ children }) {
                 {meta?.description ? <meta name="description" content={meta.description} /> : null}
             </Head>
             <PreviewBar />
-            {ThemeLayout ? (
+            {hasChrome ? (
+                <ErrorBoundary label="The theme header and footer" resetKey={url} fallback={<Layout>{children}</Layout>}>
+                    <Suspense fallback={<main>{children}</main>}>
+                        <BuilderChrome header={chrome.header} footer={chrome.footer}>{children}</BuilderChrome>
+                    </Suspense>
+                </ErrorBoundary>
+            ) : ThemeLayout ? (
                 <ErrorBoundary label="The theme layout" resetKey={url} fallback={<Layout>{children}</Layout>}>
                     <ThemeLayout>{children}</ThemeLayout>
                 </ErrorBoundary>

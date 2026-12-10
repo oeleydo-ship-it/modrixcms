@@ -2,6 +2,7 @@
 
 namespace App\Http\Middleware;
 
+use App\Cms\Builder\SiteChrome;
 use App\Cms\Cms;
 use App\Cms\Frontend\AdminNavigation;
 use App\Cms\Hooks;
@@ -92,6 +93,8 @@ class HandleInertiaRequests extends Middleware
                 ]),
             ],
             'menu' => fn () => $this->menu(),
+            // The theme's own header and footer, so the blog looks like the pages built in the builder.
+            'chrome' => fn () => $this->chrome(),
             'theme' => fn () => [
                 'name' => $this->themes->name(),
                 'settings' => $this->themes->settings(),
@@ -100,6 +103,16 @@ class HandleInertiaRequests extends Middleware
                 'exitPreviewUrl' => route('admin.themes.preview.exit'),
             ],
         ];
+    }
+
+    /** @return array{header: array<string, mixed>|null, footer: array<string, mixed>|null} */
+    private function chrome(): array
+    {
+        try {
+            return app(SiteChrome::class)->documents();
+        } catch (Throwable) {
+            return ['header' => null, 'footer' => null];
+        }
     }
 
     /** @return array<int, array{title: string, url: string, slug: string}> */

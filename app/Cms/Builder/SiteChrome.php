@@ -99,6 +99,23 @@ class SiteChrome
     }
 
     /**
+     * The published header and footer as whole documents, for pages that are not built in the
+     * builder (the blog) but must still sit inside the theme's own header and footer.
+     *
+     * @return array{header: array<string, mixed>|null, footer: array<string, mixed>|null}
+     */
+    public function documents(): array
+    {
+        $document = function (string $role): ?array {
+            $published = $this->current($role)?->published_document;
+
+            return is_array($published) && ($published['sections'] ?? []) !== [] ? $published : null;
+        };
+
+        return ['header' => $document(Page::ROLE_HEADER), 'footer' => $document(Page::ROLE_FOOTER)];
+    }
+
+    /**
      * What the builder canvas shows, locked, around the page being edited.
      *
      * @return array<string, array{sections: array<int, array<string, mixed>>, editUrl: string, shown: bool}|null>
