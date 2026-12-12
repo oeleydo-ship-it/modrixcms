@@ -390,7 +390,7 @@ export function Canvas({
             {insertion && onInsertSections && !previewing && <SectionInsertPicker onClose={() => setInsertion(null)} onInsert={(sections) => { onInsertSections(sections, insertion.beforeId); setInsertion(null); }} />}
             <div
                 className="fnl-canvas-frame"
-                style={width === null ? undefined : { width, maxWidth: '100%' }}
+                style={width === null ? undefined : { width, flexShrink: 0 }}
                 data-breakpoint={breakpoint}
             >
                 <FunnelProvider value={runtime}>

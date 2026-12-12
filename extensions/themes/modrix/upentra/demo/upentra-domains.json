@@ -1,0 +1,1804 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "uc230",
+      "name": "Domains & SSL",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#092c37"
+        },
+        "padding": {
+          "desktop": {
+            "top": "96px",
+            "bottom": "96px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "56px",
+            "bottom": "56px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc227",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "720px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc228",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc222",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "DOMAINS & SSL",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "#70ebcb"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                },
+                {
+                  "id": "uc223",
+                  "type": "heading",
+                  "props": {
+                    "text": "Check a domain before launch",
+                    "level": "h1",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "56px",
+                      "tablet": "44px",
+                      "mobile": "34px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                },
+                {
+                  "id": "uc224",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "A working DNS record and a valid certificate are separate checks. Review both for every hostname on the application.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#d2e6e3"
+                    },
+                    "fontSize": {
+                      "desktop": "19px",
+                      "tablet": "19px",
+                      "mobile": "17px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                },
+                {
+                  "id": "uc225",
+                  "type": "button",
+                  "props": {
+                    "label": "View full screenshot  ↗",
+                    "action": "url",
+                    "url": "/extensions/themes/modrix/upentra/domains.jpg",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "#70ebcb"
+                    },
+                    "color": {
+                      "desktop": "#092c37"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    },
+                    "margin": {
+                      "desktop": {
+                        "left": "auto",
+                        "right": "auto"
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "uc226",
+                  "type": "image",
+                  "props": {
+                    "src": "/extensions/themes/modrix/upentra/domains.jpg",
+                    "alt": "UpentraCloud Domains & SSL screen with sample project data",
+                    "caption": null,
+                    "link": null,
+                    "loading": "eager",
+                    "objectFit": "contain"
+                  },
+                  "style": {
+                    "width": {
+                      "desktop": "100%"
+                    },
+                    "borderRadius": {
+                      "desktop": "12px"
+                    },
+                    "margin": {
+                      "desktop": {
+                        "top": "14px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uc238",
+      "name": "How to use Domains & SSL",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#ffffff"
+        },
+        "padding": {
+          "desktop": {
+            "top": "114px",
+            "bottom": "114px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "57px",
+            "bottom": "57px",
+            "left": "18px",
+            "right": "18px"
+          },
+          "tablet": {
+            "top": "80px",
+            "bottom": "80px",
+            "left": "5%",
+            "right": "5%"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc235",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "40px",
+              "mobile": "12px",
+              "tablet": "24px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc236",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc231",
+                  "type": "heading",
+                  "props": {
+                    "text": "Verify ownership",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "29px",
+                      "tablet": "29px",
+                      "mobile": "29px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc232",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Match the expected address with the record at your DNS provider and check the verification result.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "18px",
+                      "tablet": "18px",
+                      "mobile": "18px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc237",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc233",
+                  "type": "heading",
+                  "props": {
+                    "text": "Review HTTPS",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "29px",
+                      "tablet": "29px",
+                      "mobile": "29px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc234",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Use the expiry date to plan renewals and open the SSL controls for any certificate that needs attention.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "18px",
+                      "tablet": "18px",
+                      "mobile": "18px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uc55075",
+      "name": "The main site works. Why does www fail?",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#092c37"
+        },
+        "padding": {
+          "desktop": {
+            "top": "72px",
+            "bottom": "72px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc55073",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            },
+            "padding": {
+              "desktop": {
+                "bottom": "32px"
+              }
+            }
+          },
+          "columns": [
+            {
+              "id": "uc55074",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc55070",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "DOMAIN TROUBLESHOOTING",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "#70ebcb"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55071",
+                  "type": "heading",
+                  "props": {
+                    "text": "The main site works. Why does www fail?",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "36px",
+                      "tablet": "36px",
+                      "mobile": "34px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55072",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "The root domain and its www address are distinct hostnames. A successful response from one does not confirm the other is ready.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#d2e6e3"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uc55067",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc55068",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "32px",
+                    "bottom": "32px",
+                    "left": "32px",
+                    "right": "32px"
+                  },
+                  "mobile": {
+                    "top": "22px",
+                    "bottom": "22px",
+                    "left": "20px",
+                    "right": "20px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc55061",
+                  "type": "heading",
+                  "props": {
+                    "text": "Check where it lands",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "23px",
+                      "tablet": "23px",
+                      "mobile": "23px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55062",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Compare the resolved address for each hostname with the target server. An old record can still send visitors to the previous machine.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55063",
+                  "type": "button",
+                  "props": {
+                    "label": "Servers →",
+                    "action": "url",
+                    "url": "/upentra-servers",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-panel, #e4f7f1)"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc55069",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "32px",
+                    "bottom": "32px",
+                    "left": "32px",
+                    "right": "32px"
+                  },
+                  "mobile": {
+                    "top": "22px",
+                    "bottom": "22px",
+                    "left": "20px",
+                    "right": "20px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc55064",
+                  "type": "heading",
+                  "props": {
+                    "text": "Check what it serves",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "23px",
+                      "tablet": "23px",
+                      "mobile": "23px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55065",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "If both names reach the same host, confirm that each belongs to the right application and has a valid certificate.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55066",
+                  "type": "button",
+                  "props": {
+                    "label": "Applications →",
+                    "action": "url",
+                    "url": "/upentra-apps",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-panel, #e4f7f1)"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "example-domains"
+      }
+    },
+    {
+      "id": "uc7141",
+      "name": "Practical guide",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#f2f9f7"
+        },
+        "padding": {
+          "desktop": {
+            "top": "84px",
+            "bottom": "84px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc7135",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            },
+            "padding": {
+              "desktop": {
+                "bottom": "32px"
+              }
+            }
+          },
+          "columns": [
+            {
+              "id": "uc7136",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc7132",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "PRACTICAL GUIDE",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7133",
+                  "type": "heading",
+                  "props": {
+                    "text": "Move a site to a custom domain",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "37px",
+                      "tablet": "37px",
+                      "mobile": "34px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7134",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Keep the temporary application address available while DNS changes take effect.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uc7137",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "22px",
+              "mobile": "16px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc7138",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc7123",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "01",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7124",
+                  "type": "heading",
+                  "props": {
+                    "text": "Add the hostname",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7125",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Choose the target app and add the full domain, including any subdomain. Decide which address should be primary.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc7139",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc7126",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "02",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7127",
+                  "type": "heading",
+                  "props": {
+                    "text": "Check DNS resolution",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7128",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Compare the address returned by a live check with the server IP. If they differ, review the DNS record before retrying verification.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc7140",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc7129",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "03",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7130",
+                  "type": "heading",
+                  "props": {
+                    "text": "Confirm the secure URL",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7131",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Check the certificate status and expiry date for each hostname. Test the HTTPS address that customers will use.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "guide"
+      }
+    },
+    {
+      "id": "uc23203",
+      "name": "Verify the complete request",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#ffffff"
+        },
+        "padding": {
+          "desktop": {
+            "top": "56px",
+            "bottom": "56px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc23200",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc23201",
+              "span": {
+                "desktop": 8,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc23197",
+                  "type": "heading",
+                  "props": {
+                    "text": "Verify the complete request",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "30px",
+                      "tablet": "30px",
+                      "mobile": "30px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc23198",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Open the secure address and confirm it serves the intended app. Check the response after any DNS change, especially when moving between servers.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc23202",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc23199",
+                  "type": "button",
+                  "props": {
+                    "label": "Inspect applications →",
+                    "action": "url",
+                    "url": "/upentra-apps",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uc244",
+      "name": "Next feature",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#f2f9f7"
+        },
+        "padding": {
+          "desktop": {
+            "top": "96px",
+            "bottom": "96px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "48px",
+            "bottom": "48px",
+            "left": "18px",
+            "right": "18px"
+          },
+          "tablet": {
+            "top": "67px",
+            "bottom": "67px",
+            "left": "5%",
+            "right": "5%"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc241",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "40px",
+              "mobile": "12px",
+              "tablet": "24px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc242",
+              "span": {
+                "desktop": 8,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc239",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Next in the tour",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc243",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc240",
+                  "type": "button",
+                  "props": {
+                    "label": "Databases  →",
+                    "action": "url",
+                    "url": "/upentra-databases",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    }
+  ]
+}

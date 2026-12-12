@@ -1,0 +1,2017 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "uc23067",
+      "name": "Pricing",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#092c37"
+        },
+        "padding": {
+          "desktop": {
+            "top": "96px",
+            "bottom": "96px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "56px",
+            "bottom": "56px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc23065",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "720px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc23066",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc23062",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "PRICING",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "#70ebcb"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                },
+                {
+                  "id": "uc23063",
+                  "type": "heading",
+                  "props": {
+                    "text": "Compare the plans.",
+                    "level": "h1",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "56px",
+                      "tablet": "44px",
+                      "mobile": "34px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                },
+                {
+                  "id": "uc23064",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Choose capacity based on how many servers you run, how often you deploy and how many people need access.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#d2e6e3"
+                    },
+                    "fontSize": {
+                      "desktop": "19px",
+                      "tablet": "19px",
+                      "mobile": "17px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uc88",
+      "name": "Editable plan cards",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#ffffff"
+        },
+        "padding": {
+          "desktop": {
+            "top": "32px",
+            "bottom": "112px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "16px",
+            "bottom": "56px",
+            "left": "18px",
+            "right": "18px"
+          },
+          "tablet": {
+            "top": "22px",
+            "bottom": "78px",
+            "left": "5%",
+            "right": "5%"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc2",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "24px",
+              "mobile": "12px",
+              "tablet": "24px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc11",
+              "span": {
+                "desktop": 3,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "18px"
+                },
+                "backgroundColor": {
+                  "desktop": "#f2f9f7"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "38px",
+                    "right": "28px",
+                    "bottom": "44px",
+                    "left": "28px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc3",
+                  "type": "heading",
+                  "props": {
+                    "text": "Free",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "28px",
+                      "tablet": "28px",
+                      "mobile": "26px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc4",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "For a personal project",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc5",
+                  "type": "heading",
+                  "props": {
+                    "text": "Free plan",
+                    "level": "h4",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "27px",
+                      "tablet": "27px",
+                      "mobile": "27px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc6",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "1 server · 2 apps",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "50 deploys per month",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc8",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "1 member",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc9",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "7 days of retention",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc20",
+              "span": {
+                "desktop": 3,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "18px"
+                },
+                "backgroundColor": {
+                  "desktop": "#f2f9f7"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "38px",
+                    "right": "28px",
+                    "bottom": "44px",
+                    "left": "28px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc12",
+                  "type": "heading",
+                  "props": {
+                    "text": "Starter",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "28px",
+                      "tablet": "28px",
+                      "mobile": "26px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc13",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "For a small team",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc14",
+                  "type": "heading",
+                  "props": {
+                    "text": "—",
+                    "level": "h4",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "27px",
+                      "tablet": "27px",
+                      "mobile": "27px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc15",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "3 servers · 15 apps",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc16",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "500 deploys per month",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc17",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "3 members",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc18",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "14 days of retention",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc29",
+              "span": {
+                "desktop": 3,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "18px"
+                },
+                "backgroundColor": {
+                  "desktop": "#092c37"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "38px",
+                    "right": "28px",
+                    "bottom": "44px",
+                    "left": "28px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc21",
+                  "type": "heading",
+                  "props": {
+                    "text": "Pro",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "28px",
+                      "tablet": "28px",
+                      "mobile": "26px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc22",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "For frequent releases",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#d2e6e3"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc23",
+                  "type": "heading",
+                  "props": {
+                    "text": "—",
+                    "level": "h4",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "27px",
+                      "tablet": "27px",
+                      "mobile": "27px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc24",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "15 servers · Unlimited apps",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc25",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "5,000 deploys per month",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc26",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "10 members",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc27",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "30 days of retention",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc38",
+              "span": {
+                "desktop": 3,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "18px"
+                },
+                "backgroundColor": {
+                  "desktop": "#f2f9f7"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "38px",
+                    "right": "28px",
+                    "bottom": "44px",
+                    "left": "28px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc30",
+                  "type": "heading",
+                  "props": {
+                    "text": "Business",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "28px",
+                      "tablet": "28px",
+                      "mobile": "26px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc31",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "For multiple teams",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc32",
+                  "type": "heading",
+                  "props": {
+                    "text": "—",
+                    "level": "h4",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "27px",
+                      "tablet": "27px",
+                      "mobile": "27px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc33",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Unlimited servers and apps",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc34",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Unlimited deployments",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc35",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Unlimited members",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc36",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "90 days of retention",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "15px",
+                      "tablet": "15px",
+                      "mobile": "15px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uc55210",
+      "name": "Which limit will you reach first?",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#092c37"
+        },
+        "padding": {
+          "desktop": {
+            "top": "72px",
+            "bottom": "72px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc55208",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            },
+            "padding": {
+              "desktop": {
+                "bottom": "32px"
+              }
+            }
+          },
+          "columns": [
+            {
+              "id": "uc55209",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc55205",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "PLAN EXAMPLES",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "#70ebcb"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55206",
+                  "type": "heading",
+                  "props": {
+                    "text": "Which limit will you reach first?",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "36px",
+                      "tablet": "36px",
+                      "mobile": "34px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55207",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Count people, applications and releases separately. A small team can deploy often enough to outgrow a plan before it needs another server.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#d2e6e3"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uc55202",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc55203",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "32px",
+                    "bottom": "32px",
+                    "left": "32px",
+                    "right": "32px"
+                  },
+                  "mobile": {
+                    "top": "22px",
+                    "bottom": "22px",
+                    "left": "20px",
+                    "right": "20px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc55196",
+                  "type": "heading",
+                  "props": {
+                    "text": "Two developers, six apps",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "23px",
+                      "tablet": "23px",
+                      "mobile": "23px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55197",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Starter covers this team if the apps fit on three servers and the project stays within 500 monthly deployments.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55198",
+                  "type": "button",
+                  "props": {
+                    "label": "Server setup options →",
+                    "action": "url",
+                    "url": "/upentra-server-options",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-panel, #e4f7f1)"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc55204",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "32px",
+                    "bottom": "32px",
+                    "left": "32px",
+                    "right": "32px"
+                  },
+                  "mobile": {
+                    "top": "22px",
+                    "bottom": "22px",
+                    "left": "20px",
+                    "right": "20px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc55199",
+                  "type": "heading",
+                  "props": {
+                    "text": "A daily release across 20 apps",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "23px",
+                      "tablet": "23px",
+                      "mobile": "23px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55200",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "One release per app per day is 600 deployments in a 30-day month. Pro provides room for that workload and up to ten members.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55201",
+                  "type": "button",
+                  "props": {
+                    "label": "Deployments →",
+                    "action": "url",
+                    "url": "/upentra-deployments",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-panel, #e4f7f1)"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "example-pricing"
+      }
+    },
+    {
+      "id": "uc23054",
+      "name": "Account for infrastructure costs",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "var(--upentra-panel, #e4f7f1)"
+        },
+        "padding": {
+          "desktop": {
+            "top": "56px",
+            "bottom": "56px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc23051",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc23052",
+              "span": {
+                "desktop": 8,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc23048",
+                  "type": "heading",
+                  "props": {
+                    "text": "Account for infrastructure costs",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "30px",
+                      "tablet": "30px",
+                      "mobile": "30px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc23049",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "The limits above describe your workspace. Managed machines are billed separately. Connected cloud accounts keep their own provider invoices.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc23053",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc23050",
+                  "type": "button",
+                  "props": {
+                    "label": "Explore server options →",
+                    "action": "url",
+                    "url": "/upentra-server-options",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uc23061",
+      "name": "Plan around recovery",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#ffffff"
+        },
+        "padding": {
+          "desktop": {
+            "top": "56px",
+            "bottom": "56px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc23058",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc23059",
+              "span": {
+                "desktop": 8,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc23055",
+                  "type": "heading",
+                  "props": {
+                    "text": "Plan around recovery",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "30px",
+                      "tablet": "30px",
+                      "mobile": "30px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc23056",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Compare the time between backups with how many days you need to keep each copy. Pro and Business include hourly scheduling.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc23060",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc23057",
+                  "type": "button",
+                  "props": {
+                    "label": "Plan your backups →",
+                    "action": "url",
+                    "url": "/upentra-backups",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "uc106",
+      "name": "Main navigation",
+      "width": "full",
+      "sticky": true,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#ffffff"
+        },
+        "padding": {
+          "desktop": {
+            "top": "20px",
+            "bottom": "20px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "18px",
+            "bottom": "18px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc103",
+          "stackBelow": "none",
+          "style": {
+            "maxWidth": {
+              "desktop": "1240px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "12px",
+              "tablet": "16px",
+              "mobile": "8px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc104",
+              "span": {
+                "desktop": 2,
+                "tablet": 3,
+                "mobile": 4
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc102",
+                  "type": "heading",
+                  "props": {
+                    "text": "UpentraCloud",
+                    "level": "h2",
+                    "link": "/upentra"
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "21px",
+                      "tablet": "23px",
+                      "mobile": "19px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc105",
+              "span": {
+                "desktop": 7,
+                "tablet": 4,
+                "mobile": 2
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "justifyContent": {
+                  "desktop": "center"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc101",
+                  "type": "navigation",
+                  "props": {
+                    "items": [
+                      {
+                        "label": "Home",
+                        "url": "/upentra"
+                      },
+                      {
+                        "label": "Marketplace",
+                        "url": "/upentra-marketplace"
+                      },
+                      {
+                        "label": "Infrastructure",
+                        "url": "/upentra-infrastructure",
+                        "children": [
+                          {
+                            "label": "Infrastructure overview",
+                            "url": "/upentra-infrastructure",
+                            "description": "Compute, data and traffic"
+                          },
+                          {
+                            "label": "Server setup options",
+                            "url": "/upentra-server-options",
+                            "description": "Managed or self-hosted"
+                          },
+                          {
+                            "label": "Cloud providers",
+                            "url": "/upentra-providers",
+                            "description": "Accounts and regions"
+                          },
+                          {
+                            "label": "Servers",
+                            "url": "/upentra-servers",
+                            "description": "Hosts and app inventory"
+                          },
+                          {
+                            "label": "Domains & SSL",
+                            "url": "/upentra-domains",
+                            "description": "DNS and certificates"
+                          },
+                          {
+                            "label": "Databases",
+                            "url": "/upentra-databases",
+                            "description": "Engines and access"
+                          },
+                          {
+                            "label": "Backups",
+                            "url": "/upentra-backups",
+                            "description": "Schedules and restores"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Deploy",
+                        "url": "/upentra-deploy",
+                        "children": [
+                          {
+                            "label": "Deploy overview",
+                            "url": "/upentra-deploy",
+                            "description": "Release workflow"
+                          },
+                          {
+                            "label": "Applications",
+                            "url": "/upentra-apps",
+                            "description": "Repositories and runtimes"
+                          },
+                          {
+                            "label": "Deployments",
+                            "url": "/upentra-deployments",
+                            "description": "Builds and rollbacks"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Monitor",
+                        "url": "/upentra-monitor",
+                        "children": [
+                          {
+                            "label": "Monitor overview",
+                            "url": "/upentra-monitor",
+                            "description": "Service health"
+                          },
+                          {
+                            "label": "Processes",
+                            "url": "/upentra-processes",
+                            "description": "Queues and daemons"
+                          },
+                          {
+                            "label": "Alerts",
+                            "url": "/upentra-alerts",
+                            "description": "Warnings and incidents"
+                          },
+                          {
+                            "label": "Logs",
+                            "url": "/upentra-logs",
+                            "description": "Requests and errors"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Pricing",
+                        "url": "/upentra-pricing"
+                      },
+                      {
+                        "label": "FAQ",
+                        "url": "/upentra-faq"
+                      }
+                    ],
+                    "orientation": "horizontal",
+                    "mobileBehaviour": "drawer"
+                  },
+                  "style": {
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "gap": {
+                      "desktop": "15px",
+                      "tablet": "14px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc23003",
+              "span": {
+                "desktop": 1,
+                "tablet": 2,
+                "mobile": 2
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc23001",
+                  "type": "button",
+                  "props": {
+                    "label": "Login",
+                    "action": "url",
+                    "url": "http://localhost:8003/login",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "#ffffff"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "10px",
+                        "bottom": "10px",
+                        "left": "4px",
+                        "right": "4px"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc398",
+              "span": {
+                "desktop": 2,
+                "tablet": 3,
+                "mobile": 4
+              },
+              "style": {
+                "gap": {
+                  "desktop": "12px"
+                },
+                "justifyContent": {
+                  "desktop": "flex-end"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc399",
+                  "type": "button",
+                  "props": {
+                    "label": "Get started →",
+                    "action": "url",
+                    "url": "http://localhost:8003/register",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "999px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "22px",
+                        "right": "22px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "upentra-header"
+      }
+    }
+  ]
+}

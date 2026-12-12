@@ -1,0 +1,497 @@
+{
+    "schemaVersion": 1,
+    "sections": [
+        {
+            "id": "folio4",
+            "name": "Masthead",
+            "width": "full",
+            "sticky": false,
+            "style": {
+                "backgroundColor": {
+                    "desktop": "var(--folio-panel)"
+                },
+                "padding": {
+                    "desktop": {
+                        "top": "96px",
+                        "bottom": "96px",
+                        "left": "6%",
+                        "right": "6%"
+                    },
+                    "mobile": {
+                        "top": "40px",
+                        "bottom": "40px",
+                        "left": "20px",
+                        "right": "20px"
+                    }
+                }
+            },
+            "rows": [
+                {
+                    "id": "folio5",
+                    "stackBelow": "tablet",
+                    "style": {
+                        "maxWidth": {
+                            "desktop": "var(--site-content-width)"
+                        },
+                        "margin": {
+                            "desktop": {
+                                "left": "auto",
+                                "right": "auto"
+                            }
+                        },
+                        "gap": {
+                            "desktop": "32px"
+                        }
+                    },
+                    "columns": [
+                        {
+                            "id": "folio6",
+                            "span": {
+                                "desktop": 12,
+                                "tablet": 12,
+                                "mobile": 12
+                            },
+                            "style": {
+                                "gap": {
+                                    "desktop": "18px"
+                                }
+                            },
+                            "blocks": [
+                                {
+                                    "id": "folio1",
+                                    "type": "paragraph",
+                                    "props": {
+                                        "text": "FOLIO   /   DESIGN STUDIO",
+                                        "link": null
+                                    },
+                                    "style": {
+                                        "color": {
+                                            "desktop": "var(--folio-mark)"
+                                        },
+                                        "fontFamily": {
+                                            "desktop": "var(--site-body-font)"
+                                        },
+                                        "fontWeight": {
+                                            "desktop": "500"
+                                        },
+                                        "lineHeight": {
+                                            "desktop": "1.6"
+                                        },
+                                        "fontSize": {
+                                            "desktop": "14px",
+                                            "mobile": "14px"
+                                        }
+                                    }
+                                },
+                                {
+                                    "id": "folio2",
+                                    "type": "heading",
+                                    "props": {
+                                        "text": "Identity built around a place.",
+                                        "level": "h1",
+                                        "link": null
+                                    },
+                                    "style": {
+                                        "color": {
+                                            "desktop": "#211935"
+                                        },
+                                        "fontFamily": {
+                                            "desktop": "var(--site-heading-font)"
+                                        },
+                                        "fontWeight": {
+                                            "desktop": "var(--site-heading-weight)"
+                                        },
+                                        "lineHeight": {
+                                            "desktop": "1.08"
+                                        },
+                                        "fontSize": {
+                                            "desktop": "84px",
+                                            "mobile": "38px"
+                                        }
+                                    }
+                                },
+                                {
+                                    "id": "folio3",
+                                    "type": "paragraph",
+                                    "props": {
+                                        "text": "Brand strategy, packaging and signage for independent businesses.",
+                                        "link": null
+                                    },
+                                    "style": {
+                                        "color": {
+                                            "desktop": "#211935"
+                                        },
+                                        "fontFamily": {
+                                            "desktop": "var(--site-body-font)"
+                                        },
+                                        "fontWeight": {
+                                            "desktop": "500"
+                                        },
+                                        "lineHeight": {
+                                            "desktop": "1.6"
+                                        },
+                                        "fontSize": {
+                                            "desktop": "20px",
+                                            "mobile": "20px"
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "settings": {}
+        },
+        {
+            "id": "folio13",
+            "name": "Selected work",
+            "width": "full",
+            "sticky": false,
+            "style": {
+                "backgroundColor": {
+                    "desktop": "var(--site-background)"
+                },
+                "padding": {
+                    "desktop": {
+                        "top": "64px",
+                        "bottom": "64px",
+                        "left": "6%",
+                        "right": "6%"
+                    },
+                    "mobile": {
+                        "top": "40px",
+                        "bottom": "40px",
+                        "left": "20px",
+                        "right": "20px"
+                    }
+                }
+            },
+            "rows": [
+                {
+                    "id": "folio14",
+                    "stackBelow": "tablet",
+                    "style": {
+                        "maxWidth": {
+                            "desktop": "var(--site-content-width)"
+                        },
+                        "margin": {
+                            "desktop": {
+                                "left": "auto",
+                                "right": "auto"
+                            }
+                        },
+                        "gap": {
+                            "desktop": "32px"
+                        }
+                    },
+                    "columns": [
+                        {
+                            "id": "folio15",
+                            "span": {
+                                "desktop": 6,
+                                "tablet": 12,
+                                "mobile": 12
+                            },
+                            "style": {
+                                "gap": {
+                                    "desktop": "18px"
+                                }
+                            },
+                            "blocks": [
+                                {
+                                    "id": "folio7",
+                                    "type": "paragraph",
+                                    "props": {
+                                        "text": "01  /",
+                                        "link": null
+                                    },
+                                    "style": {
+                                        "color": {
+                                            "desktop": "var(--folio-mark)"
+                                        },
+                                        "fontFamily": {
+                                            "desktop": "var(--site-body-font)"
+                                        },
+                                        "fontWeight": {
+                                            "desktop": "500"
+                                        },
+                                        "lineHeight": {
+                                            "desktop": "1.6"
+                                        },
+                                        "fontSize": {
+                                            "desktop": "15px",
+                                            "mobile": "15px"
+                                        }
+                                    }
+                                },
+                                {
+                                    "id": "folio8",
+                                    "type": "heading",
+                                    "props": {
+                                        "text": "North Pier",
+                                        "level": "h2",
+                                        "link": null
+                                    },
+                                    "style": {
+                                        "color": {
+                                            "desktop": "var(--site-heading)"
+                                        },
+                                        "fontFamily": {
+                                            "desktop": "var(--site-heading-font)"
+                                        },
+                                        "fontWeight": {
+                                            "desktop": "var(--site-heading-weight)"
+                                        },
+                                        "lineHeight": {
+                                            "desktop": "1.08"
+                                        },
+                                        "fontSize": {
+                                            "desktop": "38px",
+                                            "mobile": "38px"
+                                        }
+                                    }
+                                },
+                                {
+                                    "id": "folio9",
+                                    "type": "paragraph",
+                                    "props": {
+                                        "text": "A tide chart inspired the labels and signage for a coastal coffee roaster.",
+                                        "link": null
+                                    },
+                                    "style": {
+                                        "color": {
+                                            "desktop": "var(--site-body)"
+                                        },
+                                        "fontFamily": {
+                                            "desktop": "var(--site-body-font)"
+                                        },
+                                        "fontWeight": {
+                                            "desktop": "500"
+                                        },
+                                        "lineHeight": {
+                                            "desktop": "1.6"
+                                        },
+                                        "fontSize": {
+                                            "desktop": "18px",
+                                            "mobile": "18px"
+                                        }
+                                    }
+                                }
+                            ]
+                        },
+                        {
+                            "id": "folio16",
+                            "span": {
+                                "desktop": 6,
+                                "tablet": 12,
+                                "mobile": 12
+                            },
+                            "style": {
+                                "gap": {
+                                    "desktop": "18px"
+                                }
+                            },
+                            "blocks": [
+                                {
+                                    "id": "folio10",
+                                    "type": "paragraph",
+                                    "props": {
+                                        "text": "02  /",
+                                        "link": null
+                                    },
+                                    "style": {
+                                        "color": {
+                                            "desktop": "var(--folio-mark)"
+                                        },
+                                        "fontFamily": {
+                                            "desktop": "var(--site-body-font)"
+                                        },
+                                        "fontWeight": {
+                                            "desktop": "500"
+                                        },
+                                        "lineHeight": {
+                                            "desktop": "1.6"
+                                        },
+                                        "fontSize": {
+                                            "desktop": "15px",
+                                            "mobile": "15px"
+                                        }
+                                    }
+                                },
+                                {
+                                    "id": "folio11",
+                                    "type": "heading",
+                                    "props": {
+                                        "text": "Fieldwork",
+                                        "level": "h2",
+                                        "link": null
+                                    },
+                                    "style": {
+                                        "color": {
+                                            "desktop": "var(--site-heading)"
+                                        },
+                                        "fontFamily": {
+                                            "desktop": "var(--site-heading-font)"
+                                        },
+                                        "fontWeight": {
+                                            "desktop": "var(--site-heading-weight)"
+                                        },
+                                        "lineHeight": {
+                                            "desktop": "1.08"
+                                        },
+                                        "fontSize": {
+                                            "desktop": "38px",
+                                            "mobile": "38px"
+                                        }
+                                    }
+                                },
+                                {
+                                    "id": "folio12",
+                                    "type": "paragraph",
+                                    "props": {
+                                        "text": "A modular wordmark and exhibition catalogue for an independent gallery.",
+                                        "link": null
+                                    },
+                                    "style": {
+                                        "color": {
+                                            "desktop": "var(--site-body)"
+                                        },
+                                        "fontFamily": {
+                                            "desktop": "var(--site-body-font)"
+                                        },
+                                        "fontWeight": {
+                                            "desktop": "500"
+                                        },
+                                        "lineHeight": {
+                                            "desktop": "1.6"
+                                        },
+                                        "fontSize": {
+                                            "desktop": "18px",
+                                            "mobile": "18px"
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "settings": {}
+        },
+        {
+            "id": "folio19",
+            "name": "Contact",
+            "width": "full",
+            "sticky": false,
+            "style": {
+                "backgroundColor": {
+                    "desktop": "#efeaff"
+                },
+                "padding": {
+                    "desktop": {
+                        "top": "52px",
+                        "bottom": "52px",
+                        "left": "6%",
+                        "right": "6%"
+                    },
+                    "mobile": {
+                        "top": "40px",
+                        "bottom": "40px",
+                        "left": "20px",
+                        "right": "20px"
+                    }
+                }
+            },
+            "rows": [
+                {
+                    "id": "folio20",
+                    "stackBelow": "tablet",
+                    "style": {
+                        "maxWidth": {
+                            "desktop": "var(--site-content-width)"
+                        },
+                        "margin": {
+                            "desktop": {
+                                "left": "auto",
+                                "right": "auto"
+                            }
+                        },
+                        "gap": {
+                            "desktop": "32px"
+                        }
+                    },
+                    "columns": [
+                        {
+                            "id": "folio21",
+                            "span": {
+                                "desktop": 12,
+                                "tablet": 12,
+                                "mobile": 12
+                            },
+                            "style": {
+                                "gap": {
+                                    "desktop": "18px"
+                                }
+                            },
+                            "blocks": [
+                                {
+                                    "id": "folio17",
+                                    "type": "heading",
+                                    "props": {
+                                        "text": "Have a project in mind?",
+                                        "level": "h2",
+                                        "link": null
+                                    },
+                                    "style": {
+                                        "color": {
+                                            "desktop": "var(--site-heading)"
+                                        },
+                                        "fontFamily": {
+                                            "desktop": "var(--site-heading-font)"
+                                        },
+                                        "fontWeight": {
+                                            "desktop": "var(--site-heading-weight)"
+                                        },
+                                        "lineHeight": {
+                                            "desktop": "1.08"
+                                        },
+                                        "fontSize": {
+                                            "desktop": "40px",
+                                            "mobile": "38px"
+                                        }
+                                    }
+                                },
+                                {
+                                    "id": "folio18",
+                                    "type": "button",
+                                    "props": {
+                                        "label": "Start a conversation",
+                                        "action": "url",
+                                        "url": "mailto:hello@example.com",
+                                        "newTab": false,
+                                        "fullWidth": false,
+                                        "size": "md",
+                                        "variant": "solid"
+                                    },
+                                    "style": {
+                                        "backgroundColor": {
+                                            "desktop": "var(--site-primary)"
+                                        },
+                                        "color": {
+                                            "desktop": "var(--site-on-primary)"
+                                        },
+                                        "borderRadius": {
+                                            "desktop": "var(--site-button-radius)"
+                                        }
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "settings": {}
+        }
+    ]
+}

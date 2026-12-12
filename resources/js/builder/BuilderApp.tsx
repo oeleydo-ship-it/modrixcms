@@ -45,7 +45,7 @@ import {
     Tablet,
     Undo2,
 } from 'lucide-react';
-import type { Breakpoint } from '@renderer';
+import type { Breakpoint, NodeRef } from '@renderer';
 import { Button } from '@shared/ui/Button';
 import { Spinner } from '@shared/ui/Spinner';
 import { Tabs } from '@shared/ui/Tabs';
@@ -86,6 +86,7 @@ import { DesignBlocks } from './panels/DesignBlocks';
 import { SectionOrder } from './panels/SectionOrder';
 import { reorderSection } from './sectionOrder';
 import { LayerTree } from './panels/LayerTree';
+import { layerPath } from './layers';
 import { Properties } from './panels/Properties';
 import { TemplateLibrary } from './panels/TemplateLibrary';
 import { AiPageModal } from './panels/AiPageModal';
@@ -516,6 +517,25 @@ export function BuilderApp({ source }: { source: BuilderSource }) {
     );
 
     const nodes = useMemo(() => outline(doc, breakpoint), [doc, breakpoint]);
+    const path = useMemo(() => layerPath(nodes, selected), [nodes, selected]);
+    const pathRef = useRef<HTMLDivElement>(null);
+    useEffect(() => {
+        const trail = pathRef.current;
+        if (trail) trail.scrollLeft = trail.scrollWidth;
+    }, [selected?.id, previewing]);
+    const sections = useMemo(() => nodes.filter(node => node.ref.kind === 'section'), [nodes]);
+    const navigateTo = (ref: NodeRef | null, inspect = true) => {
+        store.select(ref);
+        if (inspect) {
+            setRightTab('block');
+            if (collapsed.right) togglePanel('right');
+        }
+        if (!ref) return;
+        requestAnimationFrame(() => {
+            const target = window.document.querySelector(`.fnl-canvas-frame [data-fnl-id="${CSS.escape(ref.id)}"]`);
+            target?.scrollIntoView({ block: ref.kind === 'section' ? 'start' : 'center', inline: 'nearest' });
+        });
+    };
     const canvasRuntime = useCanvasRuntime(doc, funnel);
 
     if (loading) {
@@ -770,13 +790,7 @@ export function BuilderApp({ source }: { source: BuilderSource }) {
                                 {leftTab === 'funnel' && funnel ? (
                                     <FunnelPanel funnel={funnel} document={doc} onAdd={addFunnelWidget}
                                         onOpenStep={(id) => void navigateFromBuilder(`/builder/${encodeURIComponent(id)}`)}
-                                        onSelectBlock={(id) => {
-                                            store.select({ kind: 'block', id });
-                                            setRightTab('block');
-                                            if (collapsed.right) togglePanel('right');
-                                            const element = window.document.querySelector(`[data-fnl-id="${CSS.escape(id)}"]`);
-                                            element?.scrollIntoView({ block: 'center', behavior: 'smooth' });
-                                        }} />
+                                        onSelectBlock={(id) => navigateTo({ kind: 'block', id })} />
                                 ) : leftTab === 'blocks' ? (
                                     <Palette
                                         onAdd={(type) => {
@@ -818,6 +832,29 @@ export function BuilderApp({ source }: { source: BuilderSource }) {
                 )}
 
                 <main className="fnl-canvas" aria-label="Page canvas">
+                    {!previewing && (
+                        <nav className="fnl-canvas-nav" aria-label="Canvas navigation">
+                            <select aria-label="Jump to section" disabled={!sections.length} value=""
+                                onChange={event => navigateTo({ kind: 'section', id: event.currentTarget.value })}>
+                                <option value="" disabled>Sections ({sections.length})</option>
+                                {sections.map((node, index) => (
+                                    <option key={node.ref.id} value={node.ref.id}>
+                                        {index + 1}. {node.label}{node.hidden ? ' (hidden)' : ''}
+                                    </option>
+                                ))}
+                            </select>
+                            <div className="fnl-canvas-path" ref={pathRef}>
+                                <button type="button" onClick={() => navigateTo(null)}>Page</button>
+                                {path.map(node => (
+                                    <button key={node.ref.id} type="button" title={node.label}
+                                        aria-current={selected?.id === node.ref.id ? 'location' : undefined}
+                                        onClick={() => navigateTo(node.ref)}>
+                                        {node.label}
+                                    </button>
+                                ))}
+                            </div>
+                        </nav>
+                    )}
                     <Canvas
                         document={doc}
                         breakpoint={breakpoint}
@@ -874,7 +911,7 @@ export function BuilderApp({ source }: { source: BuilderSource }) {
                             <section className="fnl-panel-section">
                                 <SectionOrder />
                                 <h2 className="fnl-panel-title">Layers</h2>
-                                <LayerTree nodes={nodes} selected={selected} breakpoint={breakpoint} onSelect={store.select} />
+                                <LayerTree nodes={nodes} selected={selected} breakpoint={breakpoint} onSelect={ref => navigateTo(ref, false)} />
                             </section>
                         ) : (
                         <Properties

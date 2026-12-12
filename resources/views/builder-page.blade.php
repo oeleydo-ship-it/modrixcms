@@ -19,6 +19,7 @@
     <link rel="icon" href="{{ $settings->fileUrl('favicon') ?? asset('favicon.svg') }}">
     @viteReactRefresh
     @vite(['resources/js/builder-page.tsx'])
+    @themeStyles
     @siteDesign
     <style>body{margin:0;background:var(--site-background);color:var(--site-body);font-family:var(--site-body-font)}</style>
     @hook('head')

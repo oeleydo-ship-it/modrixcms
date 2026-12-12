@@ -1,0 +1,3 @@
+
+.nav { border-bottom: 1px solid var(--default-detail); }
+:focus-visible { outline: 3px solid var(--default-focus); outline-offset: 3px; }

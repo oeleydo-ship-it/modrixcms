@@ -185,7 +185,8 @@ class ThemeController extends Controller
         $theme = $this->package(Extension::THEME, $vendor, $package);
         abort_if($theme->manifest === null, 404);
 
-        $this->installer->saveSettings($theme, $request->validate(SettingsSchema::rules($theme->manifest->settings())));
+        $values = $request->validate(SettingsSchema::rules($theme->manifest->settings()));
+        $this->installer->saveSettings($theme, $values + $theme->settings());
 
         return back()->with('status', 'Theme settings saved.');
     }

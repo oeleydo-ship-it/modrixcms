@@ -1,0 +1,1804 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "uc266",
+      "name": "Databases",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#092c37"
+        },
+        "padding": {
+          "desktop": {
+            "top": "96px",
+            "bottom": "96px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "56px",
+            "bottom": "56px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc263",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "720px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc264",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc258",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "DATABASES",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "#70ebcb"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                },
+                {
+                  "id": "uc259",
+                  "type": "heading",
+                  "props": {
+                    "text": "Trace database access",
+                    "level": "h1",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "56px",
+                      "tablet": "44px",
+                      "mobile": "34px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                },
+                {
+                  "id": "uc260",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Start with a database name and find its engine, connection endpoint and assigned users without opening each server.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#d2e6e3"
+                    },
+                    "fontSize": {
+                      "desktop": "19px",
+                      "tablet": "19px",
+                      "mobile": "17px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                },
+                {
+                  "id": "uc261",
+                  "type": "button",
+                  "props": {
+                    "label": "View full screenshot  ↗",
+                    "action": "url",
+                    "url": "/extensions/themes/modrix/upentra/databases.jpg",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "#70ebcb"
+                    },
+                    "color": {
+                      "desktop": "#092c37"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    },
+                    "margin": {
+                      "desktop": {
+                        "left": "auto",
+                        "right": "auto"
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "uc262",
+                  "type": "image",
+                  "props": {
+                    "src": "/extensions/themes/modrix/upentra/databases.jpg",
+                    "alt": "UpentraCloud Databases screen with sample project data",
+                    "caption": null,
+                    "link": null,
+                    "loading": "eager",
+                    "objectFit": "contain"
+                  },
+                  "style": {
+                    "width": {
+                      "desktop": "100%"
+                    },
+                    "borderRadius": {
+                      "desktop": "12px"
+                    },
+                    "margin": {
+                      "desktop": {
+                        "top": "14px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uc274",
+      "name": "How to use Databases",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#ffffff"
+        },
+        "padding": {
+          "desktop": {
+            "top": "114px",
+            "bottom": "114px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "57px",
+            "bottom": "57px",
+            "left": "18px",
+            "right": "18px"
+          },
+          "tablet": {
+            "top": "80px",
+            "bottom": "80px",
+            "left": "5%",
+            "right": "5%"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc271",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "40px",
+              "mobile": "12px",
+              "tablet": "24px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc272",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc267",
+                  "type": "heading",
+                  "props": {
+                    "text": "Check the endpoint",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "29px",
+                      "tablet": "29px",
+                      "mobile": "29px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc268",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Compare host and port with your application settings. An internal endpoint may only be reachable from the server.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "18px",
+                      "tablet": "18px",
+                      "mobile": "18px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc273",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc269",
+                  "type": "heading",
+                  "props": {
+                    "text": "Review dependencies",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "29px",
+                      "tablet": "29px",
+                      "mobile": "29px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc270",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Look at linked apps before changing a user or scheduling maintenance.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "18px",
+                      "tablet": "18px",
+                      "mobile": "18px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uc55090",
+      "name": "Keep test orders out of production",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#092c37"
+        },
+        "padding": {
+          "desktop": {
+            "top": "72px",
+            "bottom": "72px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc55088",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            },
+            "padding": {
+              "desktop": {
+                "bottom": "32px"
+              }
+            }
+          },
+          "columns": [
+            {
+              "id": "uc55089",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc55085",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "DATA SEPARATION",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "#70ebcb"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55086",
+                  "type": "heading",
+                  "props": {
+                    "text": "Keep test orders out of production",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "36px",
+                      "tablet": "36px",
+                      "mobile": "34px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55087",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Two versions of the same store can look identical while pointing at different databases. Give each environment an unmistakable identity.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#d2e6e3"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uc55082",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc55083",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "32px",
+                    "bottom": "32px",
+                    "left": "32px",
+                    "right": "32px"
+                  },
+                  "mobile": {
+                    "top": "22px",
+                    "bottom": "22px",
+                    "left": "20px",
+                    "right": "20px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc55076",
+                  "type": "heading",
+                  "props": {
+                    "text": "Separate the connections",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "23px",
+                      "tablet": "23px",
+                      "mobile": "23px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55077",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Use distinct database names and users for staging and production. Check the connection in each app before running a migration.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55078",
+                  "type": "button",
+                  "props": {
+                    "label": "Applications →",
+                    "action": "url",
+                    "url": "/upentra-apps",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-panel, #e4f7f1)"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc55084",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "32px",
+                    "bottom": "32px",
+                    "left": "32px",
+                    "right": "32px"
+                  },
+                  "mobile": {
+                    "top": "22px",
+                    "bottom": "22px",
+                    "left": "20px",
+                    "right": "20px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc55079",
+                  "type": "heading",
+                  "props": {
+                    "text": "Separate the recovery points",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "23px",
+                      "tablet": "23px",
+                      "mobile": "23px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55080",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Review the database name on each schedule so a working staging backup never masks a missing production copy.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55081",
+                  "type": "button",
+                  "props": {
+                    "label": "Backups →",
+                    "action": "url",
+                    "url": "/upentra-backups",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-panel, #e4f7f1)"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "example-databases"
+      }
+    },
+    {
+      "id": "uc7160",
+      "name": "Practical guide",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#f2f9f7"
+        },
+        "padding": {
+          "desktop": {
+            "top": "84px",
+            "bottom": "84px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc7154",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            },
+            "padding": {
+              "desktop": {
+                "bottom": "32px"
+              }
+            }
+          },
+          "columns": [
+            {
+              "id": "uc7155",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc7151",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "PRACTICAL GUIDE",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7152",
+                  "type": "heading",
+                  "props": {
+                    "text": "Prepare a database for an app",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "37px",
+                      "tablet": "37px",
+                      "mobile": "34px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7153",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "A separate database per application makes ownership easier to follow when several projects share a machine.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uc7156",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "22px",
+              "mobile": "16px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc7157",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc7142",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "01",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7143",
+                  "type": "heading",
+                  "props": {
+                    "text": "Select the engine",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7144",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Choose a server that runs the engine your project requires. Check whether the application expects MySQL or PostgreSQL.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc7158",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc7145",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "02",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7146",
+                  "type": "heading",
+                  "props": {
+                    "text": "Assign a user",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7147",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Create a database user for the application and grant access to the database it needs. Review the user list when ownership changes.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc7159",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc7148",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "03",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7149",
+                  "type": "heading",
+                  "props": {
+                    "text": "Plan the first backup",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7150",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Check that the application can connect. Schedule a database backup before importing orders, accounts or other production records.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "guide"
+      }
+    },
+    {
+      "id": "uc23210",
+      "name": "Protect your first import",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#ffffff"
+        },
+        "padding": {
+          "desktop": {
+            "top": "56px",
+            "bottom": "56px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc23207",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc23208",
+              "span": {
+                "desktop": 8,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc23204",
+                  "type": "heading",
+                  "props": {
+                    "text": "Protect your first import",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "30px",
+                      "tablet": "30px",
+                      "mobile": "30px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc23205",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Keep a known recovery point before changing tables. Review whether the most recent scheduled copy includes the changes you need.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc23209",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc23206",
+                  "type": "button",
+                  "props": {
+                    "label": "Review backups →",
+                    "action": "url",
+                    "url": "/upentra-backups",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uc280",
+      "name": "Next feature",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#f2f9f7"
+        },
+        "padding": {
+          "desktop": {
+            "top": "96px",
+            "bottom": "96px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "48px",
+            "bottom": "48px",
+            "left": "18px",
+            "right": "18px"
+          },
+          "tablet": {
+            "top": "67px",
+            "bottom": "67px",
+            "left": "5%",
+            "right": "5%"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc277",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "40px",
+              "mobile": "12px",
+              "tablet": "24px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc278",
+              "span": {
+                "desktop": 8,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc275",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Next in the tour",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc279",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc276",
+                  "type": "button",
+                  "props": {
+                    "label": "Backups  →",
+                    "action": "url",
+                    "url": "/upentra-backups",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    }
+  ]
+}

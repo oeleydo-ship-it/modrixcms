@@ -34,7 +34,7 @@ class ThemeDemo
     /**
      * What the demo contains, for the admin screen.
      *
-     * @return array{pages: list<string>, header: bool, footer: bool}|null
+     * @return array{pages: list<string>, header: bool, footer: bool, restoreColors: bool}|null
      */
     public function summary(Package $theme): ?array
     {
@@ -48,6 +48,7 @@ class ThemeDemo
             'pages' => array_map(fn (array $page): string => $page['title'], $demo['pages'] ?? []),
             'header' => isset($demo['header']),
             'footer' => isset($demo['footer']),
+            'restoreColors' => ($demo['restore_colors'] ?? false) === true,
         ];
     }
 
@@ -76,12 +77,15 @@ class ThemeDemo
 
         try {
             DB::transaction(function () use ($theme, $pages, $chrome, $setHome, $replace, $userId, &$result): void {
-                foreach ($chrome as $role => $document) {
-                    $this->chrome->install($role, $theme->name, $document, $this->documents);
+                if (($theme->manifest->data['demo']['restore_colors'] ?? false) === true) {
+                    $this->restoreColors($theme);
                 }
 
+                $targets = [];
+                $paths = [];
+                $reserved = array_column($pages, 'slug');
                 foreach ($pages as $order => $definition) {
-                    [$page, $created, $renamed] = $this->pageFor($theme, $definition, $replace);
+                    [$page, $created, $renamed] = $this->pageFor($theme, $definition, $replace, $reserved);
                     $page->fill([
                         'title' => $definition['title'],
                         'editor' => Page::EDITOR_BUILDER,
@@ -92,14 +96,28 @@ class ThemeDemo
                     ]);
                     $page->forceFill(['theme' => $theme->name])->save();
 
-                    $page = $this->documents->save($page->fresh(), $definition['document'], $page->fresh()->version, $userId, 'Before '.$theme->displayName().' demo');
-                    $page = $this->documents->publish($page->fresh(), $userId);
+                    $targets[$order] = $page;
+                    $paths['/'.$definition['slug']] = '/'.$page->slug;
 
                     $result[$created ? 'created' : 'updated']++;
 
                     if ($renamed) {
                         $result['renamed'][] = "{$definition['title']} → /{$page->slug}";
                     }
+                }
+
+                foreach ($chrome as $role => $document) {
+                    $this->chrome->install($role, $theme->name, $this->resolveLinks($document, $paths), $this->documents);
+                }
+
+                foreach ($pages as $order => $definition) {
+                    $page = $targets[$order]->fresh();
+                    $document = $this->resolveLinks($definition['document'], $paths);
+                    if ($page->slug !== $definition['slug']) {
+                        $document['demoSourceSlug'] = $definition['slug'];
+                    }
+                    $page = $this->documents->save($page, $document, $page->version, $userId, 'Before '.$theme->displayName().' demo');
+                    $page = $this->documents->publish($page->fresh(), $userId);
 
                     if ($setHome && ($definition['home'] ?? false)) {
                         Page::query()->whereKeyNot($page->id)->where('is_home', true)->update(['is_home' => false]);
@@ -115,14 +133,55 @@ class ThemeDemo
         return $result;
     }
 
+    private function restoreColors(Package $theme): void
+    {
+        $record = $theme->record;
+        if ($record === null) {
+            return;
+        }
+
+        $settings = $record->settings ?? [];
+        foreach ($theme->manifest->settings() as $field) {
+            if ($field['type'] === 'color' && isset($field['default'])) {
+                unset($settings[$field['name']]);
+            }
+        }
+
+        $colors = array_intersect_key(
+            $theme->manifest->data['design'] ?? [],
+            DesignTokens::schema()['colors']['fields'],
+        );
+        $design = array_diff_key($record->design ?? [], $colors);
+        $record->forceFill(['settings' => $settings ?: null, 'design' => $design ?: null]);
+        if ($record->isDirty()) {
+            $record->save();
+        }
+    }
+
+    /** @param array<string, string> $paths */
+    private function resolveLinks(array $document, array $paths): array
+    {
+        array_walk_recursive($document, function (mixed &$value, string|int $key) use ($paths): void {
+            if (is_string($value) && in_array($key, ['url', 'href', 'link'], true)) {
+                $path = substr($value, 0, strcspn($value, '?#'));
+                if (isset($paths[$path])) {
+                    $value = $paths[$path].substr($value, strlen($path));
+                }
+            }
+        });
+
+        return $document;
+    }
+
     /**
      * The page to fill: one imported earlier from this theme, one replaced on request, or a
      * new one (with a free address when the demo's is taken).
      *
      * @param  array<string, mixed>  $definition
+     * @param  list<string>  $reserved
      * @return array{0: Page, 1: bool, 2: bool} page, created, renamed
      */
-    private function pageFor(Package $theme, array $definition, bool $replace): array
+    private function pageFor(Package $theme, array $definition, bool $replace, array $reserved): array
     {
         $slug = $definition['slug'];
         $existing = Page::query()->regular()->where('slug', $slug)->first();
@@ -131,9 +190,20 @@ class ThemeDemo
             return [$existing, false, false];
         }
 
+        $previous = Page::query()->regular()->where('theme', $theme->name)
+            ->whereNotIn('slug', $reserved)->where('published_document->demoSourceSlug', $slug)->first();
+        if ($previous !== null) {
+            return [$previous, false, true];
+        }
+
         $free = $slug;
-        for ($n = 2; Page::query()->where('slug', $free)->exists(); $n++) {
-            $free = "{$slug}-{$n}";
+        if ($existing !== null) {
+            for ($n = 2; ; $n++) {
+                $free = "{$slug}-{$n}";
+                if (! in_array($free, $reserved, true) && ! Page::query()->where('slug', $free)->exists()) {
+                    break;
+                }
+            }
         }
 
         $page = new Page([

@@ -1,0 +1,12 @@
+.hero { background: var(--relay-panel); border-bottom: 4px solid var(--relay-mark); }
+.hero::before { content: none; }
+.hero h1 em { background: none; color: var(--relay-mark); }
+.hero h1, .hero .hero-grid > div:first-child > p { color: #fff; }
+.hero .btn-light { background: #fff; color: var(--site-heading); }
+.final-inner, .stats-brand, .newsletter-brand { background: var(--site-primary); }
+.accent-b, .post-cover, .testi-grid.layout-spotlight .testi-featured,
+[class*="accent-"] .gallery-art, .t1 i, .t2 i, .t3 i, .t4 i, .t5 i, .t6 i {
+    background: var(--site-primary-soft);
+    color: var(--site-heading);
+}
+.video-placeholder { background: var(--site-dark); }

@@ -1,0 +1,1945 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "uc338",
+      "name": "Marketplace",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#092c37"
+        },
+        "padding": {
+          "desktop": {
+            "top": "96px",
+            "bottom": "96px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "56px",
+            "bottom": "56px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc335",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "720px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc336",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc330",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "MARKETPLACE",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "#70ebcb"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                },
+                {
+                  "id": "uc331",
+                  "type": "heading",
+                  "props": {
+                    "text": "Find your next self-hosted app.",
+                    "level": "h1",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "56px",
+                      "tablet": "44px",
+                      "mobile": "34px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                },
+                {
+                  "id": "uc332",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Explore 58 applications across eight categories, from storefronts and publishing tools to monitoring and automation.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#d2e6e3"
+                    },
+                    "fontSize": {
+                      "desktop": "19px",
+                      "tablet": "19px",
+                      "mobile": "17px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                },
+                {
+                  "id": "uc333",
+                  "type": "button",
+                  "props": {
+                    "label": "Browse all 58 apps ↓",
+                    "action": "url",
+                    "url": "#apps",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "#70ebcb"
+                    },
+                    "color": {
+                      "desktop": "#092c37"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    },
+                    "margin": {
+                      "desktop": {
+                        "left": "auto",
+                        "right": "auto"
+                      }
+                    }
+                  }
+                },
+                {
+                  "id": "uc334",
+                  "type": "image",
+                  "props": {
+                    "src": "/extensions/themes/modrix/upentra/marketplace.jpg",
+                    "alt": "UpentraCloud Marketplace screen with sample project data",
+                    "caption": null,
+                    "link": null,
+                    "loading": "eager",
+                    "objectFit": "contain"
+                  },
+                  "style": {
+                    "width": {
+                      "desktop": "100%"
+                    },
+                    "borderRadius": {
+                      "desktop": "12px"
+                    },
+                    "margin": {
+                      "desktop": {
+                        "top": "14px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uc12006",
+      "name": "App directory",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#f2f9f7"
+        },
+        "padding": {
+          "desktop": {
+            "top": "62px",
+            "bottom": "62px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc12004",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc12005",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc12001",
+                  "type": "heading",
+                  "props": {
+                    "text": "All marketplace apps",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "37px",
+                      "tablet": "37px",
+                      "mobile": "34px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc12002",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Filter by category or search for a task. Each card shows the packaged version and minimum server memory.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc12003",
+                  "type": "custom_code",
+                  "name": "Searchable app directory",
+                  "props": {
+                    "html": "<div id=\"uc-market\"><div class=\"uc-controls\"><input type=\"search\" placeholder=\"Search by app name or description\" aria-label=\"Search apps\"><select aria-label=\"Filter apps by category\"><option value=\"\">All categories</option><option value=\"analytics\">Analytics (5)</option><option value=\"automation\">Automation (2)</option><option value=\"cms\">CMS (11)</option><option value=\"crm\">CRM (7)</option><option value=\"dev_tools\">Dev tools (17)</option><option value=\"ecommerce\">Ecommerce (9)</option><option value=\"erp\">ERP (6)</option><option value=\"helpdesk\">Helpdesk (1)</option></select><button type=\"button\">Reset</button></div><p role=\"status\">58 apps</p><div class=\"uc-grid\"><article data-category=\"automation\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-workflow\" aria-hidden=\"true\"><rect width=\"8\" height=\"8\" x=\"3\" y=\"3\" rx=\"2\"></rect><path d=\"M7 11v4a2 2 0 0 0 2 2h4\"></path><rect width=\"8\" height=\"8\" x=\"13\" y=\"13\" rx=\"2\"></rect></svg><div><h3>Activepieces</h3><small>Automation</small></div></div><p>Open-source no-code business automation platform with visual workflows and AI integrations.</p><footer><span>Version 0.40.0</span><span>1 GB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#F86A2B\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M16 7l8.5 17H20l-4-8.2L12 24H7.5L16 7z\" stroke=\"none\"></path></g></svg><div><h3>Appsmith</h3><small>Dev tools</small></div></div><p>Build internal tools and admin panels on top of your data.</p><footer><span>Version 1.50</span><span>4 GB RAM</span></footer></article><article data-category=\"ecommerce\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#0041FF\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M10 13h12l-1 11H11l-1-11zm3 0v-1.5a3 3 0 016 0V13\" fill=\"none\" stroke-width=\"2\" stroke-linejoin=\"round\"></path></g></svg><div><h3>Bagisto</h3><small>Ecommerce</small></div></div><p>Open-source Laravel eCommerce store with catalog, checkout, multi-currency and an admin panel.</p><footer><span>Version 2.5.2</span><span>1.5 GB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-table\" aria-hidden=\"true\"><path d=\"M12 3v18\"></path><rect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\"></rect><path d=\"M3 9h18\"></path><path d=\"M3 15h18\"></path></svg><div><h3>Baserow</h3><small>Dev tools</small></div></div><p>A no-code database with a spreadsheet-like interface, forms and a REST API; an open-source Airtable alternative.</p><footer><span>Version 2.4.3</span><span>2 GB RAM</span></footer></article><article data-category=\"cms\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-newspaper\" aria-hidden=\"true\"><path d=\"M15 18h-5\"></path><path d=\"M18 14h-8\"></path><path d=\"M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2\"></path><rect width=\"8\" height=\"4\" x=\"10\" y=\"6\" rx=\"1\"></rect></svg><div><h3>BookStack</h3><small>CMS</small></div></div><p>Simple, self-hosted wiki and documentation platform organized into books, chapters, and pages.</p><footer><span>Version 24.12.1</span><span>512 MB RAM</span></footer></article><article data-category=\"helpdesk\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#1F93FF\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M16 7.5c-4.7 0-8.5 3.6-8.5 8 0 1.9.7 3.6 1.9 5L8 24.5l4.4-1.2c1.1.5 2.3.7 3.6.7 4.7 0 8.5-3.6 8.5-8s-3.8-8.5-8.5-8.5z\" stroke=\"none\"></path></g></svg><div><h3>Chatwoot</h3><small>Helpdesk</small></div></div><p>Customer support inbox for live chat, email and social channels.</p><footer><span>Version 3.16.0</span><span>2 GB RAM</span></footer></article><article data-category=\"crm\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-blocks\" aria-hidden=\"true\"><path d=\"M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2\"></path><rect x=\"14\" y=\"2\" width=\"8\" height=\"8\" rx=\"1\"></rect></svg><div><h3>Corteza</h3><small>CRM</small></div></div><p>A low-code platform that ships with a ready-made CRM and service desk you can reshape without code.</p><footer><span>Version 2026.9.0</span><span>1 GB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#6644FF\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M11 9.5c3.5-1.5 7.5-.5 10.5 2.5 2 2 2.8 4.5 2.2 6.8-.5 2-2.2 3.2-4.2 3.2H12l-3.5-3.5c2-1.8 2.5-4.5 1.2-6.8l1.3-2.2z\" stroke=\"none\"></path></g></svg><div><h3>Directus</h3><small>Dev tools</small></div></div><p>A headless CMS and data studio with REST and GraphQL APIs.</p><footer><span>Version 11.3.5</span><span>512 MB RAM</span></footer></article><article data-category=\"erp\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-briefcase\" aria-hidden=\"true\"><path d=\"M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"></path><rect width=\"20\" height=\"14\" x=\"2\" y=\"6\" rx=\"2\"></rect></svg><div><h3>Dolibarr</h3><small>ERP</small></div></div><p>ERP and CRM for small businesses with invoicing, stock, projects and HR.</p><footer><span>Version 24.0.4</span><span>512 MB RAM</span></footer></article><article data-category=\"cms\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-droplet\" aria-hidden=\"true\"><path d=\"M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z\"></path></svg><div><h3>Drupal</h3><small>CMS</small></div></div><p>An enterprise-grade CMS for complex sites.</p><footer><span>Version 11.3.23</span><span>512 MB RAM</span></footer></article><article data-category=\"erp\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#0089FF\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M9.5 9h13v3.5h-9v2.2h7.5v3.2h-7.5v2.6h9V24h-13V9z\" stroke=\"none\"></path></g></svg><div><h3>ERPNext</h3><small>ERP</small></div></div><p>Accounting, inventory, sales, HR and manufacturing in one ERP.</p><footer><span>Version 15.38.0</span><span>4 GB RAM</span></footer></article><article data-category=\"crm\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-users\" aria-hidden=\"true\"><path d=\"M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2\"></path><path d=\"M16 3.128a4 4 0 0 1 0 7.744\"></path><path d=\"M22 21v-2a4 4 0 0 0-3-3.87\"></path><circle cx=\"9\" cy=\"7\" r=\"4\"></circle></svg><div><h3>EspoCRM</h3><small>CRM</small></div></div><p>A CRM for contacts, leads, opportunities and customer support.</p><footer><span>Version 10.1.4</span><span>1 GB RAM</span></footer></article><article data-category=\"ecommerce\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-box\" aria-hidden=\"true\"><path d=\"M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"></path><path d=\"m3.3 7 8.7 5 8.7-5\"></path><path d=\"M12 22V12\"></path></svg><div><h3>EverShop</h3><small>Ecommerce</small></div></div><p>Modern open-source online store in Node.js and React, with catalog, checkout, promotions and an admin panel.</p><footer><span>Version 2.4.0</span><span>1 GB RAM</span></footer></article><article data-category=\"cms\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#E7672E\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M9 8h15l-3 4.5H13v3h6.5l-2.5 4H13v5.5L9 22V8z\" stroke=\"none\"></path></g></svg><div><h3>Flarum</h3><small>CMS</small></div></div><p>A simple, fast community forum.</p><footer><span>Version 1.8.20</span><span>512 MB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-file-code\" aria-hidden=\"true\"><path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"></path><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"></path><path d=\"M10 12.5 8 15l2 2.5\"></path><path d=\"m14 12.5 2 2.5-2 2.5\"></path></svg><div><h3>Forgejo</h3><small>Dev tools</small></div></div><p>Lightweight, community-driven open-source Git forge with issues, pull requests, and CI actions.</p><footer><span>Version 9.0.3</span><span>512 MB RAM</span></footer></article><article data-category=\"crm\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-handshake\" aria-hidden=\"true\"><path d=\"m11 17 2 2a1 1 0 1 0 3-3\"></path><path d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\"></path><path d=\"m21 3 1 11h-2\"></path><path d=\"M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3\"></path><path d=\"M3 4h8\"></path></svg><div><h3>Frappe CRM</h3><small>CRM</small></div></div><p>A modern sales CRM for leads, deals, contacts and notes, with email and calling built in.</p><footer><span>Version 16.5.1</span><span>2 GB RAM</span></footer></article><article data-category=\"cms\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-newspaper\" aria-hidden=\"true\"><path d=\"M15 18h-5\"></path><path d=\"M18 14h-8\"></path><path d=\"M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2\"></path><rect width=\"8\" height=\"4\" x=\"10\" y=\"6\" rx=\"1\"></rect></svg><div><h3>FreshRSS</h3><small>CMS</small></div></div><p>Fast, self-hosted RSS and Atom feed aggregator with web reader and API support.</p><footer><span>Version 1.25.0</span><span>256 MB RAM</span></footer></article><article data-category=\"cms\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#15171A\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><rect x=\"8\" y=\"8\" width=\"6\" height=\"4\" rx=\"1\" stroke=\"none\"></rect><rect x=\"16\" y=\"8\" width=\"8\" height=\"4\" rx=\"1\" stroke=\"none\"></rect><rect x=\"8\" y=\"14\" width=\"16\" height=\"4\" rx=\"1\" stroke=\"none\"></rect><rect x=\"8\" y=\"20\" width=\"10\" height=\"4\" rx=\"1\" stroke=\"none\"></rect><rect x=\"20\" y=\"20\" width=\"4\" height=\"4\" rx=\"1\" stroke=\"none\"></rect></g></svg><div><h3>Ghost</h3><small>CMS</small></div></div><p>A publishing platform for blogs and newsletters.</p><footer><span>Version 5.105.0</span><span>1 GB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#609926\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M10 11h11v8.5a4.5 4.5 0 01-4.5 4.5H14.5A4.5 4.5 0 0110 19.5V11zm11 1.5h2a2 2 0 010 4h-2v-4z\" stroke=\"none\"></path></g></svg><div><h3>Gitea</h3><small>Dev tools</small></div></div><p>Lightweight, self-hosted Git service with pull requests, issue tracking, and CI actions.</p><footer><span>Version 1.22.6</span><span>512 MB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-activity\" aria-hidden=\"true\"><path d=\"M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2\"></path></svg><div><h3>GlitchTip</h3><small>Dev tools</small></div></div><p>Open-source Sentry-compatible error tracking, performance monitoring, and uptime alerts.</p><footer><span>Version 4.1.4</span><span>1 GB RAM</span></footer></article><article data-category=\"analytics\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-chart-line lucide-line-chart\" aria-hidden=\"true\"><path d=\"M3 3v16a2 2 0 0 0 2 2h16\"></path><path d=\"m19 9-5 5-4-4-3 3\"></path></svg><div><h3>Grafana</h3><small>Analytics</small></div></div><p>Open-source observability, metrics visualization, and alerting dashboards.</p><footer><span>Version 11.4.0</span><span>512 MB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-heart-pulse\" aria-hidden=\"true\"><path d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\"></path><path d=\"M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27\"></path></svg><div><h3>Healthchecks</h3><small>Dev tools</small></div></div><p>Get alerted when your cron jobs and scheduled tasks stop checking in.</p><footer><span>Version 5.0.3</span><span>512 MB RAM</span></footer></article><article data-category=\"cms\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-file-text\" aria-hidden=\"true\"><path d=\"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z\"></path><path d=\"M14 2v5a1 1 0 0 0 1 1h5\"></path><path d=\"M10 9H8\"></path><path d=\"M16 13H8\"></path><path d=\"M16 17H8\"></path></svg><div><h3>HedgeDoc</h3><small>CMS</small></div></div><p>Collaborative Markdown notes you can edit together in real time, with slides and diagrams.</p><footer><span>Version 1.12.3</span><span>512 MB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-send\" aria-hidden=\"true\"><path d=\"M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z\"></path><path d=\"m21.854 2.147-10.94 10.939\"></path></svg><div><h3>Hoppscotch</h3><small>Dev tools</small></div></div><p>An open-source API client for REST, GraphQL and WebSocket requests.</p><footer><span>Version 2026.11.0</span><span>2 GB RAM</span></footer></article><article data-category=\"ecommerce\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#1D2229\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M9 10h14v3.5H13.5V16H21v3.5h-7.5V23H9V10z\" stroke=\"none\"></path></g></svg><div><h3>Invoice Ninja</h3><small>Ecommerce</small></div></div><p>Invoices, quotes, payments and expenses for freelancers and small businesses.</p><footer><span>Version 5.13.56</span><span>1 GB RAM</span></footer></article><article data-category=\"cms\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-globe\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"></path><path d=\"M2 12h20\"></path></svg><div><h3>Joomla</h3><small>CMS</small></div></div><p>A flexible CMS for websites and online publications.</p><footer><span>Version 5.4.10</span><span>512 MB RAM</span></footer></article><article data-category=\"erp\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-clock\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M12 6v6l4 2\"></path></svg><div><h3>Kimai</h3><small>ERP</small></div></div><p>Time tracking for freelancers and teams, with projects, rates, reports and invoices.</p><footer><span>Version 2.74.0</span><span>512 MB RAM</span></footer></article><article data-category=\"crm\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-mail\" aria-hidden=\"true\"><path d=\"m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7\"></path><rect x=\"2\" y=\"4\" width=\"20\" height=\"16\" rx=\"2\"></rect></svg><div><h3>Listmonk</h3><small>CRM</small></div></div><p>Fast newsletter and mailing list manager with campaigns, templates and analytics.</p><footer><span>Version 6.2.0</span><span>256 MB RAM</span></footer></article><article data-category=\"analytics\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#3152A0\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M8 22V10h3.5l4.5 6.5L20.5 10H24v12h-3.2v-6.8l-4.8 6.8-4.8-6.8V22H8z\" stroke=\"none\"></path></g></svg><div><h3>Matomo</h3><small>Analytics</small></div></div><p>Ethical, full-featured open-source web analytics platform with full data ownership.</p><footer><span>Version 5.2.1</span><span>512 MB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-messages-square\" aria-hidden=\"true\"><path d=\"M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z\"></path><path d=\"M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1\"></path></svg><div><h3>Mattermost</h3><small>Dev tools</small></div></div><p>Team chat with channels, threads, file sharing and integrations (Team Edition).</p><footer><span>Version 12.1.0</span><span>2 GB RAM</span></footer></article><article data-category=\"crm\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#4E5D9D\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M8.5 23V10l7.5 7 7.5-7v13h-3.2v-6.5l-4.3 4-4.3-4V23H8.5z\" stroke=\"none\"></path></g></svg><div><h3>Mautic</h3><small>CRM</small></div></div><p>Marketing automation for email campaigns, contacts and landing pages.</p><footer><span>Version 5.2.1</span><span>1 GB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#FF5CAA\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M8.5 22l3.8-12h3.4L11.9 22H8.5zm5.8 0l3.8-12h3.4L17.7 22h-3.4zm5.8 0l2.4-7.6h3.2L23.3 22h-3.2z\" stroke=\"none\"></path></g></svg><div><h3>Meilisearch</h3><small>Dev tools</small></div></div><p>A fast, typo-tolerant search engine with a simple API.</p><footer><span>Version 1.12.0</span><span>256 MB RAM</span></footer></article><article data-category=\"analytics\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#509EE3\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><circle cx=\"11\" cy=\"11\" r=\"2\" stroke=\"none\"></circle><circle cx=\"16\" cy=\"11\" r=\"2\" stroke=\"none\"></circle><circle cx=\"21\" cy=\"11\" r=\"2\" stroke=\"none\"></circle><circle cx=\"11\" cy=\"16\" r=\"2\" stroke=\"none\"></circle><circle cx=\"16\" cy=\"16\" r=\"2\" stroke=\"none\"></circle><circle cx=\"21\" cy=\"16\" r=\"2\" stroke=\"none\"></circle><circle cx=\"11\" cy=\"21\" r=\"2\" stroke=\"none\"></circle><circle cx=\"21\" cy=\"21\" r=\"2\" stroke=\"none\"></circle></g></svg><div><h3>Metabase</h3><small>Analytics</small></div></div><p>Open-source business intelligence, dashboards, and visual SQL queries for your team.</p><footer><span>Version 0.52.8</span><span>1 GB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#C72C48\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M8.5 23V9h3.2l4.3 7.5L20.3 9h3.2v14h-3V14.5L16 22l-4.5-7.5V23h-3z\" stroke=\"none\"></path></g></svg><div><h3>MinIO</h3><small>Dev tools</small></div></div><p>High-performance, S3-compatible open-source object storage with web console.</p><footer><span>Version 2025.01.20</span><span>512 MB RAM</span></footer></article><article data-category=\"ecommerce\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#4F46E5\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M9 23V9h3.2l3.8 6.2L19.8 9H23v14h-3.2v-8.6L16 20.4l-3.8-6V23H9z\" stroke=\"none\"></path></g></svg><div><h3>Modrix Commerce</h3><small>Ecommerce</small></div></div><p>Modular, open-source eCommerce on Laravel, with storefront, catalog, orders, payments, themes and modules.</p><footer><span>Version 1.2.2</span><span>1 GB RAM</span></footer></article><article data-category=\"crm\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-contact\" aria-hidden=\"true\"><path d=\"M16 2v2\"></path><path d=\"M7 21v-2a2 2 0 012-2h6a2 2 0 012 2v2\"></path><path d=\"M8 2v2\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle><rect x=\"3\" y=\"3\" width=\"18\" height=\"18\" rx=\"2\"></rect></svg><div><h3>Monica</h3><small>CRM</small></div></div><p>A personal CRM to remember the people in your life, with contacts, notes, reminders, gifts and activities.</p><footer><span>Version 4.1.2</span><span>512 MB RAM</span></footer></article><article data-category=\"automation\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#EA4B71\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><circle cx=\"9.5\" cy=\"16\" r=\"2.6\" fill=\"none\" stroke-width=\"2\"></circle><circle cx=\"16.5\" cy=\"11\" r=\"2.6\" fill=\"none\" stroke-width=\"2\"></circle><circle cx=\"22.5\" cy=\"16\" r=\"2.6\" fill=\"none\" stroke-width=\"2\"></circle><circle cx=\"16.5\" cy=\"21\" r=\"2.6\" fill=\"none\" stroke-width=\"2\"></circle><path d=\"M12 14.5l2.2-1.8M12 17.5l2.2 1.8M19 12.5l1.6 1.5M19 19.5l1.6-1.5\" fill=\"none\" stroke-width=\"1.8\" stroke-linecap=\"round\"></path></g></svg><div><h3>n8n</h3><small>Automation</small></div></div><p>Workflow automation that connects your apps and APIs.</p><footer><span>Version 1.70.0</span><span>512 MB RAM</span></footer></article><article data-category=\"cms\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-box\" aria-hidden=\"true\"><path d=\"M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"></path><path d=\"m3.3 7 8.7 5 8.7-5\"></path><path d=\"M12 22V12\"></path></svg><div><h3>Nextcloud</h3><small>CMS</small></div></div><p>Open-source file sync, cloud drive, calendar, and team collaboration suite.</p><footer><span>Version 30.0.4</span><span>1 GB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#2A5AF5\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><rect x=\"8\" y=\"8\" width=\"7\" height=\"7\" rx=\"1.5\" stroke=\"none\"></rect><rect x=\"17\" y=\"8\" width=\"7\" height=\"7\" rx=\"1.5\" stroke=\"none\" opacity=\"0.7\"></rect><rect x=\"8\" y=\"17\" width=\"7\" height=\"7\" rx=\"1.5\" stroke=\"none\" opacity=\"0.7\"></rect><rect x=\"17\" y=\"17\" width=\"7\" height=\"7\" rx=\"1.5\" stroke=\"none\"></rect></g></svg><div><h3>NocoDB</h3><small>Dev tools</small></div></div><p>Turn a database into a smart spreadsheet with forms, views and an API.</p><footer><span>Version 0.258.0</span><span>512 MB RAM</span></footer></article><article data-category=\"ecommerce\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#1F6FB2\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M8 10h2.5l2 9h9l2-6.5H12\" fill=\"none\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path><circle cx=\"14\" cy=\"23\" r=\"1.6\" stroke=\"none\"></circle><circle cx=\"20.5\" cy=\"23\" r=\"1.6\" stroke=\"none\"></circle></g></svg><div><h3>nopCommerce</h3><small>Ecommerce</small></div></div><p>Open-source ASP.NET Core eCommerce store with catalog, checkout, discounts and multi-store support.</p><footer><span>Version 5.00.1</span><span>1.5 GB RAM</span></footer></article><article data-category=\"erp\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#714B67\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><circle cx=\"11.5\" cy=\"16\" r=\"4\" fill=\"none\" stroke-width=\"2.4\"></circle><circle cx=\"20.5\" cy=\"16\" r=\"4\" fill=\"none\" stroke-width=\"2.4\"></circle></g></svg><div><h3>Odoo</h3><small>ERP</small></div></div><p>Open-source all-in-one ERP, CRM, accounting, inventory, and eCommerce suite.</p><footer><span>Version 18.0</span><span>1 GB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#1A67A3\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><circle cx=\"16\" cy=\"16\" r=\"7.5\" fill=\"none\" stroke-width=\"3.5\"></circle></g></svg><div><h3>OpenProject</h3><small>Dev tools</small></div></div><p>Project management with work packages, Gantt charts and boards.</p><footer><span>Version 15.1.0</span><span>4 GB RAM</span></footer></article><article data-category=\"erp\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-layout-dashboard\" aria-hidden=\"true\"><rect width=\"7\" height=\"9\" x=\"3\" y=\"3\" rx=\"1\"></rect><rect width=\"7\" height=\"5\" x=\"14\" y=\"3\" rx=\"1\"></rect><rect width=\"7\" height=\"9\" x=\"14\" y=\"12\" rx=\"1\"></rect><rect width=\"7\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\"></rect></svg><div><h3>Paperless-ngx</h3><small>ERP</small></div></div><p>Open-source document management system with OCR, tagging, and full-text search.</p><footer><span>Version 2.14.2</span><span>1 GB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#18181B\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M16 6.5l7 5.5v12.5H9V12l7-5.5zm0 3.6L12 13.2V21h8v-7.8L16 10.1z\" stroke=\"none\"></path></g></svg><div><h3>Penpot</h3><small>Dev tools</small></div></div><p>Open-source design and prototyping for teams.</p><footer><span>Version 2.4.3</span><span>2 GB RAM</span></footer></article><article data-category=\"analytics\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#5850EC\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M11 24V9h5.8c3.6 0 6.2 2.2 6.2 5.4 0 3.2-2.6 5.4-6.2 5.4H14.5V24H11zm3.5-7.4h2.1c1.7 0 2.8-.9 2.8-2.2s-1.1-2.2-2.8-2.2h-2.1v4.4z\" stroke=\"none\"></path></g></svg><div><h3>Plausible</h3><small>Analytics</small></div></div><p>Privacy-friendly website analytics without cookies.</p><footer><span>Version 2.1.4</span><span>2 GB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-database\" aria-hidden=\"true\"><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"></ellipse><path d=\"M3 5V19A9 3 0 0 0 21 19V5\"></path><path d=\"M3 12A9 3 0 0 0 21 12\"></path></svg><div><h3>PocketBase</h3><small>Dev tools</small></div></div><p>Open-source backend in a single binary with realtime database, auth, and file storage.</p><footer><span>Version 0.25.0</span><span>256 MB RAM</span></footer></article><article data-category=\"ecommerce\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#DF0067\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M11 9h6.2c3.4 0 5.8 2 5.8 5.2s-2.4 5.2-5.8 5.2H14.5V24H11V9zm3.5 7.4h2.5c1.6 0 2.6-.8 2.6-2.2S18.6 12 17 12h-2.5v4.4z\" stroke=\"none\"></path></g></svg><div><h3>PrestaShop</h3><small>Ecommerce</small></div></div><p>Free, open-source eCommerce platform with storefront, catalog, orders, and payment modules.</p><footer><span>Version 8.2.0</span><span>1 GB RAM</span></footer></article><article data-category=\"ecommerce\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#111827\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M11 10h13l-3 12H8l3-12z\" fill=\"none\" stroke-width=\"2.2\" stroke-linejoin=\"round\"></path></g></svg><div><h3>Saleor</h3><small>Ecommerce</small></div></div><p>Headless, GraphQL-first open-source commerce platform with a full admin dashboard.</p><footer><span>Version 3.23.46</span><span>2 GB RAM</span></footer></article><article data-category=\"ecommerce\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-box\" aria-hidden=\"true\"><path d=\"M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"></path><path d=\"m3.3 7 8.7 5 8.7-5\"></path><path d=\"M12 22V12\"></path></svg><div><h3>Spree Commerce</h3><small>Ecommerce</small></div></div><p>Open-source Rails commerce platform with multi-store, B2B, marketplace sellers and a modern admin dashboard.</p><footer><span>Version 6.0.7</span><span>1.5 GB RAM</span></footer></article><article data-category=\"cms\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#4945FF\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><path d=\"M11 8h13v13l-5-5v-3h-3l-5-5zm5 8v8l-5-5v-3h5z\" stroke=\"none\"></path></g></svg><div><h3>Strapi</h3><small>CMS</small></div></div><p>An open-source headless CMS for building content APIs.</p><footer><span>Version 5.0.0</span><span>2 GB RAM</span></footer></article><article data-category=\"crm\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-layout-dashboard\" aria-hidden=\"true\"><rect width=\"7\" height=\"9\" x=\"3\" y=\"3\" rx=\"1\"></rect><rect width=\"7\" height=\"5\" x=\"14\" y=\"3\" rx=\"1\"></rect><rect width=\"7\" height=\"9\" x=\"14\" y=\"12\" rx=\"1\"></rect><rect width=\"7\" height=\"5\" x=\"3\" y=\"16\" rx=\"1\"></rect></svg><div><h3>Twenty CRM</h3><small>CRM</small></div></div><p>Modern open-source CRM built for customizable pipelines, contacts, and team workflows.</p><footer><span>Version 0.40.0</span><span>2 GB RAM</span></footer></article><article data-category=\"analytics\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#111827\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><circle cx=\"16\" cy=\"16\" r=\"8\" fill=\"none\" stroke-width=\"2\"></circle><path d=\"M8.5 16c0 4.1 3.4 7.5 7.5 7.5s7.5-3.4 7.5-7.5H8.5z\" stroke=\"none\"></path></g></svg><div><h3>Umami</h3><small>Analytics</small></div></div><p>Simple, fast, privacy-focused alternative to Google Analytics.</p><footer><span>Version 2.15.1</span><span>512 MB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#5CDD8B\"></rect><g fill=\"#0B2E1A\" stroke=\"#0B2E1A\"><circle cx=\"16\" cy=\"16\" r=\"8.5\" fill=\"none\" stroke-width=\"2.2\"></circle><path d=\"M11 16.5l3.2 3.2 6.8-7\" fill=\"none\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></g></svg><div><h3>Uptime Kuma</h3><small>Dev tools</small></div></div><p>Fancy self-hosted monitoring tool and status page for websites, APIs, and TCP services.</p><footer><span>Version 1.23.16</span><span>256 MB RAM</span></footer></article><article data-category=\"dev_tools\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-box\" aria-hidden=\"true\"><path d=\"M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"></path><path d=\"m3.3 7 8.7 5 8.7-5\"></path><path d=\"M12 22V12\"></path></svg><div><h3>Vaultwarden</h3><small>Dev tools</small></div></div><p>Lightweight, open-source Bitwarden-compatible password manager for teams and individuals.</p><footer><span>Version 1.32.7</span><span>256 MB RAM</span></footer></article><article data-category=\"erp\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-kanban\" aria-hidden=\"true\"><path d=\"M5 3v14\"></path><path d=\"M12 3v8\"></path><path d=\"M19 3v18\"></path></svg><div><h3>Vikunja</h3><small>ERP</small></div></div><p>Open-source to-do app, Kanban board, and team task management platform.</p><footer><span>Version 0.24.6</span><span>512 MB RAM</span></footer></article><article data-category=\"cms\"><div><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-book-open\" aria-hidden=\"true\"><path d=\"M12 5v16\"></path><path d=\"M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z\"></path></svg><div><h3>Wiki.js</h3><small>CMS</small></div></div><p>A modern, powerful wiki with a Markdown and visual editor, search and fine-grained permissions.</p><footer><span>Version 2.5.314</span><span>512 MB RAM</span></footer></article><article data-category=\"ecommerce\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#7F54B3\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><rect x=\"6\" y=\"9\" width=\"20\" height=\"12\" rx=\"3\" stroke=\"none\"></rect><path d=\"M13 21l3 3v-3\" stroke=\"none\"></path><path d=\"M9.5 12.5l1.2 5 1.8-3.6 1.8 3.6 1.2-5m2.5 2.5a1.6 1.6 0 103.2 0 1.6 1.6 0 10-3.2 0\" fill=\"none\" stroke=\"#7F54B3\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></g></svg><div><h3>WooCommerce</h3><small>Ecommerce</small></div></div><p>Open-source online store built on WordPress, with products, cart, checkout and payments.</p><footer><span>Version 11.3.1</span><span>1 GB RAM</span></footer></article><article data-category=\"cms\"><div><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\" class=\"\"><rect width=\"32\" height=\"32\" rx=\"7\" fill=\"#21759B\"></rect><g fill=\"#FFFFFF\" stroke=\"#FFFFFF\"><circle cx=\"16\" cy=\"16\" r=\"10.5\" fill=\"none\" stroke-width=\"1.8\"></circle><path d=\"M9.2 11.8l3.5 10.2 2.4-6.7-2.2-5.6h-2.1m5.3 0l2.4 6.5 2.4-6.5h-2m3.4 2.1l-3 8.1 3.3-1.9a8.5 8.5 0 00-.3-6.2z\" fill=\"none\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"></path></g></svg><div><h3>WordPress</h3><small>CMS</small></div></div><p>The world's most popular website and blog builder.</p><footer><span>Version 6.7.1</span><span>512 MB RAM</span></footer></article></div></div>",
+                    "css": "\n#uc-market{font:16px/1.55 Inter,system-ui,sans-serif;color:#103532}\n#uc-market .uc-controls{display:flex;gap:12px;flex-wrap:wrap}\n#uc-market :is(input,select,button){font:inherit;color:inherit;background:white;border:1px solid #b4d5cf;padding:12px 16px;border-radius:10px;min-width:0}\n#uc-market input{flex:1 1 320px}\n#uc-market button{cursor:pointer;background:#092c37;color:white;border:0}\n#uc-market :focus-visible{outline:3px solid #088672;outline-offset:2px}\n#uc-market [role=status]{margin:20px 0;color:#425f60;font-size:15px}\n#uc-market .uc-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}\n#uc-market article:not([hidden]){display:flex;flex-direction:column;gap:16px;min-height:220px;padding:24px;border-radius:16px;border:1px solid #d7e8e4;background:white}\n#uc-market article[hidden]{display:none}\n#uc-market article>div{display:flex;align-items:center;gap:14px}\n#uc-market svg{flex:none;width:44px;height:44px;color:#056555}\n#uc-market h3{margin:0;font:700 19px/1.25 Inter,system-ui,sans-serif;color:#103532}\n#uc-market small{color:#425f60;font-size:13px}\n#uc-market article p{margin:0;color:#425f60;font-size:15px}\n#uc-market footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;border-top:1px solid #d7e8e4;padding:14px 0 0;margin-top:auto;font-size:13px;color:#103532;background:white}\n@media(max-width:600px){#uc-market select{flex:1}}\n",
+                    "js": "(()=>{\n const root=document.getElementById('uc-market');\n if(!root || root.dataset.ready) return;\n root.dataset.ready='true';\n const input=root.querySelector('input'), category=root.querySelector('select'), cards=[...root.querySelectorAll('article')];\n function update(){\n   const term=input.value.toLowerCase().trim();\n   let count=0;\n   for(const card of cards){\n     card.hidden=Boolean(category.value && card.dataset.category!==category.value) || !card.textContent.toLowerCase().includes(term);\n     if(!card.hidden) count++;\n   }\n   root.querySelector('[role=status]').textContent=count===0?'No apps found. Try another search or reset the filters.':count+' of '+cards.length+' apps';\n }\n input.addEventListener('input',update);\n category.addEventListener('change',update);\n root.querySelector('button').addEventListener('click',()=>{input.value='';category.value='';update();input.focus()});\n update();\n})();",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "apps"
+      }
+    },
+    {
+      "id": "uc346",
+      "name": "How to use Marketplace",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#ffffff"
+        },
+        "padding": {
+          "desktop": {
+            "top": "114px",
+            "bottom": "114px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "57px",
+            "bottom": "57px",
+            "left": "18px",
+            "right": "18px"
+          },
+          "tablet": {
+            "top": "80px",
+            "bottom": "80px",
+            "left": "5%",
+            "right": "5%"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc343",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "40px",
+              "mobile": "12px",
+              "tablet": "24px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc344",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc339",
+                  "type": "heading",
+                  "props": {
+                    "text": "Publish or sell",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "29px",
+                      "tablet": "29px",
+                      "mobile": "29px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc340",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Compare Ghost for an editorial site with Modrix Commerce for a store that needs product and order management.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "18px",
+                      "tablet": "18px",
+                      "mobile": "18px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc345",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc341",
+                  "type": "heading",
+                  "props": {
+                    "text": "Add observability",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "29px",
+                      "tablet": "29px",
+                      "mobile": "29px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc342",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Use Uptime Kuma to track availability or Grafana to visualize metrics. Check available memory first.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "18px",
+                      "tablet": "18px",
+                      "mobile": "18px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uc55120",
+      "name": "Choose a publishing platform",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#092c37"
+        },
+        "padding": {
+          "desktop": {
+            "top": "72px",
+            "bottom": "72px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc55118",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            },
+            "padding": {
+              "desktop": {
+                "bottom": "32px"
+              }
+            }
+          },
+          "columns": [
+            {
+              "id": "uc55119",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc55115",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "TEMPLATE COMPARISON",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "#70ebcb"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55116",
+                  "type": "heading",
+                  "props": {
+                    "text": "Choose a publishing platform",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "36px",
+                      "tablet": "36px",
+                      "mobile": "34px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55117",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "The right choice depends on how your team edits and distributes content. Compare the publishing workflow before comparing server sizes.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#d2e6e3"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uc55112",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc55113",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "32px",
+                    "bottom": "32px",
+                    "left": "32px",
+                    "right": "32px"
+                  },
+                  "mobile": {
+                    "top": "22px",
+                    "bottom": "22px",
+                    "left": "20px",
+                    "right": "20px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc55106",
+                  "type": "heading",
+                  "props": {
+                    "text": "Ghost for newsletters",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "23px",
+                      "tablet": "23px",
+                      "mobile": "23px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55107",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Consider Ghost when articles and subscriber emails are the main product. Plan the domain readers will use.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55108",
+                  "type": "button",
+                  "props": {
+                    "label": "Domains & SSL →",
+                    "action": "url",
+                    "url": "/upentra-domains",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-panel, #e4f7f1)"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc55114",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "32px",
+                    "bottom": "32px",
+                    "left": "32px",
+                    "right": "32px"
+                  },
+                  "mobile": {
+                    "top": "22px",
+                    "bottom": "22px",
+                    "left": "20px",
+                    "right": "20px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc55109",
+                  "type": "heading",
+                  "props": {
+                    "text": "WordPress for flexible sites",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "23px",
+                      "tablet": "23px",
+                      "mobile": "23px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55110",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Consider WordPress when the site depends on themes and plugins. Include uploads and database content in the backup plan.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc55111",
+                  "type": "button",
+                  "props": {
+                    "label": "Backups →",
+                    "action": "url",
+                    "url": "/upentra-backups",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-panel, #e4f7f1)"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "example-marketplace"
+      }
+    },
+    {
+      "id": "uc7198",
+      "name": "Practical guide",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#f2f9f7"
+        },
+        "padding": {
+          "desktop": {
+            "top": "84px",
+            "bottom": "84px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc7192",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            },
+            "padding": {
+              "desktop": {
+                "bottom": "32px"
+              }
+            }
+          },
+          "columns": [
+            {
+              "id": "uc7193",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc7189",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "PRACTICAL GUIDE",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7190",
+                  "type": "heading",
+                  "props": {
+                    "text": "Match a template to a project",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "37px",
+                      "tablet": "37px",
+                      "mobile": "34px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7191",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Start with the job you want the software to do, then compare the resources each package needs.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uc7194",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "22px",
+              "mobile": "16px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc7195",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc7180",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "01",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7181",
+                  "type": "heading",
+                  "props": {
+                    "text": "Commerce and publishing",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7182",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Choose Modrix Commerce for a product catalog and checkout. Choose Ghost when the main workflow is publishing posts and newsletters.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc7196",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc7183",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "02",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7184",
+                  "type": "heading",
+                  "props": {
+                    "text": "Team collaboration",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7185",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Gitea hosts code and pull requests. Nextcloud gives a team a place to share documents and calendars.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc7197",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc7186",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "03",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7187",
+                  "type": "heading",
+                  "props": {
+                    "text": "Monitoring",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc7188",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Use Uptime Kuma for availability checks or Grafana for dashboards. Reserve memory for the monitoring app as well as the services it observes.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "guide"
+      }
+    },
+    {
+      "id": "uc23224",
+      "name": "Before you install",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#ffffff"
+        },
+        "padding": {
+          "desktop": {
+            "top": "56px",
+            "bottom": "56px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc23221",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc23222",
+              "span": {
+                "desktop": 8,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc23218",
+                  "type": "heading",
+                  "props": {
+                    "text": "Before you install",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "30px",
+                      "tablet": "30px",
+                      "mobile": "30px"
+                    }
+                  }
+                },
+                {
+                  "id": "uc23219",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Minimum memory covers one template. Leave room for the operating system, existing applications and the peak load of an upgrade.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc23223",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc23220",
+                  "type": "button",
+                  "props": {
+                    "label": "Compare server capacity →",
+                    "action": "url",
+                    "url": "/upentra-servers",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uc352",
+      "name": "Next feature",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#f2f9f7"
+        },
+        "padding": {
+          "desktop": {
+            "top": "96px",
+            "bottom": "96px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "48px",
+            "bottom": "48px",
+            "left": "18px",
+            "right": "18px"
+          },
+          "tablet": {
+            "top": "67px",
+            "bottom": "67px",
+            "left": "5%",
+            "right": "5%"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uc349",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "40px",
+              "mobile": "12px",
+              "tablet": "24px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uc350",
+              "span": {
+                "desktop": 8,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc347",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Next in the tour",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uc351",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uc348",
+                  "type": "button",
+                  "props": {
+                    "label": "Processes  →",
+                    "action": "url",
+                    "url": "/upentra-processes",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    }
+  ]
+}

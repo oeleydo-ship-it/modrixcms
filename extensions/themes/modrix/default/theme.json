@@ -2,11 +2,28 @@
     "name": "modrix/default",
     "type": "theme",
     "display_name": "Modrix Default",
-    "description": "The built-in look: bold headlines, violet accents and soft paper background. Uses the core templates, so it always works. Change its colours, fonts and buttons in Theme settings.",
+    "description": "The built-in look: bold headlines, violet accents and cool gray background. Uses the core templates, so it always works. Change its colours, fonts and buttons in Theme settings.",
     "version": "1.1.0",
     "cms_version": "^1.0",
     "author": "Modrix",
     "license": "MIT",
+    "styles": ["public/theme.css"],
+    "settings": [
+        {
+            "name": "detail_color",
+            "label": "Navigation rule",
+            "type": "color",
+            "default": "#d8dfea",
+            "css_var": "--default-detail"
+        },
+        {
+            "name": "focus_color",
+            "label": "Keyboard focus ring",
+            "type": "color",
+            "default": "#2563eb",
+            "css_var": "--default-focus"
+        }
+    ],
     "design": {
         "primary": "#5b3df5",
         "primary_soft": "#7c63ff",
@@ -15,11 +32,11 @@
         "heading": "#0d1220",
         "body": "#33394a",
         "muted": "#5b6478",
-        "background": "#f7f6f2",
+        "background": "#f6f8fc",
         "surface": "#ffffff",
         "dark": "#0d1220",
         "border": "#e4e6ee",
-        "header_bg": "#f7f6f2",
+        "header_bg": "#f6f8fc",
         "header_text": "#0d1220",
         "footer_bg": "#ffffff",
         "footer_text": "#5b6478",

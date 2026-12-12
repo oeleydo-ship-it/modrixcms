@@ -141,7 +141,7 @@ class ThemeManager
         );
     }
 
-    /** <link> tags for the theme's styles and a :root block with its CSS custom properties. */
+    /** Load theme styles before designStyles emits the saved custom properties. */
     public function styles(): HtmlString
     {
         $theme = $this->theme();
@@ -150,7 +150,7 @@ class ThemeManager
             return new HtmlString('');
         }
 
-        $html = $this->settingsStyles()->toHtml();
+        $html = '';
 
         foreach ($theme->manifest->data['styles'] ?? [] as $file) {
             $html .= '<link rel="stylesheet" href="'.e(Cms::publicUrl(Extension::THEME, $theme->name, $file).'?v='.$theme->version()).'">'.PHP_EOL;

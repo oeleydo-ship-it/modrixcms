@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+ <rect width="640" height="400" fill="white"/>
+ <rect width="640" height="260" fill="#efeaff"/>
+ <text x="36" y="52" font-family="Arial" letter-spacing="3" font-size="14" fill="#6736bb">FOLIO STUDIO</text>
+ <text x="36" y="133" font-family="Georgia" font-weight="400" font-size="46" fill="#211935">Identity built<tspan x="36" dy="52">around a place.</tspan></text>
+ <g transform="translate(36 296)"><path stroke="#6736bb" stroke-width="3" d="M0 0h266"/><text y="48" font-size="23" fill="#211935" font-family="Georgia">North Pier</text></g>
+ <g transform="translate(336 296)"><path stroke="#6736bb" stroke-width="3" d="M0 0h266"/><text y="48" font-size="23" fill="#211935" font-family="Georgia">Fieldwork</text></g>
+</svg>

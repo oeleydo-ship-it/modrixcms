@@ -85,3 +85,6 @@ button.btn-primary {
     transform: none;
   }
 }
+
+[data-kairo-role="bento-card"], .feature { outline: 1px solid var(--kairo-detail); }
+:focus-visible { outline: 3px solid var(--kairo-focus); outline-offset: 3px; }

@@ -1,0 +1,65 @@
+{
+    "name": "modrix/folio",
+    "type": "theme",
+    "display_name": "Folio Studio",
+    "version": "1.0.0",
+    "cms_version": "^1.0",
+    "author": "Modrix",
+    "license": "MIT",
+    "description": "An editorial studio portfolio with lavender panels, serif headlines and numbered project notes.",
+    "styles": [
+        "public/theme.css"
+    ],
+    "screenshot": "public/screenshot.svg",
+    "settings": [
+        {
+            "name": "panel_color",
+            "type": "color",
+            "label": "Studio masthead",
+            "default": "#efeaff",
+            "css_var": "--folio-panel"
+        },
+        {
+            "name": "mark_color",
+            "type": "color",
+            "label": "Portfolio rules",
+            "default": "#6736bb",
+            "css_var": "--folio-mark"
+        }
+    ],
+    "design": {
+        "primary": "#6736bb",
+        "on_primary": "#ffffff",
+        "primary_soft": "#efeaff",
+        "secondary": "#211935",
+        "heading": "#211935",
+        "body": "#354259",
+        "muted": "#51627a",
+        "accent": "#6736bb",
+        "background": "#ffffff",
+        "surface": "#ffffff",
+        "border": "#dde3ef",
+        "dark": "#211935",
+        "on_dark": "#ffffff",
+        "header_bg": "#ffffff",
+        "footer_bg": "#211935",
+        "footer_text": "#ffffff",
+        "heading_font": "Georgia",
+        "heading_weight": "400",
+        "button_shape": "pill",
+        "card_radius": "square",
+        "hero_highlight": "plain",
+        "hero_glow": false
+    },
+    "demo": {
+        "pages": [
+            {
+                "title": "Home",
+                "slug": "home",
+                "file": "demo/home.json",
+                "home": true,
+                "menu": true
+            }
+        ]
+    }
+}

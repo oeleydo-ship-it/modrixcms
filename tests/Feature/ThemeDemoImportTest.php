@@ -6,6 +6,7 @@ use App\Cms\Builder\SiteChrome;
 use App\Cms\Extensions\InvalidPackage;
 use App\Cms\Extensions\Manifest;
 use App\Cms\Themes\ThemeManager;
+use App\Models\Extension;
 use App\Models\Page;
 use App\Support\Settings;
 use Illuminate\Foundation\Testing\RefreshDatabase;
@@ -82,6 +83,41 @@ class ThemeDemoImportTest extends TestCase
         $this->assertSame('About us', $mine->fresh()->title);
         $this->assertSame('modrix/pebblewood', $mine->fresh()->theme);
         $this->assertTrue($mine->fresh()->versions()->exists(), 'the replaced content stays in History');
+    }
+
+    public function test_upentra_menu_follows_renamed_pages_on_repeat_import(): void
+    {
+        $this->confirmedAdmin();
+        $this->post(route('admin.themes.activate', ['modrix', 'upentra']))->assertSessionHasNoErrors();
+        Page::factory()->create(['slug' => 'upentra']);
+        Page::factory()->create(['slug' => 'upentra-servers']);
+        $import = route('admin.themes.demo', ['modrix', 'upentra']);
+
+        $this->post($import)->assertSessionHasNoErrors();
+        $theme = Extension::query()->where('name', 'modrix/upentra')->firstOrFail();
+        $theme->update([
+            'settings' => ['action' => '#204fc9', 'panel' => '#edf4ff'],
+            'design' => ['primary' => '#204fc9', 'heading_font' => 'Georgia'],
+        ]);
+        $this->post($import)->assertSessionHasNoErrors();
+
+        $theme->refresh();
+        $this->assertEmpty($theme->settings);
+        $this->assertSame(['heading_font' => 'Georgia'], $theme->design);
+        $this->get('/upentra-2')->assertOk()
+            ->assertSee('#056555', false)
+            ->assertSee('#e4f7f1', false)
+            ->assertSee('#092c37', false)
+            ->assertSee('Launch a server. Ship your app.');
+
+        $this->assertSame(18, Page::query()->regular()->where('theme', 'modrix/upentra')->count());
+        $this->assertSame(1, Page::query()->where('theme', 'modrix/upentra')->where('role', Page::ROLE_HEADER)->count());
+        $this->get('/upentra-apps')->assertOk()
+            ->assertSee('/upentra-servers-2', false)
+            ->assertSee('/upentra-2', false)
+            ->assertSee('/upentra-pricing', false)
+            ->assertSee('Login', false);
+        $this->get('/upentra-2')->assertOk()->assertSee('provision.svg', false);
     }
 
     public function test_each_theme_shows_its_own_header_and_footer(): void

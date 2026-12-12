@@ -14,7 +14,22 @@
         "public/theme.js"
     ],
     "screenshot": "public/screenshot.svg",
-    "settings": [],
+    "settings": [
+        {
+            "name": "detail_color",
+            "label": "Clinic button hover",
+            "type": "color",
+            "default": "#15394c",
+            "css_var": "--larkspur-detail"
+        },
+        {
+            "name": "focus_color",
+            "label": "Keyboard focus ring",
+            "type": "color",
+            "default": "#2563eb",
+            "css_var": "--larkspur-focus"
+        }
+    ],
     "design": {
         "primary": "#1a6083",
         "on_primary": "#ffffff",

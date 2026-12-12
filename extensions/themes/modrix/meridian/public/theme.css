@@ -54,3 +54,6 @@ button.btn-primary {
     scroll-behavior: auto;
   }
 }
+
+.site-header, .nav, .fnl-page header { border-bottom: 1px solid var(--meridian-detail); }
+:focus-visible { outline: 3px solid var(--meridian-focus); outline-offset: 3px; }

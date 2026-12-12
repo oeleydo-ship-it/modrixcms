@@ -1045,6 +1045,7 @@ export function sectionContaining(document: PageDocument, ref: NodeRef): Section
 export interface OutlineNode {
     ref: NodeRef;
     label: string;
+    content?: string;
     depth: number;
     hidden: boolean;
 }
@@ -1058,6 +1059,8 @@ export function outline(document: PageDocument, breakpoint: Breakpoint = 'deskto
             nodes.push({
                 ref: { kind: 'block', id: block.id },
                 label: block.name ?? block.type.replace(/_/g, ' '),
+                content: [block.props.text, block.props.label, block.props.title, block.props.alt]
+                    .filter(value => typeof value === 'string').join(' ').trim(),
                 depth,
                 hidden,
             });

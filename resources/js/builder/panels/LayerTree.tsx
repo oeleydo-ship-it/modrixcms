@@ -60,7 +60,8 @@ export function LayerTree({
 
     return (
         <div className="flex flex-col gap-3">
-        <Input size="sm" type="search" label="Search layers" leadingIcon={<Search size={14} />} placeholder="Name or layer type…" value={query} onChange={event => setQuery(event.currentTarget.value)} onKeyDown={event => {
+        <Input size="sm" type="search" label="Search layers" leadingIcon={<Search size={14} />} placeholder="Page text, name or type…" value={query} onChange={event => setQuery(event.currentTarget.value)} onKeyDown={event => {
+            if (event.key === 'ArrowDown' && rows.length) { event.preventDefault(); focus(0); }
             if (event.key === 'Escape' && query) { event.stopPropagation(); setQuery(''); }
         }} />
         <div className="flex items-center justify-between gap-2 text-[length:var(--text-xs)] text-[var(--color-text-muted)]">
@@ -126,7 +127,10 @@ export function LayerTree({
                                     : 'text-[var(--color-text-muted)] hover:bg-[var(--color-surface-hover)] hover:text-[var(--color-text)]',
                             )}
                         >
-                            <span className="flex-1 truncate">{node.label}</span>
+                            <span className="min-w-0 flex-1 truncate">
+                                {node.label}
+                                {node.content && <span className="block truncate text-xs font-normal normal-case opacity-80" title={node.content}>{node.content}</span>}
+                            </span>
                             {node.hidden ? (
                                 <EyeOff className="h-3.5 w-3.5 shrink-0" aria-label={`Hidden on ${BREAKPOINT_LABEL[breakpoint]}`} />
                             ) : null}

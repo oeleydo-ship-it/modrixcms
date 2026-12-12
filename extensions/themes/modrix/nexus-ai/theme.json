@@ -47,123 +47,23 @@
         "page-landing": "AI Agency Landing Page",
         "page-full-width": "Full Width Page"
     },
-    "assets": {
-        "styles": [
-            "public/theme.css"
-        ],
-        "scripts": [],
-        "fonts": [
-            "https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&f[]=satoshi@400,500,700&display=swap",
-            "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
-        ]
-    },
-    "settings_schema": {
-        "primary_color": {
+    "styles": ["public/theme.css"],
+    "settings": [
+        {
+            "name": "detail_color",
+            "label": "Button hover shadow",
             "type": "color",
-            "label": "Primary Brand / Button Color",
-            "default": "#09090b",
-            "css_var": "--color-primary"
-        },
-        "accent_color": {
-            "type": "color",
-            "label": "Accent Coral Color",
             "default": "#ff542e",
-            "css_var": "--color-accent"
+            "css_var": "--nexus-ai-detail"
         },
-        "surface_color": {
+        {
+            "name": "focus_color",
+            "label": "Keyboard focus ring",
             "type": "color",
-            "label": "Warm Alabaster Surface",
-            "default": "#f4f4f2",
-            "css_var": "--color-surface"
-        },
-        "dark_surface_color": {
-            "type": "color",
-            "label": "Dark Section Background",
-            "default": "#09090b",
-            "css_var": "--color-dark"
-        },
-        "heading_color": {
-            "type": "color",
-            "label": "Heading Ink Color",
-            "default": "#09090b",
-            "css_var": "--color-heading"
-        },
-        "body_color": {
-            "type": "color",
-            "label": "Muted Body Text Color",
-            "default": "#52525b",
-            "css_var": "--color-body"
-        },
-        "heading_font": {
-            "type": "select",
-            "label": "Heading Font",
-            "options": ["Switzer", "Satoshi", "Inter", "Plus Jakarta Sans"],
-            "default": "Switzer",
-            "css_var": "--font-heading"
-        },
-        "body_font": {
-            "type": "select",
-            "label": "Body Font",
-            "options": ["Switzer", "Satoshi", "Inter"],
-            "default": "Switzer",
-            "css_var": "--font-sans"
-        },
-        "mono_font": {
-            "type": "select",
-            "label": "Eyebrow Mono Font",
-            "options": ["JetBrains Mono", "Inter"],
-            "default": "JetBrains Mono",
-            "css_var": "--font-mono"
-        },
-        "container_width": {
-            "type": "select",
-            "label": "Container Width",
-            "options": ["1140px", "1200px", "1280px", "1360px"],
-            "default": "1200px",
-            "css_var": "--container-width"
-        },
-        "section_padding": {
-            "type": "select",
-            "label": "Vertical Section Spacing",
-            "options": ["72px", "96px", "112px", "128px"],
-            "default": "96px",
-            "css_var": "--section-padding"
-        },
-        "card_radius": {
-            "type": "select",
-            "label": "Card Border Radius",
-            "options": ["16px", "20px", "24px", "32px"],
-            "default": "24px",
-            "css_var": "--card-radius"
-        },
-        "button_radius": {
-            "type": "select",
-            "label": "Button Pill Radius",
-            "options": ["12px", "999px"],
-            "default": "999px",
-            "css_var": "--button-radius"
-        },
-        "nav_pill_blur": {
-            "type": "boolean",
-            "label": "Floating Glass Pill Header",
-            "default": true
-        },
-        "show_eyebrow_slashes": {
-            "type": "boolean",
-            "label": "Show // Eyebrow Prefix",
-            "default": true
-        },
-        "cta_button_label": {
-            "type": "text",
-            "label": "Header CTA Label",
-            "default": "Book free call"
-        },
-        "cta_button_url": {
-            "type": "text",
-            "label": "Header CTA URL",
-            "default": "/faqs"
+            "default": "#2563eb",
+            "css_var": "--nexus-ai-focus"
         }
-    },
+    ],
     "screenshot": "public/screenshot.svg",
     "demo": {
         "header": "demo/header.json",

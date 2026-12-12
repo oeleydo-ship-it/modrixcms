@@ -1,0 +1,65 @@
+{
+    "name": "modrix/relay",
+    "type": "theme",
+    "display_name": "Relay Cloud",
+    "version": "1.0.0",
+    "cms_version": "^1.0",
+    "author": "Modrix",
+    "license": "MIT",
+    "description": "A product landing page with a navy masthead, mint highlights and a three-column feature list.",
+    "styles": [
+        "public/theme.css"
+    ],
+    "screenshot": "public/screenshot.svg",
+    "settings": [
+        {
+            "name": "panel_color",
+            "type": "color",
+            "label": "Product masthead",
+            "default": "#0b203e",
+            "css_var": "--relay-panel"
+        },
+        {
+            "name": "mark_color",
+            "type": "color",
+            "label": "Feature markers",
+            "default": "#68e0ce",
+            "css_var": "--relay-mark"
+        }
+    ],
+    "design": {
+        "primary": "#075cce",
+        "on_primary": "#ffffff",
+        "primary_soft": "#e6f3ff",
+        "secondary": "#0b203e",
+        "heading": "#0b203e",
+        "body": "#354259",
+        "muted": "#51627a",
+        "accent": "#08786a",
+        "background": "#ffffff",
+        "surface": "#ffffff",
+        "border": "#dde3ef",
+        "dark": "#0b203e",
+        "on_dark": "#ffffff",
+        "header_bg": "#ffffff",
+        "footer_bg": "#0b203e",
+        "footer_text": "#ffffff",
+        "heading_font": "Inter",
+        "heading_weight": "700",
+        "button_shape": "rounded",
+        "card_radius": "round",
+        "hero_highlight": "plain",
+        "hero_glow": false
+    },
+    "demo": {
+        "pages": [
+            {
+                "title": "Home",
+                "slug": "home",
+                "file": "demo/home.json",
+                "home": true,
+                "menu": true
+            }
+        ]
+    }
+}

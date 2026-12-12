@@ -59,3 +59,6 @@ button.btn-primary:hover {
     scroll-behavior: auto;
   }
 }
+
+.btn-primary:hover, .fnl-page a.fnl-btn:hover, .btn:hover { background-color: var(--larkspur-detail); }
+:focus-visible { outline: 3px solid var(--larkspur-focus); outline-offset: 3px; }

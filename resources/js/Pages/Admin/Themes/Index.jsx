@@ -39,6 +39,7 @@ function DemoImport({ theme }) {
                     <p className="hint">
                         Adds {parts}, all published and editable in the visual builder: {demo.pages.join(', ')}.
                         Importing again updates these pages instead of copying them.
+                        {demo.restoreColors && ' This also restores the colours supplied with this theme, including button and panel colours.'}
                     </p>
                     <label className="check"><input type="checkbox" checked={setHome} onChange={(e) => setSetHome(e.target.checked)} /> Make the demo home page your home page</label>
                     <label className="check"><input type="checkbox" checked={replace} onChange={(e) => setReplace(e.target.checked)} /> Replace pages that use the same address (their old content stays in History)</label>

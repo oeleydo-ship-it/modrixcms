@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480" font-family="Segoe UI,Arial,sans-serif" fill="#0a2050">
+<title>Upentra Cloud server provisioning simulation</title>
+<desc>Six setup stages on web1. Installation output updates as each part of the stack is configured.</desc>
+<style>
+@media (prefers-reduced-motion:no-preference){
+@keyframes stage0{0%{opacity:1}7%{opacity:0}100%{opacity:0}}
+.stage0{animation:stage0 18s steps(1,end) infinite}
+@keyframes stage1{0%{opacity:0}7%{opacity:1}20%{opacity:0}100%{opacity:0}}
+.stage1{animation:stage1 18s steps(1,end) infinite}
+@keyframes stage2{0%{opacity:0}20%{opacity:1}30%{opacity:0}100%{opacity:0}}
+.stage2{animation:stage2 18s steps(1,end) infinite}
+@keyframes stage3{0%{opacity:0}30%{opacity:1}72%{opacity:0}100%{opacity:0}}
+.stage3{animation:stage3 18s steps(1,end) infinite}
+@keyframes stage4{0%{opacity:0}72%{opacity:1}81%{opacity:0}100%{opacity:0}}
+.stage4{animation:stage4 18s steps(1,end) infinite}
+@keyframes stage5{0%{opacity:0}81%{opacity:1}88%{opacity:0}100%{opacity:0}}
+.stage5{animation:stage5 18s steps(1,end) infinite}
+@keyframes stage6{0%{opacity:0}88%{opacity:1}100%{opacity:1}}
+.stage6{animation:stage6 18s steps(1,end) infinite}
+@keyframes done0{0%{opacity:0}7%{opacity:1}100%{opacity:1}}
+.done0{animation:done0 18s steps(1,end) infinite}
+@keyframes done1{0%{opacity:0}20%{opacity:1}100%{opacity:1}}
+.done1{animation:done1 18s steps(1,end) infinite}
+@keyframes done2{0%{opacity:0}30%{opacity:1}100%{opacity:1}}
+.done2{animation:done2 18s steps(1,end) infinite}
+@keyframes done3{0%{opacity:0}72%{opacity:1}100%{opacity:1}}
+.done3{animation:done3 18s steps(1,end) infinite}
+@keyframes done4{0%{opacity:0}81%{opacity:1}100%{opacity:1}}
+.done4{animation:done4 18s steps(1,end) infinite}
+@keyframes done5{0%{opacity:0}88%{opacity:1}100%{opacity:1}}
+.done5{animation:done5 18s steps(1,end) infinite}
+@keyframes pkg0{0%{opacity:0}30%{opacity:1}34%{opacity:0}100%{opacity:0}}
+.pkg0{animation:pkg0 18s steps(1,end) infinite}
+@keyframes pkg1{0%{opacity:0}34%{opacity:1}38%{opacity:0}100%{opacity:0}}
+.pkg1{animation:pkg1 18s steps(1,end) infinite}
+@keyframes pkg2{0%{opacity:0}38%{opacity:1}42%{opacity:0}100%{opacity:0}}
+.pkg2{animation:pkg2 18s steps(1,end) infinite}
+@keyframes pkg3{0%{opacity:0}42%{opacity:1}46%{opacity:0}100%{opacity:0}}
+.pkg3{animation:pkg3 18s steps(1,end) infinite}
+@keyframes pkg4{0%{opacity:0}46%{opacity:1}50%{opacity:0}100%{opacity:0}}
+.pkg4{animation:pkg4 18s steps(1,end) infinite}
+@keyframes pkg5{0%{opacity:0}50%{opacity:1}54%{opacity:0}100%{opacity:0}}
+.pkg5{animation:pkg5 18s steps(1,end) infinite}
+@keyframes pkg6{0%{opacity:0}54%{opacity:1}58%{opacity:0}100%{opacity:0}}
+.pkg6{animation:pkg6 18s steps(1,end) infinite}
+@keyframes pkg7{0%{opacity:0}58%{opacity:1}62%{opacity:0}100%{opacity:0}}
+.pkg7{animation:pkg7 18s steps(1,end) infinite}
+@keyframes pkg8{0%{opacity:0}62%{opacity:1}66%{opacity:0}100%{opacity:0}}
+.pkg8{animation:pkg8 18s steps(1,end) infinite}
+@keyframes pkg9{0%{opacity:0}66%{opacity:1}70%{opacity:0}100%{opacity:0}}
+.pkg9{animation:pkg9 18s steps(1,end) infinite}
+@keyframes log0{0%{opacity:0}30%{opacity:1} 50%{opacity:0}100%{opacity:0}}
+.log0{animation:log0 18s steps(1,end) infinite}
+@keyframes log1{0%{opacity:0}34%{opacity:1} 50%{opacity:0}100%{opacity:0}}
+.log1{animation:log1 18s steps(1,end) infinite}
+@keyframes log2{0%{opacity:0}38%{opacity:1} 50%{opacity:0}100%{opacity:0}}
+.log2{animation:log2 18s steps(1,end) infinite}
+@keyframes log3{0%{opacity:0}42%{opacity:1} 50%{opacity:0}100%{opacity:0}}
+.log3{animation:log3 18s steps(1,end) infinite}
+@keyframes log4{0%{opacity:0}46%{opacity:1} 50%{opacity:0}100%{opacity:0}}
+.log4{animation:log4 18s steps(1,end) infinite}
+@keyframes log5{0%{opacity:0}50%{opacity:1}72%{opacity:0}100%{opacity:0}}
+.log5{animation:log5 18s steps(1,end) infinite}
+@keyframes log6{0%{opacity:0}54%{opacity:1}72%{opacity:0}100%{opacity:0}}
+.log6{animation:log6 18s steps(1,end) infinite}
+@keyframes log7{0%{opacity:0}58%{opacity:1}72%{opacity:0}100%{opacity:0}}
+.log7{animation:log7 18s steps(1,end) infinite}
+@keyframes log8{0%{opacity:0}62%{opacity:1}72%{opacity:0}100%{opacity:0}}
+.log8{animation:log8 18s steps(1,end) infinite}
+@keyframes log9{0%{opacity:0}66%{opacity:1}72%{opacity:0}100%{opacity:0}}
+.log9{animation:log9 18s steps(1,end) infinite}
+@keyframes cursor{50%{opacity:0}}.cursor{animation:cursor 1s infinite}
+}
+</style>
+<rect x="1" y="1" width="758" height="478" rx="18" fill="#f6f8fc" stroke="#cedaeb"/>
+<path fill="#0a1d4d" d="M1 19Q1 1 19 1H741Q759 1 759 19V52H1Z"/>
+<path d="M23 26H46" stroke="#fff" stroke-width="2"/>
+<g fill="white"><circle cx="23" cy="26" r="5"/><circle cx="35" cy="26" r="5"/><circle cx="47" cy="26" r="5" fill="#45d493"/>
+<text x="65" y="33" font-size="20" font-weight="600">Upentra Cloud</text>
+<text x="730" y="32" font-size="14" text-anchor="end">Server setup demo</text></g>
+<g stroke="#086aff" stroke-width="2.5" fill="none"><rect x="25" y="76" width="28" height="10" rx="2"/><rect x="25" y="91" width="28" height="10" rx="2"/></g>
+<text x="65" y="99" font-weight="700" font-size="30">web1</text>
+<text x="728" y="94" text-anchor="end" font-size="16" fill="#405b82">Acme Studio  ·  AMS3  ·  Ubuntu 24.04 LTS</text>
+<g font-size="19" font-weight="600"><text x="24" y="145">Setup</text><text x="336" y="145">Provision server</text></g>
+<g stroke="#dce4ef" fill="white"><rect x="22" y="161" width="294" height="296" rx="12"/><rect x="334" y="161" width="403" height="109" rx="12"/></g>
+<rect x="41" y="203" width="256" height="7" rx="3" fill="#e2eaf3"/>
+<path d="M51 238V430" stroke="#dce4ef" stroke-width="2"/>
+<g transform="translate(51 239)"><circle r="8" fill="white" stroke="#cdd8e8" stroke-width="2"/><text x="19" y="6" font-size="16" fill="#52698c">Create server at provider</text><g class="done0"><circle r="9" fill="#168348"/><path d="M-4 0l3 3 5-6" stroke="white" fill="none" stroke-width="2"/></g></g>
+<g transform="translate(51 277)"><circle r="8" fill="white" stroke="#cdd8e8" stroke-width="2"/><text x="19" y="6" font-size="16" fill="#52698c">Wait for the server to start</text><g class="done1"><path d="M0 -38V0" stroke="#168348" stroke-width="2"/><circle r="9" fill="#168348"/><path d="M-4 0l3 3 5-6" stroke="white" fill="none" stroke-width="2"/></g></g>
+<g transform="translate(51 315)"><circle r="8" fill="white" stroke="#cdd8e8" stroke-width="2"/><text x="19" y="6" font-size="16" fill="#52698c">Connect over SSH</text><g class="done2"><path d="M0 -38V0" stroke="#168348" stroke-width="2"/><circle r="9" fill="#168348"/><path d="M-4 0l3 3 5-6" stroke="white" fill="none" stroke-width="2"/></g></g>
+<g transform="translate(51 353)"><circle r="8" fill="white" stroke="#cdd8e8" stroke-width="2"/><text x="19" y="6" font-size="16" fill="#52698c">Install the stack</text><g class="done3"><path d="M0 -38V0" stroke="#168348" stroke-width="2"/><circle r="9" fill="#168348"/><path d="M-4 0l3 3 5-6" stroke="white" fill="none" stroke-width="2"/></g></g>
+<g transform="translate(51 391)"><circle r="8" fill="white" stroke="#cdd8e8" stroke-width="2"/><text x="19" y="6" font-size="16" fill="#52698c">Install the metrics agent</text><g class="done4"><path d="M0 -38V0" stroke="#168348" stroke-width="2"/><circle r="9" fill="#168348"/><path d="M-4 0l3 3 5-6" stroke="white" fill="none" stroke-width="2"/></g></g>
+<g transform="translate(51 429)"><circle r="8" fill="white" stroke="#cdd8e8" stroke-width="2"/><text x="19" y="6" font-size="16" fill="#52698c">Ready</text><g class="done5"><path d="M0 -38V0" stroke="#168348" stroke-width="2"/><circle r="9" fill="#168348"/><path d="M-4 0l3 3 5-6" stroke="white" fill="none" stroke-width="2"/></g></g>
+<rect x="334" y="285" width="403" height="172" rx="12" fill="#1c242e"/>
+<g class="stage0" opacity="0">
+<rect x="151" y="74" width="154" height="32" rx="16" fill="#fff0df"/>
+<text x="228" y="95" text-anchor="middle" font-size="16" font-weight="600" fill="#9c4704">Creating server</text>
+<text x="41" y="192" font-size="16">0 of 6 steps completed</text><text x="297" y="192" text-anchor="end" font-size="16">0%</text>
+<rect x="41" y="203" width="0" height="7" rx="3" fill="#168348"/>
+<circle cx="51" cy="239" r="9" fill="white" stroke="#d77a18" stroke-width="3"/>
+<text x="352" y="313" font-family="Consolas,monospace" font-size="15" fill="#87e4ba">› Requesting instance<tspan class="cursor">_</tspan></text></g>
+<g class="stage1" opacity="0">
+<rect x="151" y="74" width="154" height="32" rx="16" fill="#fff0df"/>
+<text x="228" y="95" text-anchor="middle" font-size="16" font-weight="600" fill="#9c4704">Waiting for IP</text>
+<text x="41" y="192" font-size="16">1 of 6 steps completed</text><text x="297" y="192" text-anchor="end" font-size="16">17%</text>
+<rect x="41" y="203" width="43" height="7" rx="3" fill="#168348"/>
+<circle cx="51" cy="277" r="9" fill="white" stroke="#d77a18" stroke-width="3"/>
+<text x="352" y="313" font-family="Consolas,monospace" font-size="15" fill="#87e4ba">› Waiting for an IP address<tspan class="cursor">_</tspan></text></g>
+<g class="stage2" opacity="0">
+<rect x="151" y="74" width="154" height="32" rx="16" fill="#fff0df"/>
+<text x="228" y="95" text-anchor="middle" font-size="16" font-weight="600" fill="#9c4704">Connecting</text>
+<text x="41" y="192" font-size="16">2 of 6 steps completed</text><text x="297" y="192" text-anchor="end" font-size="16">33%</text>
+<rect x="41" y="203" width="85" height="7" rx="3" fill="#168348"/>
+<circle cx="51" cy="315" r="9" fill="white" stroke="#d77a18" stroke-width="3"/>
+<text x="352" y="313" font-family="Consolas,monospace" font-size="15" fill="#87e4ba">› Opening SSH connection<tspan class="cursor">_</tspan></text></g>
+<g class="stage3" opacity="0">
+<rect x="151" y="74" width="154" height="32" rx="16" fill="#fff0df"/>
+<text x="228" y="95" text-anchor="middle" font-size="16" font-weight="600" fill="#9c4704">Provisioning</text>
+<text x="41" y="192" font-size="16">3 of 6 steps completed</text><text x="297" y="192" text-anchor="end" font-size="16">50%</text>
+<rect x="41" y="203" width="128" height="7" rx="3" fill="#168348"/>
+<circle cx="51" cy="353" r="9" fill="white" stroke="#d77a18" stroke-width="3"/>
+<text x="352" y="313" font-family="Consolas,monospace" font-size="15" fill="#87e4ba">› Installing server packages<tspan class="cursor">_</tspan></text></g>
+<g class="stage4" opacity="0">
+<rect x="151" y="74" width="154" height="32" rx="16" fill="#fff0df"/>
+<text x="228" y="95" text-anchor="middle" font-size="16" font-weight="600" fill="#9c4704">Installing agent</text>
+<text x="41" y="192" font-size="16">4 of 6 steps completed</text><text x="297" y="192" text-anchor="end" font-size="16">67%</text>
+<rect x="41" y="203" width="171" height="7" rx="3" fill="#168348"/>
+<circle cx="51" cy="391" r="9" fill="white" stroke="#d77a18" stroke-width="3"/>
+<text x="352" y="313" font-family="Consolas,monospace" font-size="15" fill="#87e4ba">› Starting the metrics agent<tspan class="cursor">_</tspan></text></g>
+<g class="stage5" opacity="0">
+<rect x="151" y="74" width="154" height="32" rx="16" fill="#fff0df"/>
+<text x="228" y="95" text-anchor="middle" font-size="16" font-weight="600" fill="#9c4704">Finalizing</text>
+<text x="41" y="192" font-size="16">5 of 6 steps completed</text><text x="297" y="192" text-anchor="end" font-size="16">83%</text>
+<rect x="41" y="203" width="213" height="7" rx="3" fill="#168348"/>
+<circle cx="51" cy="429" r="9" fill="white" stroke="#d77a18" stroke-width="3"/>
+<text x="352" y="313" font-family="Consolas,monospace" font-size="15" fill="#87e4ba">› Checking server status<tspan class="cursor">_</tspan></text></g>
+<g class="stage6" opacity="1">
+<rect x="151" y="74" width="154" height="32" rx="16" fill="#d8f7e8"/>
+<text x="228" y="95" text-anchor="middle" font-size="16" font-weight="600" fill="#10713b">Ready</text>
+<text x="41" y="192" font-size="16">6 of 6 steps completed</text><text x="297" y="192" text-anchor="end" font-size="16">100%</text>
+<rect x="41" y="203" width="256" height="7" rx="3" fill="#168348"/>
+
+<text x="352" y="313" font-family="Consolas,monospace" font-size="15" fill="#87e4ba">› Server ready for applications<tspan class="cursor">_</tspan></text></g>
+<g transform="translate(347 179)"><text y="5" font-size="14" fill="#52698c">1 System &amp; Swap</text><g class="pkg0" opacity="0"><rect x="-5" y="-14" width="126" height="26" rx="5" fill="#ffead6"/><text y="5" font-size="14" fill="#9c4704">1 System &amp; Swap</text></g></g>
+<g transform="translate(478 179)"><text y="5" font-size="14" fill="#52698c">2 Nginx &amp; Supervisor</text><g class="pkg1" opacity="0"><rect x="-5" y="-14" width="163" height="26" rx="5" fill="#ffead6"/><text y="5" font-size="14" fill="#9c4704">2 Nginx &amp; Supervisor</text></g></g>
+<g transform="translate(646 179)"><text y="5" font-size="14" fill="#52698c">3 PHP 8.4</text><g class="pkg2" opacity="0"><rect x="-5" y="-14" width="81" height="26" rx="5" fill="#ffead6"/><text y="5" font-size="14" fill="#9c4704">3 PHP 8.4</text></g></g>
+<g transform="translate(347 211)"><text y="5" font-size="14" fill="#52698c">4 MySQL 8</text><g class="pkg3" opacity="0"><rect x="-5" y="-14" width="96" height="26" rx="5" fill="#ffead6"/><text y="5" font-size="14" fill="#9c4704">4 MySQL 8</text></g></g>
+<g transform="translate(448 211)"><text y="5" font-size="14" fill="#52698c">5 Redis</text><g class="pkg4" opacity="0"><rect x="-5" y="-14" width="75" height="26" rx="5" fill="#ffead6"/><text y="5" font-size="14" fill="#9c4704">5 Redis</text></g></g>
+<g transform="translate(528 211)"><text y="5" font-size="14" fill="#52698c">6 Docker</text><g class="pkg5" opacity="0"><rect x="-5" y="-14" width="79" height="26" rx="5" fill="#ffead6"/><text y="5" font-size="14" fill="#9c4704">6 Docker</text></g></g>
+<g transform="translate(612 211)"><text y="5" font-size="14" fill="#52698c">7 Node 22 &amp; Bun</text><g class="pkg6" opacity="0"><rect x="-5" y="-14" width="119" height="26" rx="5" fill="#ffead6"/><text y="5" font-size="14" fill="#9c4704">7 Node 22 &amp; Bun</text></g></g>
+<g transform="translate(347 243)"><text y="5" font-size="14" fill="#52698c">8 UFW Firewall</text><g class="pkg7" opacity="0"><rect x="-5" y="-14" width="126" height="26" rx="5" fill="#ffead6"/><text y="5" font-size="14" fill="#9c4704">8 UFW Firewall</text></g></g>
+<g transform="translate(478 243)"><text y="5" font-size="14" fill="#52698c">9 Deploy User</text><g class="pkg8" opacity="0"><rect x="-5" y="-14" width="113" height="26" rx="5" fill="#ffead6"/><text y="5" font-size="14" fill="#9c4704">9 Deploy User</text></g></g>
+<g transform="translate(596 243)"><text y="5" font-size="14" fill="#52698c">10 SSH Hardening</text><g class="pkg9" opacity="0"><rect x="-5" y="-14" width="136" height="26" rx="5" fill="#ffead6"/><text y="5" font-size="14" fill="#9c4704">10 SSH Hardening</text></g></g>
+<text class="log0" opacity="0" x="352" y="338" fill="#edf3fe" font-family="Consolas,monospace" font-size="15">[1/10] Configuring System &amp; Swap</text>
+<text class="log1" opacity="0" x="352" y="362" fill="#edf3fe" font-family="Consolas,monospace" font-size="15">[2/10] Configuring Nginx &amp; Supervisor</text>
+<text class="log2" opacity="0" x="352" y="386" fill="#edf3fe" font-family="Consolas,monospace" font-size="15">[3/10] Configuring PHP 8.4</text>
+<text class="log3" opacity="0" x="352" y="410" fill="#edf3fe" font-family="Consolas,monospace" font-size="15">[4/10] Configuring MySQL 8</text>
+<text class="log4" opacity="0" x="352" y="434" fill="#edf3fe" font-family="Consolas,monospace" font-size="15">[5/10] Configuring Redis</text>
+<text class="log5" opacity="0" x="352" y="338" fill="#edf3fe" font-family="Consolas,monospace" font-size="15">[6/10] Configuring Docker</text>
+<text class="log6" opacity="0" x="352" y="362" fill="#edf3fe" font-family="Consolas,monospace" font-size="15">[7/10] Configuring Node 22 &amp; Bun</text>
+<text class="log7" opacity="0" x="352" y="386" fill="#edf3fe" font-family="Consolas,monospace" font-size="15">[8/10] Configuring UFW Firewall</text>
+<text class="log8" opacity="0" x="352" y="410" fill="#edf3fe" font-family="Consolas,monospace" font-size="15">[9/10] Configuring Deploy User</text>
+<text class="log9" opacity="0" x="352" y="434" fill="#edf3fe" font-family="Consolas,monospace" font-size="15">[10/10] Configuring SSH Hardening</text>
+<g class="done3" font-family="Consolas,monospace" font-size="16" fill="#eef6ff"><text x="352" y="348">✓ Stack installed</text><text class="done4" x="352" y="378">✓ Metrics agent connected</text><text class="done5" x="352" y="408">✓ All six steps complete</text></g>
+</svg>

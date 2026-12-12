@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+ <rect width="640" height="400" fill="white"/>
+ <rect width="640" height="260" fill="#0b203e"/>
+ <text x="36" y="52" font-family="Arial" letter-spacing="3" font-size="14" fill="#68e0ce">RELAY CLOUD</text>
+ <text x="36" y="133" font-family="Arial" font-weight="700" font-size="46" fill="#ffffff">Know when a release<tspan x="36" dy="52">needs you.</tspan></text>
+ <g transform="translate(36 296)"><path stroke="#075cce" stroke-width="3" d="M0 0h168"/><text y="48" font-size="23" fill="#0b203e" font-family="Arial">Trace</text></g>
+ <g transform="translate(236 296)"><path stroke="#075cce" stroke-width="3" d="M0 0h168"/><text y="48" font-size="23" fill="#0b203e" font-family="Arial">Compare</text></g>
+ <g transform="translate(436 296)"><path stroke="#075cce" stroke-width="3" d="M0 0h168"/><text y="48" font-size="23" fill="#0b203e" font-family="Arial">Notify</text></g>
+</svg>

@@ -17,6 +17,17 @@ const runtimePayload = document.getElementById('published-runtime');
 
 if (root && payload?.textContent) {
     const runtime = runtimePayload?.textContent ? normaliseFunnelRuntime(JSON.parse(runtimePayload.textContent)) : null;
+    // The browser can resolve a fragment before React has mounted the target section.
+    if (location.hash) {
+        const mounted = new MutationObserver(() => {
+            mounted.disconnect();
+            const target = document.getElementById(location.hash.slice(1));
+            if (target && root.contains(target)) {
+                target.scrollIntoView({ block: 'start' });
+            }
+        });
+        mounted.observe(root, { childList: true });
+    }
     createRoot(root).render(<PageRenderer document={normaliseDocument(JSON.parse(payload.textContent))} mode="static" runtime={runtime} />);
 }
 

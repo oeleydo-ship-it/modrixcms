@@ -6,7 +6,9 @@ use App\Models\Extension;
 use App\Support\Settings;
 use ErrorException;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Http\UploadedFile;
 use Illuminate\Support\Facades\File;
+use PHPUnit\Framework\Attributes\TestWith;
 use Tests\Concerns\InteractsWithCms;
 use Tests\TestCase;
 
@@ -208,6 +210,33 @@ class CmsThemesTest extends TestCase
         config(['cms.safe_mode' => true]);
 
         $this->get('/')->assertOk()->assertDontSee('minimal/theme.js', false);
+    }
+
+    #[TestWith(['folio', 'Identity built around a place.'])]
+    #[TestWith(['relay', 'Know when a release needs you.'])]
+    public function test_installable_theme_keeps_custom_options_on_standard_and_builder_pages(string $slug, string $headline): void
+    {
+        $this->confirmedAdmin();
+        $folder = $this->cmsRoot.'/extensions/themes/modrix/'.$slug;
+        File::deleteDirectory($folder);
+        $package = new UploadedFile($folder.'.zip', $slug.'.zip', 'application/zip', null, true);
+        $key = ['modrix', $slug];
+
+        $this->post(route('admin.themes.upload'), ['package' => $package])->assertSessionHasNoErrors();
+        $this->assertFileExists(config('cms.public_path')."/themes/modrix/{$slug}/theme.css");
+        $this->post(route('admin.themes.upload'), ['package' => $package])->assertSessionHasErrors('package');
+        $this->post(route('admin.themes.activate', $key))->assertSessionHasNoErrors();
+        $this->put(route('admin.themes.customize.update', $key), ['panel_color' => '#173670'])->assertSessionHasNoErrors();
+        $this->put(route('admin.themes.customize.update', $key), ['mark_color' => '#64cfee'])->assertSessionHasNoErrors();
+
+        $home = $this->get('/')->assertOk()->assertSee("--{$slug}-panel: #173670;", false);
+        $this->assertSame(1, substr_count($home->getContent(), 'id="theme-settings"'));
+
+        $this->post(route('admin.themes.demo', $key), ['set_home' => true])->assertSessionHasNoErrors();
+        $this->get('/')->assertOk()->assertSee($headline, false)
+            ->assertSee("themes/modrix/{$slug}/theme.css", false)
+            ->assertSee("--{$slug}-panel: #173670;", false)
+            ->assertSee("--{$slug}-mark: #64cfee;", false);
     }
 
     public function test_theme_upload_rules(): void

@@ -1,0 +1,221 @@
+{
+  "name": "modrix/upentra",
+  "display_name": "UpentraCloud",
+  "type": "theme",
+  "version": "1.7.5",
+  "cms_version": "^1.0",
+  "author": "UpentraCloud",
+  "description": "Server setup options, supported cloud providers, application stacks, pricing and ten illustrated guides to deployment and operations.",
+  "screenshot": "public/deployments.jpg",
+  "styles": [
+    "public/theme.css"
+  ],
+  "settings": [
+    {
+      "name": "action",
+      "label": "Navigation and button color",
+      "type": "color",
+      "default": "#056555",
+      "css_var": "--upentra-action"
+    },
+    {
+      "name": "panel",
+      "label": "Product panel background",
+      "type": "color",
+      "default": "#e4f7f1",
+      "css_var": "--upentra-panel"
+    }
+  ],
+  "design": {
+    "primary": "#056555",
+    "primary_soft": "#e4f7f1",
+    "secondary": "#092c37",
+    "accent": "#70ebcb",
+    "surface": "#f2f9f7",
+    "dark": "#092c37",
+    "on_dark": "#ffffff",
+    "on_dark_muted": "#d2e6e3",
+    "border": "#d7e8e4",
+    "muted": "#425f60",
+    "header_bg": "#ffffff",
+    "header_text": "#103532",
+    "footer_bg": "#092c37",
+    "footer_text": "#d2e6e3",
+    "background": "#ffffff",
+    "heading": "#103532",
+    "body": "#425f60",
+    "heading_font": "Inter",
+    "body_font": "Inter",
+    "hero_glow": false,
+    "hero_highlight": "plain"
+  },
+  "demo": {
+    "restore_colors": true,
+    "pages": [
+      {
+        "title": "UpentraCloud · Server management and deployment",
+        "slug": "upentra",
+        "file": "demo/upentra.json",
+        "home": true,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Servers · UpentraCloud",
+        "slug": "upentra-servers",
+        "file": "demo/upentra-servers.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Applications · UpentraCloud",
+        "slug": "upentra-apps",
+        "file": "demo/upentra-apps.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Deployments · UpentraCloud",
+        "slug": "upentra-deployments",
+        "file": "demo/upentra-deployments.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Domains & SSL · UpentraCloud",
+        "slug": "upentra-domains",
+        "file": "demo/upentra-domains.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Databases · UpentraCloud",
+        "slug": "upentra-databases",
+        "file": "demo/upentra-databases.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Backups · UpentraCloud",
+        "slug": "upentra-backups",
+        "file": "demo/upentra-backups.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Marketplace · UpentraCloud",
+        "slug": "upentra-marketplace",
+        "file": "demo/upentra-marketplace.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Processes · UpentraCloud",
+        "slug": "upentra-processes",
+        "file": "demo/upentra-processes.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Alerts · UpentraCloud",
+        "slug": "upentra-alerts",
+        "file": "demo/upentra-alerts.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Logs · UpentraCloud",
+        "slug": "upentra-logs",
+        "file": "demo/upentra-logs.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Server setup options · UpentraCloud",
+        "slug": "upentra-server-options",
+        "file": "demo/upentra-server-options.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Cloud providers · UpentraCloud",
+        "slug": "upentra-providers",
+        "file": "demo/upentra-providers.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Pricing · UpentraCloud",
+        "slug": "upentra-pricing",
+        "file": "demo/upentra-pricing.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "FAQ · UpentraCloud",
+        "slug": "upentra-faq",
+        "file": "demo/upentra-faq.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Infrastructure · UpentraCloud",
+        "slug": "upentra-infrastructure",
+        "file": "demo/upentra-infrastructure.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Deploy · UpentraCloud",
+        "slug": "upentra-deploy",
+        "file": "demo/upentra-deploy.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Monitor · UpentraCloud",
+        "slug": "upentra-monitor",
+        "file": "demo/upentra-monitor.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      }
+    ],
+    "header": "demo/header.json",
+    "footer": "demo/footer.json"
+  }
+}

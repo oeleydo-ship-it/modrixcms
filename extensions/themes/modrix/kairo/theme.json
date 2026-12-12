@@ -10,7 +10,22 @@
     "styles": ["public/theme.css"],
     "scripts": ["public/theme.js"],
     "screenshot": "public/screenshot.svg",
-    "settings": [],
+    "settings": [
+        {
+            "name": "detail_color",
+            "label": "Showcase card outline",
+            "type": "color",
+            "default": "#bfd4ff",
+            "css_var": "--kairo-detail"
+        },
+        {
+            "name": "focus_color",
+            "label": "Keyboard focus ring",
+            "type": "color",
+            "default": "#2563eb",
+            "css_var": "--kairo-focus"
+        }
+    ],
     "design": {
         "primary": "#0066ff",
         "on_primary": "#ffffff",
