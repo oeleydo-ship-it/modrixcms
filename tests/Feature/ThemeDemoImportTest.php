@@ -110,7 +110,13 @@ class ThemeDemoImportTest extends TestCase
             ->assertSee('#092c37', false)
             ->assertSee('Launch a server. Ship your app.');
 
-        $this->assertSame(18, Page::query()->regular()->where('theme', 'modrix/upentra')->count());
+        $this->assertSame(23, Page::query()->regular()->where('theme', 'modrix/upentra')->count());
+        foreach (['laravel', 'nextjs', 'react', 'nodejs', 'html'] as $stack) {
+            $this->get("/upentra-{$stack}-optimized")->assertOk()
+                ->assertSee('Features')
+                ->assertSee('DEPLOYMENT CHECKLIST')
+                ->assertSee('TROUBLESHOOTING');
+        }
         $this->assertSame(1, Page::query()->where('theme', 'modrix/upentra')->where('role', Page::ROLE_HEADER)->count());
         $this->get('/upentra-apps')->assertOk()
             ->assertSee('/upentra-servers-2', false)

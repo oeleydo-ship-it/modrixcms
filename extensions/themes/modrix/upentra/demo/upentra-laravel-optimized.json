@@ -1,0 +1,1856 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "uclaravel1",
+      "name": "Laravel optimized",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#092c37"
+        },
+        "padding": {
+          "desktop": {
+            "top": "96px",
+            "bottom": "96px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "56px",
+            "bottom": "56px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uclaravel2",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "720px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uclaravel3",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel4",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "PHP FRAMEWORK",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "#70ebcb"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel5",
+                  "type": "heading",
+                  "props": {
+                    "text": "Laravel optimized",
+                    "level": "h1",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "56px",
+                      "tablet": "44px",
+                      "mobile": "34px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel6",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Run a Laravel application with a public web directory, a private environment file and workers that pick up new code after each release.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#d2e6e3"
+                    },
+                    "fontSize": {
+                      "desktop": "19px",
+                      "tablet": "19px",
+                      "mobile": "17px"
+                    },
+                    "textAlign": {
+                      "desktop": "center"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uclaravel7",
+      "name": "Keep requests and jobs in sync",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#ffffff"
+        },
+        "padding": {
+          "desktop": {
+            "top": "114px",
+            "bottom": "114px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "57px",
+            "bottom": "57px",
+            "left": "18px",
+            "right": "18px"
+          },
+          "tablet": {
+            "top": "80px",
+            "bottom": "80px",
+            "left": "5%",
+            "right": "5%"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uclaravel8",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "40px",
+              "mobile": "12px",
+              "tablet": "24px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uclaravel9",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel10",
+                  "type": "heading",
+                  "props": {
+                    "text": "Keep requests and jobs in sync",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "29px",
+                      "tablet": "29px",
+                      "mobile": "29px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel11",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Point the web root at public so visitors reach Laravel’s front controller. Keep the application key stable between releases so existing sessions and encrypted values stay readable.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "18px",
+                      "tablet": "18px",
+                      "mobile": "18px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel12",
+                  "type": "button",
+                  "props": {
+                    "label": "Explore deployment options →",
+                    "action": "url",
+                    "url": "/upentra-deploy",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uclaravel13",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "backgroundColor": {
+                  "desktop": "#092c37"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "32px",
+                    "bottom": "32px",
+                    "left": "32px",
+                    "right": "32px"
+                  },
+                  "mobile": {
+                    "top": "22px",
+                    "bottom": "22px",
+                    "left": "20px",
+                    "right": "20px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel14",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "●   orders.example.com",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#70ebcb"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel15",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "ARTISAN RELEASE EXAMPLE",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#b4d5cf"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel16",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "01     /     composer install --no-dev",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "monospace"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "mobile": "14px"
+                    },
+                    "backgroundColor": {
+                      "desktop": "#103c48"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "10px",
+                        "bottom": "10px",
+                        "left": "12px",
+                        "right": "12px"
+                      }
+                    },
+                    "borderRadius": {
+                      "desktop": "7px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel17",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "02     /     php artisan config:cache",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "monospace"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "mobile": "14px"
+                    },
+                    "backgroundColor": {
+                      "desktop": "#103c48"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "10px",
+                        "bottom": "10px",
+                        "left": "12px",
+                        "right": "12px"
+                      }
+                    },
+                    "borderRadius": {
+                      "desktop": "7px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel18",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "03     /     php artisan queue:restart",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "monospace"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "mobile": "14px"
+                    },
+                    "backgroundColor": {
+                      "desktop": "#103c48"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "10px",
+                        "bottom": "10px",
+                        "left": "12px",
+                        "right": "12px"
+                      }
+                    },
+                    "borderRadius": {
+                      "desktop": "7px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uclaravel19",
+      "name": "Prepare a Laravel release",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#f2f9f7"
+        },
+        "padding": {
+          "desktop": {
+            "top": "84px",
+            "bottom": "84px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uclaravel20",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            },
+            "padding": {
+              "desktop": {
+                "bottom": "32px"
+              }
+            }
+          },
+          "columns": [
+            {
+              "id": "uclaravel21",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel22",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "DEPLOYMENT CHECKLIST",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel23",
+                  "type": "heading",
+                  "props": {
+                    "text": "Prepare a Laravel release",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "37px",
+                      "tablet": "37px",
+                      "mobile": "34px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uclaravel24",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "22px",
+              "mobile": "16px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "uclaravel25",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel26",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "01",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel27",
+                  "type": "heading",
+                  "props": {
+                    "text": "Check your PHP runtime",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel28",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Match the PHP version and extensions to composer.lock. Test the same combination in staging before changing production.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uclaravel29",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel30",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "02",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel31",
+                  "type": "heading",
+                  "props": {
+                    "text": "Plan schema changes",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel32",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Take a database backup. Apply backward-compatible migrations so requests from the previous release still work during the switch.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uclaravel33",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel34",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "03",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel35",
+                  "type": "heading",
+                  "props": {
+                    "text": "Test a queued action",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel36",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Submit a test order and confirm that the worker sends one receipt. Check the queue after the worker restarts.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "guide"
+      }
+    },
+    {
+      "id": "uclaravel37",
+      "name": "After a Laravel deploy",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#092c37"
+        },
+        "padding": {
+          "desktop": {
+            "top": "72px",
+            "bottom": "72px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uclaravel38",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            },
+            "padding": {
+              "desktop": {
+                "bottom": "32px"
+              }
+            }
+          },
+          "columns": [
+            {
+              "id": "uclaravel39",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel40",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "TROUBLESHOOTING",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "#70ebcb"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel41",
+                  "type": "heading",
+                  "props": {
+                    "text": "After a Laravel deploy",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "fontSize": {
+                      "desktop": "36px",
+                      "tablet": "36px",
+                      "mobile": "34px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uclaravel42",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "uclaravel43",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "32px",
+                    "bottom": "32px",
+                    "left": "32px",
+                    "right": "32px"
+                  },
+                  "mobile": {
+                    "top": "22px",
+                    "bottom": "22px",
+                    "left": "20px",
+                    "right": "20px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel44",
+                  "type": "heading",
+                  "props": {
+                    "text": "Settings look stale",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "23px",
+                      "tablet": "23px",
+                      "mobile": "23px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel45",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Rebuild the configuration cache after changing environment values. Check that the running release uses the intended database.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel46",
+                  "type": "button",
+                  "props": {
+                    "label": "Databases →",
+                    "action": "url",
+                    "url": "/upentra-databases",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-panel, #e4f7f1)"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uclaravel47",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "32px",
+                    "bottom": "32px",
+                    "left": "32px",
+                    "right": "32px"
+                  },
+                  "mobile": {
+                    "top": "22px",
+                    "bottom": "22px",
+                    "left": "20px",
+                    "right": "20px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel48",
+                  "type": "heading",
+                  "props": {
+                    "text": "Jobs still run old code",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "23px",
+                      "tablet": "23px",
+                      "mobile": "23px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel49",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Long-running workers keep their loaded code. Restart them after the release and confirm the process manager starts replacements.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel50",
+                  "type": "button",
+                  "props": {
+                    "label": "Processes →",
+                    "action": "url",
+                    "url": "/upentra-processes",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-panel, #e4f7f1)"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "checks"
+      }
+    },
+    {
+      "id": "uclaravel51",
+      "name": "Server selection",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#ffffff"
+        },
+        "padding": {
+          "desktop": {
+            "top": "56px",
+            "bottom": "56px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uclaravel52",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uclaravel53",
+              "span": {
+                "desktop": 8,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel54",
+                  "type": "heading",
+                  "props": {
+                    "text": "Where will your Laravel app run?",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "30px",
+                      "tablet": "30px",
+                      "mobile": "30px"
+                    }
+                  }
+                },
+                {
+                  "id": "uclaravel55",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Choose a server with the PHP version, database and queue capacity your project needs.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "17px",
+                      "tablet": "17px",
+                      "mobile": "17px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uclaravel56",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel57",
+                  "type": "button",
+                  "props": {
+                    "label": "See server options →",
+                    "action": "url",
+                    "url": "/upentra-server-options",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    },
+    {
+      "id": "uclaravel58",
+      "name": "More frameworks",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#f2f9f7"
+        },
+        "padding": {
+          "desktop": {
+            "top": "96px",
+            "bottom": "96px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "48px",
+            "bottom": "48px",
+            "left": "18px",
+            "right": "18px"
+          },
+          "tablet": {
+            "top": "67px",
+            "bottom": "67px",
+            "left": "5%",
+            "right": "5%"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "uclaravel59",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "40px",
+              "mobile": "12px",
+              "tablet": "24px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "uclaravel60",
+              "span": {
+                "desktop": 8,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel61",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Next deployment guide",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "uclaravel62",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "uclaravel63",
+                  "type": "button",
+                  "props": {
+                    "label": "Next.js optimized →",
+                    "action": "url",
+                    "url": "/upentra-nextjs-optimized",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {}
+    }
+  ]
+}

@@ -2,10 +2,10 @@
   "name": "modrix/upentra",
   "display_name": "UpentraCloud",
   "type": "theme",
-  "version": "1.7.5",
+  "version": "1.8.0",
   "cms_version": "^1.0",
   "author": "UpentraCloud",
-  "description": "Server setup options, supported cloud providers, application stacks, pricing and ten illustrated guides to deployment and operations.",
+  "description": "UpentraCloud server management, Marketplace and deployment guides for Laravel, Next.js, React, Node.js and HTML.",
   "screenshot": "public/deployments.jpg",
   "styles": [
     "public/theme.css"
@@ -209,6 +209,51 @@
         "title": "Monitor · UpentraCloud",
         "slug": "upentra-monitor",
         "file": "demo/upentra-monitor.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Laravel optimized · UpentraCloud",
+        "slug": "upentra-laravel-optimized",
+        "file": "demo/upentra-laravel-optimized.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Next.js optimized · UpentraCloud",
+        "slug": "upentra-nextjs-optimized",
+        "file": "demo/upentra-nextjs-optimized.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "React optimized · UpentraCloud",
+        "slug": "upentra-react-optimized",
+        "file": "demo/upentra-react-optimized.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "Node.js optimized · UpentraCloud",
+        "slug": "upentra-nodejs-optimized",
+        "file": "demo/upentra-nodejs-optimized.json",
+        "home": false,
+        "menu": false,
+        "site_header": true,
+        "site_footer": true
+      },
+      {
+        "title": "HTML optimized · UpentraCloud",
+        "slug": "upentra-html-optimized",
+        "file": "demo/upentra-html-optimized.json",
         "home": false,
         "menu": false,
         "site_header": true,

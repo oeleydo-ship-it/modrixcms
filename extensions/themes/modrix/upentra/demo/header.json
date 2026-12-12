@@ -125,6 +125,37 @@
                         "url": "/upentra-marketplace"
                       },
                       {
+                        "label": "Features",
+                        "url": "/upentra-laravel-optimized",
+                        "children": [
+                          {
+                            "label": "Laravel optimized",
+                            "url": "/upentra-laravel-optimized",
+                            "description": "PHP, queues and Artisan"
+                          },
+                          {
+                            "label": "Next.js optimized",
+                            "url": "/upentra-nextjs-optimized",
+                            "description": "Rendering and caching"
+                          },
+                          {
+                            "label": "React optimized",
+                            "url": "/upentra-react-optimized",
+                            "description": "Vite and client routing"
+                          },
+                          {
+                            "label": "Node.js optimized",
+                            "url": "/upentra-nodejs-optimized",
+                            "description": "APIs and services"
+                          },
+                          {
+                            "label": "HTML optimized",
+                            "url": "/upentra-html-optimized",
+                            "description": "Static sites and assets"
+                          }
+                        ]
+                      },
+                      {
                         "label": "Infrastructure",
                         "url": "/upentra-infrastructure",
                         "children": [
@@ -235,7 +266,7 @@
                       "desktop": "600"
                     },
                     "gap": {
-                      "desktop": "15px",
+                      "desktop": "12px",
                       "tablet": "14px"
                     },
                     "textAlign": {

@@ -13,6 +13,10 @@
 #upentra-header .fnl-nav-dropdown-rich:hover { background: var(--upentra-panel, #e4f7f1); }
 #upentra-header .fnl-nav-dropdown { max-height: 68vh; overflow-y: auto; }
 #upentra-header .fnl-nav-details { --fnl-dropdown-width: min(550px, 88vw); }
+#upentra-header nav:not([data-open="true"]) .fnl-nav-details:has(a[href^="/upentra-laravel-optimized"]) {
+    --fnl-dropdown-left: -120px;
+    --fnl-dropdown-right: auto;
+}
 .fnl-page section[id] { scroll-margin-top: 86px; }
 
 @media (max-width: 640px) {
