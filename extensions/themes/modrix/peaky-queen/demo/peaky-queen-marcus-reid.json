@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "salon201",
+      "name": "Stylists",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "hero"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon202",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon203",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon204",
+                  "type": "custom_code",
+                  "name": "Stylists",
+                  "props": {
+                    "html": "<div class=\"sc sc-inner \"><header class=\"sc-wrap\"><a class=\"sc-logo\" aria-label=\"Peaky Queen Beauty Salon home\" href=\"/peaky-queen#hero\">PEAKY<span>✂</span>QUEEN</a><nav id=\"sc-nav\"><a href=\"/peaky-queen-about\">About</a><a href=\"/peaky-queen#studio\">Studio</a><a href=\"/peaky-queen-services\">Services</a><a href=\"/peaky-queen-stylists\">Stylists</a><a href=\"/peaky-queen-contact\">Contact</a></nav><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a><button class=\"sc-toggle\" aria-controls=\"sc-nav\" aria-expanded=\"false\" aria-label=\"Menu\">☰</button></header><div class=\"sc-subhero sc-wrap\"><div><small class=\"sc-tag\"><b>01</b>Stylists</small><h1>Marcus Reid</h1><p>Senior stylist · Pixies and precision bobs</p><a class=\"sc-btn \" href=\"/peaky-queen-contact?stylist=Marcus%20Reid#booking\">Book with Marcus <span aria-hidden=\"true\">→</span></a></div><img src=\"/extensions/themes/modrix/peaky-queen/18.webp\" alt=\"Stylists\" loading=\"eager\" decoding=\"async\"></div></div>",
+                    "css": "@import url(\"/extensions/themes/modrix/peaky-queen/theme.css?v=1\");",
+                    "js": "import(\"/extensions/themes/modrix/peaky-queen/theme.js?v=2\").then(m=>m.mountSalon())",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon205",
+      "name": "Profile",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "profile"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon206",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon207",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon208",
+                  "type": "custom_code",
+                  "name": "Profile",
+                  "props": {
+                    "html": "<div class=\"sc \"><div class=\"sc-wrap sc-pad\"><div class=\"sc-head\"><div><small class=\"sc-tag\"><b>02</b>Profile</small><h2>Pixies and precision bobs</h2></div><div><p>Marcus specialises in the details that make a short cut work. From a soft fringe to a sculpted neckline, he tailors the silhouette to your features.</p><p>12 years behind the chair</p></div></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon209",
+      "name": "Recent work",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "work"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon210",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon211",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon212",
+                  "type": "custom_code",
+                  "name": "Recent work",
+                  "props": {
+                    "html": "<div class=\"sc sc-sand\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-head\"><div><small class=\"sc-tag\"><b>03</b>Recent work</small><h2>Fresh from the studio.</h2></div><div></div></div><div class=\"sc-trio\"><img src=\"/extensions/themes/modrix/peaky-queen/62.webp\" alt=\"Pixies and precision bobs\" loading=\"lazy\" decoding=\"async\"><img src=\"/extensions/themes/modrix/peaky-queen/33.webp\" alt=\"Pixies and precision bobs\" loading=\"lazy\" decoding=\"async\"><img src=\"/extensions/themes/modrix/peaky-queen/30.webp\" alt=\"Pixies and precision bobs\" loading=\"lazy\" decoding=\"async\"></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon213",
+      "name": "Stylists",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "team"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon214",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon215",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon216",
+                  "type": "custom_code",
+                  "name": "Stylists",
+                  "props": {
+                    "html": "<div class=\"sc sc-sand\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-team\"><div><small class=\"sc-tag\"><b>04</b>Meet the stylists</small><h2>Meet the rest of the team.</h2><p>Each stylist brings a different approach to the same question. How do you want to feel when you leave?</p><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book with a stylist <span aria-hidden=\"true\">→</span></a></div><div><a href=\"/peaky-queen-priya-shah\"><div><img src=\"/extensions/themes/modrix/peaky-queen/15.webp\" alt=\"Priya Shah\" loading=\"lazy\" decoding=\"async\"><small>Senior stylist</small></div><h3>Priya Shah</h3><p>Long layers and blow dries</p></a><a href=\"/peaky-queen-jonah-kim\"><div><img src=\"/extensions/themes/modrix/peaky-queen/16.webp\" alt=\"Jonah Kim\" loading=\"lazy\" decoding=\"async\"><small>Curl specialist</small></div><h3>Jonah Kim</h3><p>Dry cuts and curl shaping</p></a><a href=\"/peaky-queen-ava-laurent\"><div><img src=\"/extensions/themes/modrix/peaky-queen/17.webp\" alt=\"Ava Laurent\" loading=\"lazy\" decoding=\"async\"><small>Colour director</small></div><h3>Ava Laurent</h3><p>Balayage and lived-in colour</p></a></div></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon217",
+      "name": "Appointment request",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "booking"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon218",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon219",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon220",
+                  "type": "custom_code",
+                  "name": "Appointment request",
+                  "props": {
+                    "html": "<div class=\"sc sc-sand\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-book\"><div><small class=\"sc-tag\"><b>05</b>Booking</small><h2>Book your <em>chair.</em></h2><p>Request a time by email. We’ll reply to confirm your appointment.</p><div><p>Visit us<br>Mag 218 Tower, Al Khayay St, Dubai Marina, Dubai</p><p>Opening hours<br>Every day, 10 am to midnight</p><p>Call<br><a href=\"tel:+97145581527\">04 558 1527</a></p><p>Email<br><a href=\"mailto:peakyqueenbeautysalon@gmail.com\">peakyqueenbeautysalon@gmail.com</a></p></div><a class=\"sc-btn \" href=\"tel:+97145581527\">Call the studio <span aria-hidden=\"true\">→</span></a></div><form action=\"mailto:peakyqueenbeautysalon@gmail.com\" method=\"post\" enctype=\"text/plain\"><h4>Request an appointment</h4><p>Fields marked with * are required.</p><label>Name *<input name=\"Name\" autocomplete=\"name\" placeholder=\"Your full name\" required></label><label>Phone *<input type=\"tel\" name=\"Phone\" autocomplete=\"tel\" placeholder=\"Your phone number\" required></label><label>Email *<input name=\"Email\" type=\"email\" autocomplete=\"email\" placeholder=\"you@example.com\" required></label><label>Preferred date<input type=\"date\" name=\"Date\"></label><label>Service *<select name=\"Service\" required><option value=\"\">Choose a service</option><option>Signature cut</option><option>Long layers</option><option>Dry curl cut</option><option>Fringe refresh</option><option>Root touch-up</option><option>Balayage</option><option>Full colour</option><option>Gloss</option><option>Blow dry</option><option>Silk press</option><option>Event styling</option><option>Bridal trial</option><option>Scalp ritual</option><option>Bond repair</option><option>Moisture mask</option></select></label><label>Preferred stylist<select name=\"Stylist\"><option>No preference</option><option>Priya Shah</option><option>Jonah Kim</option><option>Ava Laurent</option><option>Marcus Reid</option></select></label><label>Anything we should know?<textarea name=\"Notes\" placeholder=\"Your hair, your plans, your questions\"></textarea></label><button class=\"sc-btn sc-black\">Prepare booking email →</button><output aria-live=\"polite\"></output></form></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon221",
+      "name": "Studio footer",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "salon-footer"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon222",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon223",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon224",
+                  "type": "custom_code",
+                  "name": "Studio footer",
+                  "props": {
+                    "html": "<div class=\"sc sc-dark\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-foot\"><div><h2>Ready for your <em>next cut?</em></h2><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a></div><div><div><a class=\"sc-logo\" aria-label=\"Peaky Queen Beauty Salon home\" href=\"/peaky-queen#hero\">PEAKY<span>✂</span>QUEEN</a><p>Women’s hair and beauty in Dubai Marina. Cuts, colour and care for every texture.</p></div><div>Explore<a href=\"/peaky-queen-about\">About</a><a href=\"/peaky-queen#studio\">Studio</a><a href=\"/peaky-queen-services\">Services</a><a href=\"/peaky-queen-stylists\">Stylists</a><a href=\"/peaky-queen#reviews\">Reviews</a><a href=\"/peaky-queen#faq\">FAQ</a><a href=\"/peaky-queen-contact\">Contact</a></div><div>Visit<p>Mag 218 Tower, Al Khayay St, Dubai Marina, Dubai</p><p>Every day, 10 am to midnight</p></div><div>Contact<a href=\"tel:+97145581527\">04 558 1527</a><a href=\"mailto:peakyqueenbeautysalon@gmail.com\">peakyqueenbeautysalon@gmail.com</a></div></div><strong aria-hidden=\"true\">PEAKY<span>✂</span>QUEEN</strong><div>© 2026 Peaky Queen Beauty Salon<a href=\"/peaky-queen-privacy\">Privacy</a><a href=\"/peaky-queen-terms\">Terms</a><span>Made for Dubai</span></div></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

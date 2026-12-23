@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "salon81",
+      "name": "Services",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "hero"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon82",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon83",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon84",
+                  "type": "custom_code",
+                  "name": "Services",
+                  "props": {
+                    "html": "<div class=\"sc sc-inner \"><header class=\"sc-wrap\"><a class=\"sc-logo\" aria-label=\"Peaky Queen Beauty Salon home\" href=\"/peaky-queen#hero\">PEAKY<span>✂</span>QUEEN</a><nav id=\"sc-nav\"><a href=\"/peaky-queen-about\">About</a><a href=\"/peaky-queen#studio\">Studio</a><a href=\"/peaky-queen-services\">Services</a><a href=\"/peaky-queen-stylists\">Stylists</a><a href=\"/peaky-queen-contact\">Contact</a></nav><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a><button class=\"sc-toggle\" aria-controls=\"sc-nav\" aria-expanded=\"false\" aria-label=\"Menu\">☰</button></header><div class=\"sc-subhero sc-wrap\"><div><small class=\"sc-tag\"><b>01</b>Services</small><h1>Hair care, your way.</h1><p>From a fringe trim to a full change of colour, find the time and starting price for your visit.</p><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a></div><img src=\"/extensions/themes/modrix/peaky-queen/48.webp\" alt=\"Services\" loading=\"eager\" decoding=\"async\"></div></div>",
+                    "css": "@import url(\"/extensions/themes/modrix/peaky-queen/theme.css?v=1\");",
+                    "js": "import(\"/extensions/themes/modrix/peaky-queen/theme.js?v=2\").then(m=>m.mountSalon())",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon85",
+      "name": "Service menu",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "services"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon86",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon87",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon88",
+                  "type": "custom_code",
+                  "name": "Service menu",
+                  "props": {
+                    "html": "<div class=\"sc sc-sand\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-head\"><div><small class=\"sc-tag\"><b>02</b>Service menu</small><h2>One menu for every texture.</h2></div><div><p>Prices reflect the time and products your hair needs. Your stylist confirms the total before your appointment begins.</p></div></div><details name=\"salon-menu\" open><summary><small>01</small><div>Cuts<div class=\"sc-chips\"><span>Layers</span><span>Bobs</span><span>Curls</span></div></div></summary><div class=\"sc-menu\"><img src=\"/extensions/themes/modrix/peaky-queen/52.webp\" alt=\"Cuts\" loading=\"lazy\" decoding=\"async\"><div><a href=\"/peaky-queen-contact?service=Signature%20cut#booking\"><div><h4>Signature cut</h4><p>Consultation, wash, precision cut and finish.</p></div><div>from AED 240<p>45 min</p></div></a><a href=\"/peaky-queen-contact?service=Long%20layers#booking\"><div><h4>Long layers</h4><p>Soft movement, face framing and a round brush finish.</p></div><div>from AED 310<p>75 min</p></div></a><a href=\"/peaky-queen-contact?service=Dry%20curl%20cut#booking\"><div><h4>Dry curl cut</h4><p>Individual curl shaping with a wash and diffuse.</p></div><div>from AED 350<p>90 min</p></div></a><a href=\"/peaky-queen-contact?service=Fringe%20refresh#booking\"><div><h4>Fringe refresh</h4><p>A quick tidy between appointments.</p></div><div>from AED 75<p>15 min</p></div></a><a class=\"sc-btn sc-black\" href=\"/peaky-queen-contact?service=Signature%20cut#booking\">Book this service <span aria-hidden=\"true\">→</span></a></div></div></details><details name=\"salon-menu\" ><summary><small>02</small><div>Colour<div class=\"sc-chips\"><span>Balayage</span><span>Gloss</span><span>Blending</span></div></div></summary><div class=\"sc-menu\"><img src=\"/extensions/themes/modrix/peaky-queen/57.webp\" alt=\"Colour\" loading=\"lazy\" decoding=\"async\"><div><a href=\"/peaky-queen-contact?service=Root%20touch-up#booking\"><div><h4>Root touch-up</h4><p>A seamless match for new growth.</p></div><div>from AED 330<p>75 min</p></div></a><a href=\"/peaky-queen-contact?service=Balayage#booking\"><div><h4>Balayage</h4><p>Hand-painted lightness with a soft root.</p></div><div>from AED 770<p>180 min</p></div></a><a href=\"/peaky-queen-contact?service=Full%20colour#booking\"><div><h4>Full colour</h4><p>A single shade from roots to ends.</p></div><div>from AED 475<p>105 min</p></div></a><a href=\"/peaky-queen-contact?service=Gloss#booking\"><div><h4>Gloss</h4><p>A sheer tint and mirror shine.</p></div><div>from AED 200<p>40 min</p></div></a><a class=\"sc-btn sc-black\" href=\"/peaky-queen-contact?service=Root%20touch-up#booking\">Book this service <span aria-hidden=\"true\">→</span></a></div></div></details><details name=\"salon-menu\" ><summary><small>03</small><div>Styling<div class=\"sc-chips\"><span>Blow dry</span><span>Updo</span><span>Bridal</span></div></div></summary><div class=\"sc-menu\"><img src=\"/extensions/themes/modrix/peaky-queen/40.webp\" alt=\"Styling\" loading=\"lazy\" decoding=\"async\"><div><a href=\"/peaky-queen-contact?service=Blow%20dry#booking\"><div><h4>Blow dry</h4><p>A smooth finish or soft, brushed-out waves.</p></div><div>from AED 185<p>45 min</p></div></a><a href=\"/peaky-queen-contact?service=Silk%20press#booking\"><div><h4>Silk press</h4><p>A silky finish with heat protection.</p></div><div>from AED 330<p>90 min</p></div></a><a href=\"/peaky-queen-contact?service=Event%20styling#booking\"><div><h4>Event styling</h4><p>An updo or pinned waves for a special occasion.</p></div><div>from AED 420<p>75 min</p></div></a><a href=\"/peaky-queen-contact?service=Bridal%20trial#booking\"><div><h4>Bridal trial</h4><p>Time to try the shape, veil and accessories together.</p></div><div>from AED 550<p>90 min</p></div></a><a class=\"sc-btn sc-black\" href=\"/peaky-queen-contact?service=Blow%20dry#booking\">Book this service <span aria-hidden=\"true\">→</span></a></div></div></details><details name=\"salon-menu\" ><summary><small>04</small><div>Care<div class=\"sc-chips\"><span>Repair</span><span>Scalp</span><span>Hydration</span></div></div></summary><div class=\"sc-menu\"><img src=\"/extensions/themes/modrix/peaky-queen/13.webp\" alt=\"Care\" loading=\"lazy\" decoding=\"async\"><div><a href=\"/peaky-queen-contact?service=Scalp%20ritual#booking\"><div><h4>Scalp ritual</h4><p>A gentle cleanse and pressure-point massage.</p></div><div>from AED 145<p>30 min</p></div></a><a href=\"/peaky-queen-contact?service=Bond%20repair#booking\"><div><h4>Bond repair</h4><p>A strengthening treatment for lightened hair.</p></div><div>from AED 220<p>45 min</p></div></a><a href=\"/peaky-queen-contact?service=Moisture%20mask#booking\"><div><h4>Moisture mask</h4><p>Deep conditioning for thirsty lengths.</p></div><div>from AED 130<p>25 min</p></div></a><a class=\"sc-btn sc-black\" href=\"/peaky-queen-contact?service=Scalp%20ritual#booking\">Book this service <span aria-hidden=\"true\">→</span></a></div></div></details></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon89",
+      "name": "Add-ons",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "extras"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon90",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon91",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon92",
+                  "type": "custom_code",
+                  "name": "Add-ons",
+                  "props": {
+                    "html": "<div class=\"sc \"><div class=\"sc-wrap sc-pad\"><div class=\"sc-head\"><div><small class=\"sc-tag\"><b>03</b>Add-ons</small><h2>A little something extra.</h2></div><div></div></div><div class=\"sc-trio\"><div><img src=\"/extensions/themes/modrix/peaky-queen/45.webp\" alt=\"Scalp massage\" loading=\"lazy\" decoding=\"async\"><h3>Scalp massage</h3><p>10 min · + AED 55</p></div><div><img src=\"/extensions/themes/modrix/peaky-queen/44.webp\" alt=\"Gloss finish\" loading=\"lazy\" decoding=\"async\"><h3>Gloss finish</h3><p>20 min · + AED 110</p></div><div><img src=\"/extensions/themes/modrix/peaky-queen/46.webp\" alt=\"Repair mask\" loading=\"lazy\" decoding=\"async\"><h3>Repair mask</h3><p>15 min · + AED 75</p></div></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon93",
+      "name": "Your visit",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "visit"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon94",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon95",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon96",
+                  "type": "custom_code",
+                  "name": "Your visit",
+                  "props": {
+                    "html": "<div class=\"sc sc-dark\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-head\"><div><small class=\"sc-tag\"><b>04</b>Your visit</small><h2>From first hello to final mirror.</h2></div><div><p>An appointment designed around you, with time to talk and a finish you can recreate.</p><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a></div></div><div class=\"sc-steps\"><article><img src=\"/extensions/themes/modrix/peaky-queen/19.webp\" alt=\"Book\" loading=\"lazy\" decoding=\"async\"><small>01 / 04</small><h3>Book</h3><p>Choose your service and the time that suits you.</p></article><article><img src=\"/extensions/themes/modrix/peaky-queen/20.webp\" alt=\"Consult\" loading=\"lazy\" decoding=\"async\"><small>02 / 04</small><h3>Consult</h3><p>Bring your photos. We’ll agree on shape, shade and price.</p></article><article><img src=\"/extensions/themes/modrix/peaky-queen/14.webp\" alt=\"Create\" loading=\"lazy\" decoding=\"async\"><small>03 / 04</small><h3>Create</h3><p>Relax while your stylist cuts, colours or styles your hair.</p></article><article><img src=\"/extensions/themes/modrix/peaky-queen/22.webp\" alt=\"Finish\" loading=\"lazy\" decoding=\"async\"><small>04 / 04</small><h3>Finish</h3><p>Leave with a fresh look and simple advice for the days ahead.</p></article></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon97",
+      "name": "Frequently asked questions",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "faq"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon98",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon99",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon100",
+                  "type": "custom_code",
+                  "name": "Frequently asked questions",
+                  "props": {
+                    "html": "<div class=\"sc \"><div class=\"sc-wrap sc-pad\"><div class=\"sc-faq\"><div><small class=\"sc-tag\"><b>05</b>FAQ</small><h2>Questions,<br>answered.</h2><p>Still deciding? <a href=\"/peaky-queen-contact\">Ask the studio</a></p></div><div><details name=\"studio-faq\" open><summary>How do you price a service?</summary><p>We allow for length, texture, time and product. Your stylist confirms the price with you before starting.</p></details><details name=\"studio-faq\" ><summary>How do I book an appointment?</summary><p>Complete the request form and send the email it creates. We’ll reply with availability. Your appointment is reserved once we confirm.</p></details><details name=\"studio-faq\" ><summary>Do you take walk-ins?</summary><p>When a chair is free, yes. Calling ahead is best for colour, curls and weekend appointments.</p></details><details name=\"studio-faq\" ><summary>How long does colour take?</summary><p>Allow about 40 minutes for a gloss and up to three hours for balayage. A colour correction may need more than one visit.</p></details><details name=\"studio-faq\" ><summary>Can I bring inspiration photos?</summary><p>Absolutely. Photos of styles you love and styles you’d avoid help us understand the finish you have in mind.</p></details><details name=\"studio-faq\" ><summary>What if I need to reschedule?</summary><p>Please call or email at least 24 hours before your visit so we can offer your time to another guest.</p></details></div></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon101",
+      "name": "Appointment request",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "booking"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon102",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon103",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon104",
+                  "type": "custom_code",
+                  "name": "Appointment request",
+                  "props": {
+                    "html": "<div class=\"sc sc-sand\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-book\"><div><small class=\"sc-tag\"><b>06</b>Booking</small><h2>Book your <em>chair.</em></h2><p>Request a time by email. We’ll reply to confirm your appointment.</p><div><p>Visit us<br>Mag 218 Tower, Al Khayay St, Dubai Marina, Dubai</p><p>Opening hours<br>Every day, 10 am to midnight</p><p>Call<br><a href=\"tel:+97145581527\">04 558 1527</a></p><p>Email<br><a href=\"mailto:peakyqueenbeautysalon@gmail.com\">peakyqueenbeautysalon@gmail.com</a></p></div><a class=\"sc-btn \" href=\"tel:+97145581527\">Call the studio <span aria-hidden=\"true\">→</span></a></div><form action=\"mailto:peakyqueenbeautysalon@gmail.com\" method=\"post\" enctype=\"text/plain\"><h4>Request an appointment</h4><p>Fields marked with * are required.</p><label>Name *<input name=\"Name\" autocomplete=\"name\" placeholder=\"Your full name\" required></label><label>Phone *<input type=\"tel\" name=\"Phone\" autocomplete=\"tel\" placeholder=\"Your phone number\" required></label><label>Email *<input name=\"Email\" type=\"email\" autocomplete=\"email\" placeholder=\"you@example.com\" required></label><label>Preferred date<input type=\"date\" name=\"Date\"></label><label>Service *<select name=\"Service\" required><option value=\"\">Choose a service</option><option>Signature cut</option><option>Long layers</option><option>Dry curl cut</option><option>Fringe refresh</option><option>Root touch-up</option><option>Balayage</option><option>Full colour</option><option>Gloss</option><option>Blow dry</option><option>Silk press</option><option>Event styling</option><option>Bridal trial</option><option>Scalp ritual</option><option>Bond repair</option><option>Moisture mask</option></select></label><label>Preferred stylist<select name=\"Stylist\"><option>No preference</option><option>Priya Shah</option><option>Jonah Kim</option><option>Ava Laurent</option><option>Marcus Reid</option></select></label><label>Anything we should know?<textarea name=\"Notes\" placeholder=\"Your hair, your plans, your questions\"></textarea></label><button class=\"sc-btn sc-black\">Prepare booking email →</button><output aria-live=\"polite\"></output></form></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon105",
+      "name": "Studio footer",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "salon-footer"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon106",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon107",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon108",
+                  "type": "custom_code",
+                  "name": "Studio footer",
+                  "props": {
+                    "html": "<div class=\"sc sc-dark\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-foot\"><div><h2>Ready for your <em>next cut?</em></h2><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a></div><div><div><a class=\"sc-logo\" aria-label=\"Peaky Queen Beauty Salon home\" href=\"/peaky-queen#hero\">PEAKY<span>✂</span>QUEEN</a><p>Women’s hair and beauty in Dubai Marina. Cuts, colour and care for every texture.</p></div><div>Explore<a href=\"/peaky-queen-about\">About</a><a href=\"/peaky-queen#studio\">Studio</a><a href=\"/peaky-queen-services\">Services</a><a href=\"/peaky-queen-stylists\">Stylists</a><a href=\"/peaky-queen#reviews\">Reviews</a><a href=\"/peaky-queen#faq\">FAQ</a><a href=\"/peaky-queen-contact\">Contact</a></div><div>Visit<p>Mag 218 Tower, Al Khayay St, Dubai Marina, Dubai</p><p>Every day, 10 am to midnight</p></div><div>Contact<a href=\"tel:+97145581527\">04 558 1527</a><a href=\"mailto:peakyqueenbeautysalon@gmail.com\">peakyqueenbeautysalon@gmail.com</a></div></div><strong aria-hidden=\"true\">PEAKY<span>✂</span>QUEEN</strong><div>© 2026 Peaky Queen Beauty Salon<a href=\"/peaky-queen-privacy\">Privacy</a><a href=\"/peaky-queen-terms\">Terms</a><span>Made for Dubai</span></div></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

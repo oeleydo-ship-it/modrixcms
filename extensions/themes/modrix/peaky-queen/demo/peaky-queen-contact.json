@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "salon225",
+      "name": "Contact",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "hero"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon226",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon227",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon228",
+                  "type": "custom_code",
+                  "name": "Contact",
+                  "props": {
+                    "html": "<div class=\"sc sc-inner \"><header class=\"sc-wrap\"><a class=\"sc-logo\" aria-label=\"Peaky Queen Beauty Salon home\" href=\"/peaky-queen#hero\">PEAKY<span>✂</span>QUEEN</a><nav id=\"sc-nav\"><a href=\"/peaky-queen-about\">About</a><a href=\"/peaky-queen#studio\">Studio</a><a href=\"/peaky-queen-services\">Services</a><a href=\"/peaky-queen-stylists\">Stylists</a><a href=\"/peaky-queen-contact\">Contact</a></nav><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a><button class=\"sc-toggle\" aria-controls=\"sc-nav\" aria-expanded=\"false\" aria-label=\"Menu\">☰</button></header><div class=\"sc-subhero sc-wrap\"><div><small class=\"sc-tag\"><b>01</b>Contact</small><h1>Come take a seat.</h1><p>Find us at Mag 218 Tower on Al Khayay Street in Dubai Marina.</p><a class=\"sc-btn \" href=\"tel:+97145581527\">Call 04 558 1527 <span aria-hidden=\"true\">→</span></a></div><img src=\"/extensions/themes/modrix/peaky-queen/47.webp\" alt=\"Contact\" loading=\"eager\" decoding=\"async\"></div></div>",
+                    "css": "@import url(\"/extensions/themes/modrix/peaky-queen/theme.css?v=1\");",
+                    "js": "import(\"/extensions/themes/modrix/peaky-queen/theme.js?v=2\").then(m=>m.mountSalon())",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon229",
+      "name": "Appointment request",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "booking"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon230",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon231",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon232",
+                  "type": "custom_code",
+                  "name": "Appointment request",
+                  "props": {
+                    "html": "<div class=\"sc sc-sand\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-book\"><div><small class=\"sc-tag\"><b>02</b>Booking</small><h2>Book your <em>chair.</em></h2><p>Request a time by email. We’ll reply to confirm your appointment.</p><div><p>Visit us<br>Mag 218 Tower, Al Khayay St, Dubai Marina, Dubai</p><p>Opening hours<br>Every day, 10 am to midnight</p><p>Call<br><a href=\"tel:+97145581527\">04 558 1527</a></p><p>Email<br><a href=\"mailto:peakyqueenbeautysalon@gmail.com\">peakyqueenbeautysalon@gmail.com</a></p></div><a class=\"sc-btn \" href=\"tel:+97145581527\">Call the studio <span aria-hidden=\"true\">→</span></a></div><form action=\"mailto:peakyqueenbeautysalon@gmail.com\" method=\"post\" enctype=\"text/plain\"><h4>Request an appointment</h4><p>Fields marked with * are required.</p><label>Name *<input name=\"Name\" autocomplete=\"name\" placeholder=\"Your full name\" required></label><label>Phone *<input type=\"tel\" name=\"Phone\" autocomplete=\"tel\" placeholder=\"Your phone number\" required></label><label>Email *<input name=\"Email\" type=\"email\" autocomplete=\"email\" placeholder=\"you@example.com\" required></label><label>Preferred date<input type=\"date\" name=\"Date\"></label><label>Service *<select name=\"Service\" required><option value=\"\">Choose a service</option><option>Signature cut</option><option>Long layers</option><option>Dry curl cut</option><option>Fringe refresh</option><option>Root touch-up</option><option>Balayage</option><option>Full colour</option><option>Gloss</option><option>Blow dry</option><option>Silk press</option><option>Event styling</option><option>Bridal trial</option><option>Scalp ritual</option><option>Bond repair</option><option>Moisture mask</option></select></label><label>Preferred stylist<select name=\"Stylist\"><option>No preference</option><option>Priya Shah</option><option>Jonah Kim</option><option>Ava Laurent</option><option>Marcus Reid</option></select></label><label>Anything we should know?<textarea name=\"Notes\" placeholder=\"Your hair, your plans, your questions\"></textarea></label><button class=\"sc-btn sc-black\">Prepare booking email →</button><output aria-live=\"polite\"></output></form></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon233",
+      "name": "Visit us",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "location"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon234",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon235",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon236",
+                  "type": "custom_code",
+                  "name": "Visit us",
+                  "props": {
+                    "html": "<div class=\"sc sc-location\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-head\"><div><small class=\"sc-tag\"><b>03</b>Visit the studio</small><h2>Find us in Dubai Marina.</h2></div><div><p>Mag 218 Tower, Al Khayay St, Dubai Marina, Dubai. Open every day from 10 am to midnight.</p><a class=\"sc-btn sc-black\" href=\"https://www.google.com/maps/search/?api=1&query=Peaky+Queen+Beauty+Salon+Mag+218+Tower+Dubai+Marina+Dubai\">Get directions <span aria-hidden=\"true\">→</span></a></div></div><img src=\"/extensions/themes/modrix/peaky-queen/41.webp\" alt=\"The open salon floor\" loading=\"lazy\" decoding=\"async\"></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon237",
+      "name": "Frequently asked questions",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "faq"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon238",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon239",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon240",
+                  "type": "custom_code",
+                  "name": "Frequently asked questions",
+                  "props": {
+                    "html": "<div class=\"sc \"><div class=\"sc-wrap sc-pad\"><div class=\"sc-faq\"><div><small class=\"sc-tag\"><b>04</b>FAQ</small><h2>Questions,<br>answered.</h2><p>Still deciding? <a href=\"/peaky-queen-contact\">Ask the studio</a></p></div><div><details name=\"studio-faq\" open><summary>How do you price a service?</summary><p>We allow for length, texture, time and product. Your stylist confirms the price with you before starting.</p></details><details name=\"studio-faq\" ><summary>How do I book an appointment?</summary><p>Complete the request form and send the email it creates. We’ll reply with availability. Your appointment is reserved once we confirm.</p></details><details name=\"studio-faq\" ><summary>Do you take walk-ins?</summary><p>When a chair is free, yes. Calling ahead is best for colour, curls and weekend appointments.</p></details><details name=\"studio-faq\" ><summary>How long does colour take?</summary><p>Allow about 40 minutes for a gloss and up to three hours for balayage. A colour correction may need more than one visit.</p></details><details name=\"studio-faq\" ><summary>Can I bring inspiration photos?</summary><p>Absolutely. Photos of styles you love and styles you’d avoid help us understand the finish you have in mind.</p></details><details name=\"studio-faq\" ><summary>What if I need to reschedule?</summary><p>Please call or email at least 24 hours before your visit so we can offer your time to another guest.</p></details></div></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon241",
+      "name": "Studio footer",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "salon-footer"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon242",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon243",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon244",
+                  "type": "custom_code",
+                  "name": "Studio footer",
+                  "props": {
+                    "html": "<div class=\"sc sc-dark\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-foot\"><div><h2>Ready for your <em>next cut?</em></h2><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a></div><div><div><a class=\"sc-logo\" aria-label=\"Peaky Queen Beauty Salon home\" href=\"/peaky-queen#hero\">PEAKY<span>✂</span>QUEEN</a><p>Women’s hair and beauty in Dubai Marina. Cuts, colour and care for every texture.</p></div><div>Explore<a href=\"/peaky-queen-about\">About</a><a href=\"/peaky-queen#studio\">Studio</a><a href=\"/peaky-queen-services\">Services</a><a href=\"/peaky-queen-stylists\">Stylists</a><a href=\"/peaky-queen#reviews\">Reviews</a><a href=\"/peaky-queen#faq\">FAQ</a><a href=\"/peaky-queen-contact\">Contact</a></div><div>Visit<p>Mag 218 Tower, Al Khayay St, Dubai Marina, Dubai</p><p>Every day, 10 am to midnight</p></div><div>Contact<a href=\"tel:+97145581527\">04 558 1527</a><a href=\"mailto:peakyqueenbeautysalon@gmail.com\">peakyqueenbeautysalon@gmail.com</a></div></div><strong aria-hidden=\"true\">PEAKY<span>✂</span>QUEEN</strong><div>© 2026 Peaky Queen Beauty Salon<a href=\"/peaky-queen-privacy\">Privacy</a><a href=\"/peaky-queen-terms\">Terms</a><span>Made for Dubai</span></div></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "name": "modrix/peaky-queen",
+  "display_name": "Peaky Queen Beauty Salon",
+  "version": "1.1.1",
+  "type": "theme",
+  "cms_version": "^1.0",
+  "author": "Modrix",
+  "description": "A hair and beauty salon with twelve pages, a service menu, stylist portfolios, before and after comparisons and email appointment requests.",
+  "styles": [
+    "public/theme.css"
+  ],
+  "screenshot": "public/hero2.webp",
+  "settings": [
+    {
+      "name": "paper",
+      "label": "Ivory",
+      "type": "color",
+      "default": "#f7f5f0",
+      "css_var": "--sc-paper"
+    },
+    {
+      "name": "sand",
+      "label": "Sand",
+      "type": "color",
+      "default": "#e5d9ca",
+      "css_var": "--sc-sand"
+    },
+    {
+      "name": "ink",
+      "label": "Charcoal",
+      "type": "color",
+      "default": "#1f1c19",
+      "css_var": "--sc-ink"
+    },
+    {
+      "name": "clay",
+      "label": "Accent",
+      "type": "color",
+      "default": "#94765e",
+      "css_var": "--sc-clay"
+    }
+  ],
+  "design": {
+    "primary": "#1f1c19",
+    "background": "#f7f5f0",
+    "surface": "#e5d9ca",
+    "heading": "#1f1c19",
+    "body": "#514940",
+    "accent": "#94765e",
+    "hero_glow": false
+  },
+  "demo": {
+    "pages": [
+      {
+        "slug": "peaky-queen",
+        "title": "Peaky Queen Beauty Salon",
+        "file": "demo/peaky-queen.json",
+        "home": true,
+        "menu": false,
+        "site_header": false,
+        "site_footer": false
+      },
+      {
+        "slug": "peaky-queen-about",
+        "title": "About",
+        "file": "demo/peaky-queen-about.json",
+        "home": false,
+        "menu": false,
+        "site_header": false,
+        "site_footer": false
+      },
+      {
+        "slug": "peaky-queen-services",
+        "title": "Services",
+        "file": "demo/peaky-queen-services.json",
+        "home": false,
+        "menu": false,
+        "site_header": false,
+        "site_footer": false
+      },
+      {
+        "slug": "peaky-queen-stylists",
+        "title": "Stylists",
+        "file": "demo/peaky-queen-stylists.json",
+        "home": false,
+        "menu": false,
+        "site_header": false,
+        "site_footer": false
+      },
+      {
+        "slug": "peaky-queen-priya-shah",
+        "title": "Priya Shah",
+        "file": "demo/peaky-queen-priya-shah.json",
+        "home": false,
+        "menu": false,
+        "site_header": false,
+        "site_footer": false
+      },
+      {
+        "slug": "peaky-queen-jonah-kim",
+        "title": "Jonah Kim",
+        "file": "demo/peaky-queen-jonah-kim.json",
+        "home": false,
+        "menu": false,
+        "site_header": false,
+        "site_footer": false
+      },
+      {
+        "slug": "peaky-queen-ava-laurent",
+        "title": "Ava Laurent",
+        "file": "demo/peaky-queen-ava-laurent.json",
+        "home": false,
+        "menu": false,
+        "site_header": false,
+        "site_footer": false
+      },
+      {
+        "slug": "peaky-queen-marcus-reid",
+        "title": "Marcus Reid",
+        "file": "demo/peaky-queen-marcus-reid.json",
+        "home": false,
+        "menu": false,
+        "site_header": false,
+        "site_footer": false
+      },
+      {
+        "slug": "peaky-queen-contact",
+        "title": "Contact",
+        "file": "demo/peaky-queen-contact.json",
+        "home": false,
+        "menu": false,
+        "site_header": false,
+        "site_footer": false
+      },
+      {
+        "slug": "peaky-queen-privacy",
+        "title": "Privacy policy",
+        "file": "demo/peaky-queen-privacy.json",
+        "home": false,
+        "menu": false,
+        "site_header": false,
+        "site_footer": false
+      },
+      {
+        "slug": "peaky-queen-terms",
+        "title": "Terms of service",
+        "file": "demo/peaky-queen-terms.json",
+        "home": false,
+        "menu": false,
+        "site_header": false,
+        "site_footer": false
+      },
+      {
+        "slug": "peaky-queen-404",
+        "title": "Page not found",
+        "file": "demo/peaky-queen-404.json",
+        "home": false,
+        "menu": false,
+        "site_header": false,
+        "site_footer": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "salon245",
+      "name": "Legal",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "hero"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon246",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon247",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon248",
+                  "type": "custom_code",
+                  "name": "Legal",
+                  "props": {
+                    "html": "<div class=\"sc sc-inner sc-plain\"><header class=\"sc-wrap\"><a class=\"sc-logo\" aria-label=\"Peaky Queen Beauty Salon home\" href=\"/peaky-queen#hero\">PEAKY<span>✂</span>QUEEN</a><nav id=\"sc-nav\"><a href=\"/peaky-queen-about\">About</a><a href=\"/peaky-queen#studio\">Studio</a><a href=\"/peaky-queen-services\">Services</a><a href=\"/peaky-queen-stylists\">Stylists</a><a href=\"/peaky-queen-contact\">Contact</a></nav><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a><button class=\"sc-toggle\" aria-controls=\"sc-nav\" aria-expanded=\"false\" aria-label=\"Menu\">☰</button></header><div class=\"sc-subhero sc-wrap\"><div><small class=\"sc-tag\"><b>01</b>Legal</small><h1>Privacy policy</h1><p>Peaky Queen Beauty Salon · Dubai Marina</p></div></div></div>",
+                    "css": "@import url(\"/extensions/themes/modrix/peaky-queen/theme.css?v=1\");",
+                    "js": "import(\"/extensions/themes/modrix/peaky-queen/theme.js?v=2\").then(m=>m.mountSalon())",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon249",
+      "name": "Privacy policy",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "policy"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon250",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon251",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon252",
+                  "type": "custom_code",
+                  "name": "Privacy policy",
+                  "props": {
+                    "html": "<div class=\"sc \"><div class=\"sc-wrap sc-pad\"><div class=\"sc-policy\"><h3>Appointment information</h3><p>The booking form prepares a message in your email app. The studio receives your contact information, preferred service, date and notes when you send that message.</p><h3>How we use your details</h3><p>We use your message to answer questions, arrange visits and communicate appointment changes. Please keep sensitive information out of the notes field.</p><h3>External services</h3><p>Email and map links open separate services. Your provider’s privacy terms apply there.</p><h3>Your choices</h3><p>Contact the studio to ask about information we hold, correct your details or request deletion.</p><a class=\"sc-btn sc-black\" href=\"/peaky-queen-contact\">Contact the studio <span aria-hidden=\"true\">→</span></a></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon253",
+      "name": "Studio footer",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "salon-footer"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon254",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon255",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon256",
+                  "type": "custom_code",
+                  "name": "Studio footer",
+                  "props": {
+                    "html": "<div class=\"sc sc-dark\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-foot\"><div><h2>Ready for your <em>next cut?</em></h2><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a></div><div><div><a class=\"sc-logo\" aria-label=\"Peaky Queen Beauty Salon home\" href=\"/peaky-queen#hero\">PEAKY<span>✂</span>QUEEN</a><p>Women’s hair and beauty in Dubai Marina. Cuts, colour and care for every texture.</p></div><div>Explore<a href=\"/peaky-queen-about\">About</a><a href=\"/peaky-queen#studio\">Studio</a><a href=\"/peaky-queen-services\">Services</a><a href=\"/peaky-queen-stylists\">Stylists</a><a href=\"/peaky-queen#reviews\">Reviews</a><a href=\"/peaky-queen#faq\">FAQ</a><a href=\"/peaky-queen-contact\">Contact</a></div><div>Visit<p>Mag 218 Tower, Al Khayay St, Dubai Marina, Dubai</p><p>Every day, 10 am to midnight</p></div><div>Contact<a href=\"tel:+97145581527\">04 558 1527</a><a href=\"mailto:peakyqueenbeautysalon@gmail.com\">peakyqueenbeautysalon@gmail.com</a></div></div><strong aria-hidden=\"true\">PEAKY<span>✂</span>QUEEN</strong><div>© 2026 Peaky Queen Beauty Salon<a href=\"/peaky-queen-privacy\">Privacy</a><a href=\"/peaky-queen-terms\">Terms</a><span>Made for Dubai</span></div></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

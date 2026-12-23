@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "id": "salon57",
+      "name": "About Peaky Queen",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "hero"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon58",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon59",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon60",
+                  "type": "custom_code",
+                  "name": "About Peaky Queen",
+                  "props": {
+                    "html": "<div class=\"sc sc-inner \"><header class=\"sc-wrap\"><a class=\"sc-logo\" aria-label=\"Peaky Queen Beauty Salon home\" href=\"/peaky-queen#hero\">PEAKY<span>✂</span>QUEEN</a><nav id=\"sc-nav\"><a href=\"/peaky-queen-about\">About</a><a href=\"/peaky-queen#studio\">Studio</a><a href=\"/peaky-queen-services\">Services</a><a href=\"/peaky-queen-stylists\">Stylists</a><a href=\"/peaky-queen-contact\">Contact</a></nav><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a><button class=\"sc-toggle\" aria-controls=\"sc-nav\" aria-expanded=\"false\" aria-label=\"Menu\">☰</button></header><div class=\"sc-subhero sc-wrap\"><div><small class=\"sc-tag\"><b>01</b>About Peaky Queen</small><h1>A studio for every texture.</h1><p>Our Dubai Marina salon brings colourists, curl specialists and precision stylists together on one open floor.</p><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a></div><img src=\"/extensions/themes/modrix/peaky-queen/41.webp\" alt=\"About Peaky Queen\" loading=\"eager\" decoding=\"async\"></div></div>",
+                    "css": "@import url(\"/extensions/themes/modrix/peaky-queen/theme.css?v=1\");",
+                    "js": "import(\"/extensions/themes/modrix/peaky-queen/theme.js?v=2\").then(m=>m.mountSalon())",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon61",
+      "name": "Our story",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "story"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon62",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon63",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon64",
+                  "type": "custom_code",
+                  "name": "Our story",
+                  "props": {
+                    "html": "<div class=\"sc \"><div class=\"sc-wrap sc-pad\"><div class=\"sc-story\"><img src=\"/extensions/themes/modrix/peaky-queen/42.webp\" alt=\"Nadia Clarke, founder\" loading=\"lazy\" decoding=\"async\"><div><small class=\"sc-tag\"><b>02</b>Our story</small><h2>It started with a chair.</h2><p>Nadia Clarke wanted a space where a conversation about hair could take its time. Her first chair grew into a studio where the colourist, the cutter and the guest can plan a look together.</p><p>Nadia Clarke, founder</p></div></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon65",
+      "name": "Studio approach",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "why-peaky-queen"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon66",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon67",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon68",
+                  "type": "custom_code",
+                  "name": "Studio approach",
+                  "props": {
+                    "html": "<div class=\"sc sc-dark\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-head\"><div><small class=\"sc-tag\"><b>03</b>Why Peaky Queen</small><h2>Four reasons to stay.</h2></div><div><p>The little things that make an appointment feel like time for yourself.</p><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a></div></div><article class=\"sc-reason\" style=\"--i:0\"><div><small>01 / 04</small><h3>Consultation first</h3><p>We talk through your everyday routine, the shape you want and what it will cost while your hair is still dry.</p><div class=\"sc-chips\"><span>Face shape</span><span>Texture check</span><span>Clear pricing</span></div></div><img src=\"/extensions/themes/modrix/peaky-queen/11.webp\" alt=\"Consultation first\" loading=\"lazy\" decoding=\"async\"></article><article class=\"sc-reason\" style=\"--i:1\"><div><small>02 / 04</small><h3>Every texture welcome</h3><p>Our stylists work with your natural pattern, from the finest straight hair to the tightest curls.</p><div class=\"sc-chips\"><span>Coils</span><span>Waves</span><span>Straight hair</span></div></div><img src=\"/extensions/themes/modrix/peaky-queen/12.webp\" alt=\"Every texture welcome\" loading=\"lazy\" decoding=\"async\"></article><article class=\"sc-reason\" style=\"--i:2\"><div><small>03 / 04</small><h3>Products we trust</h3><p>We choose colour and care for your hair and show you how to keep that finish at home.</p><div class=\"sc-chips\"><span>Salon grade</span><span>Colour care</span><span>Hydration</span></div></div><img src=\"/extensions/themes/modrix/peaky-queen/13.webp\" alt=\"Products we trust\" loading=\"lazy\" decoding=\"async\"></article><article class=\"sc-reason\" style=\"--i:3\"><div><small>04 / 04</small><h3>Space to unwind</h3><p>Settle in with a coffee. Soft light, warm oak and a little quiet make it easy to slow down.</p><div class=\"sc-chips\"><span>Open floor</span><span>Free Wi-Fi</span><span>Fresh coffee</span></div></div><img src=\"/extensions/themes/modrix/peaky-queen/14.webp\" alt=\"Space to unwind\" loading=\"lazy\" decoding=\"async\"></article></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon69",
+      "name": "The studio",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "space"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon70",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon71",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon72",
+                  "type": "custom_code",
+                  "name": "The studio",
+                  "props": {
+                    "html": "<div class=\"sc \"><div class=\"sc-wrap sc-pad\"><div class=\"sc-head\"><div><small class=\"sc-tag\"><b>04</b>The space</small><h2>Designed to slow you down.</h2></div><div></div></div><div class=\"sc-panes\"><figure class=\"selected\"><img src=\"/extensions/themes/modrix/peaky-queen/43.webp\" alt=\"Styling floor\" loading=\"lazy\" decoding=\"async\"><figcaption>01　Styling floor</figcaption></figure><figure ><img src=\"/extensions/themes/modrix/peaky-queen/44.webp\" alt=\"Colour bar\" loading=\"lazy\" decoding=\"async\"><figcaption>02　Colour bar</figcaption></figure><figure ><img src=\"/extensions/themes/modrix/peaky-queen/45.webp\" alt=\"Wash lounge\" loading=\"lazy\" decoding=\"async\"><figcaption>03　Wash lounge</figcaption></figure><figure ><img src=\"/extensions/themes/modrix/peaky-queen/46.webp\" alt=\"Product shelf\" loading=\"lazy\" decoding=\"async\"><figcaption>04　Product shelf</figcaption></figure><figure ><img src=\"/extensions/themes/modrix/peaky-queen/47.webp\" alt=\"Reception\" loading=\"lazy\" decoding=\"async\"><figcaption>05　Reception</figcaption></figure></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon73",
+      "name": "Stylists",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "team"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon74",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon75",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon76",
+                  "type": "custom_code",
+                  "name": "Stylists",
+                  "props": {
+                    "html": "<div class=\"sc sc-sand\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-team\"><div><small class=\"sc-tag\"><b>05</b>Meet the stylists</small><h2>The hands behind every chair.</h2><p>Each stylist brings a different approach to the same question. How do you want to feel when you leave?</p><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book with a stylist <span aria-hidden=\"true\">→</span></a></div><div><a href=\"/peaky-queen-priya-shah\"><div><img src=\"/extensions/themes/modrix/peaky-queen/15.webp\" alt=\"Priya Shah\" loading=\"lazy\" decoding=\"async\"><small>Senior stylist</small></div><h3>Priya Shah</h3><p>Long layers and blow dries</p></a><a href=\"/peaky-queen-jonah-kim\"><div><img src=\"/extensions/themes/modrix/peaky-queen/16.webp\" alt=\"Jonah Kim\" loading=\"lazy\" decoding=\"async\"><small>Curl specialist</small></div><h3>Jonah Kim</h3><p>Dry cuts and curl shaping</p></a><a href=\"/peaky-queen-ava-laurent\"><div><img src=\"/extensions/themes/modrix/peaky-queen/17.webp\" alt=\"Ava Laurent\" loading=\"lazy\" decoding=\"async\"><small>Colour director</small></div><h3>Ava Laurent</h3><p>Balayage and lived-in colour</p></a><a href=\"/peaky-queen-marcus-reid\"><div><img src=\"/extensions/themes/modrix/peaky-queen/18.webp\" alt=\"Marcus Reid\" loading=\"lazy\" decoding=\"async\"><small>Senior stylist</small></div><h3>Marcus Reid</h3><p>Pixies and precision bobs</p></a></div></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "salon77",
+      "name": "Studio footer",
+      "width": "full",
+      "sticky": false,
+      "settings": {
+        "anchor": "salon-footer"
+      },
+      "style": {
+        "padding": {
+          "desktop": {
+            "top": "0px",
+            "right": "0px",
+            "bottom": "0px",
+            "left": "0px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "salon78",
+          "stackBelow": "tablet",
+          "style": {
+            "gap": {
+              "desktop": "0px"
+            },
+            "maxWidth": {
+              "desktop": "100%"
+            }
+          },
+          "columns": [
+            {
+              "id": "salon79",
+              "span": {
+                "desktop": 12,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "0px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "salon80",
+                  "type": "custom_code",
+                  "name": "Studio footer",
+                  "props": {
+                    "html": "<div class=\"sc sc-dark\"><div class=\"sc-wrap sc-pad\"><div class=\"sc-foot\"><div><h2>Ready for your <em>next cut?</em></h2><a class=\"sc-btn \" href=\"/peaky-queen-contact#booking\">Book a chair <span aria-hidden=\"true\">→</span></a></div><div><div><a class=\"sc-logo\" aria-label=\"Peaky Queen Beauty Salon home\" href=\"/peaky-queen#hero\">PEAKY<span>✂</span>QUEEN</a><p>Women’s hair and beauty in Dubai Marina. Cuts, colour and care for every texture.</p></div><div>Explore<a href=\"/peaky-queen-about\">About</a><a href=\"/peaky-queen#studio\">Studio</a><a href=\"/peaky-queen-services\">Services</a><a href=\"/peaky-queen-stylists\">Stylists</a><a href=\"/peaky-queen#reviews\">Reviews</a><a href=\"/peaky-queen#faq\">FAQ</a><a href=\"/peaky-queen-contact\">Contact</a></div><div>Visit<p>Mag 218 Tower, Al Khayay St, Dubai Marina, Dubai</p><p>Every day, 10 am to midnight</p></div><div>Contact<a href=\"tel:+97145581527\">04 558 1527</a><a href=\"mailto:peakyqueenbeautysalon@gmail.com\">peakyqueenbeautysalon@gmail.com</a></div></div><strong aria-hidden=\"true\">PEAKY<span>✂</span>QUEEN</strong><div>© 2026 Peaky Queen Beauty Salon<a href=\"/peaky-queen-privacy\">Privacy</a><a href=\"/peaky-queen-terms\">Terms</a><span>Made for Dubai</span></div></div></div></div>",
+                    "css": "",
+                    "js": "",
+                    "placement": "inline"
+                  },
+                  "style": {}
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
