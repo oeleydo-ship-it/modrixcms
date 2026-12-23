@@ -2,7 +2,7 @@
   "name": "modrix/upentra",
   "display_name": "UpentraCloud",
   "type": "theme",
-  "version": "1.8.0",
+  "version": "1.9.1",
   "cms_version": "^1.0",
   "author": "UpentraCloud",
   "description": "UpentraCloud server management, Marketplace and deployment guides for Laravel, Next.js, React, Node.js and HTML.",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sections": [
     {
-      "id": "uc23027",
+      "id": "ucserveroptionsm1",
       "name": "Server setup options",
       "width": "full",
       "sticky": false,
@@ -27,7 +27,7 @@
       },
       "rows": [
         {
-          "id": "uc23025",
+          "id": "ucserveroptionsm2",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -48,7 +48,7 @@
           },
           "columns": [
             {
-              "id": "uc23026",
+              "id": "ucserveroptionsm3",
               "span": {
                 "desktop": 12,
                 "tablet": 12,
@@ -61,10 +61,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc23022",
+                  "id": "ucserveroptionsm4",
                   "type": "paragraph",
                   "props": {
-                    "text": "UPENTRACLOUD INFRASTRUCTURE",
+                    "text": "SERVER SETUP OPTIONS",
                     "link": null
                   },
                   "style": {
@@ -94,10 +94,10 @@
                   }
                 },
                 {
-                  "id": "uc23023",
+                  "id": "ucserveroptionsm5",
                   "type": "heading",
                   "props": {
-                    "text": "Server setup options",
+                    "text": "Hosting on your terms",
                     "level": "h1",
                     "link": null
                   },
@@ -128,10 +128,10 @@
                   }
                 },
                 {
-                  "id": "uc23024",
+                  "id": "ucserveroptionsm6",
                   "type": "paragraph",
                   "props": {
-                    "text": "Start with a managed server, use your own cloud account or connect a server you already run.",
+                    "text": "Launch a managed server, use the cloud account your team already pays for or bring a compatible VPS.",
                     "link": null
                   },
                   "style": {
@@ -170,8 +170,220 @@
       }
     },
     {
-      "id": "uc7022",
-      "name": "Server setup",
+      "id": "ucserveroptionsm7",
+      "name": "Watch a server come to life",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#ffffff"
+        },
+        "padding": {
+          "desktop": {
+            "top": "114px",
+            "bottom": "114px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "57px",
+            "bottom": "57px",
+            "left": "18px",
+            "right": "18px"
+          },
+          "tablet": {
+            "top": "80px",
+            "bottom": "80px",
+            "left": "5%",
+            "right": "5%"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "ucserveroptionsm8",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "40px",
+              "mobile": "12px",
+              "tablet": "24px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "ucserveroptionsm9",
+              "span": {
+                "desktop": 5,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucserveroptionsm10",
+                  "type": "heading",
+                  "props": {
+                    "text": "Watch a server come to life",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "29px",
+                      "tablet": "29px",
+                      "mobile": "29px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucserveroptionsm11",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "From the first IP address to a working web stack, the setup view follows each stage of provisioning. You can see when the machine connects, when services install and when it’s ready for an app.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "18px",
+                      "tablet": "18px",
+                      "mobile": "18px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucserveroptionsm12",
+                  "type": "button",
+                  "props": {
+                    "label": "Explore servers →",
+                    "action": "url",
+                    "url": "/upentra-servers",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ucserveroptionsm13",
+              "span": {
+                "desktop": 7,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucserveroptionsm14",
+                  "type": "image",
+                  "props": {
+                    "src": "/extensions/themes/modrix/upentra/provision.svg?v=2",
+                    "alt": "Simulated web1 setup from provider creation through stack and metrics agent installation.",
+                    "caption": null,
+                    "link": null,
+                    "loading": "eager",
+                    "objectFit": "contain"
+                  },
+                  "style": {
+                    "width": {
+                      "desktop": "100%"
+                    },
+                    "borderRadius": {
+                      "desktop": "12px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "showcase-server-options"
+      }
+    },
+    {
+      "id": "ucserveroptionsm15",
+      "name": "Three ways to get started",
       "width": "full",
       "sticky": false,
       "style": {
@@ -195,7 +407,7 @@
       },
       "rows": [
         {
-          "id": "uc7016",
+          "id": "ucserveroptionsm16",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -221,7 +433,7 @@
           },
           "columns": [
             {
-              "id": "uc7017",
+              "id": "ucserveroptionsm17",
               "span": {
                 "desktop": 12,
                 "tablet": 12,
@@ -234,10 +446,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc7013",
+                  "id": "ucserveroptionsm18",
                   "type": "paragraph",
                   "props": {
-                    "text": "SERVER SETUP",
+                    "text": "SERVER SETUP OPTIONS",
                     "link": null
                   },
                   "style": {
@@ -264,10 +476,10 @@
                   }
                 },
                 {
-                  "id": "uc7014",
+                  "id": "ucserveroptionsm19",
                   "type": "heading",
                   "props": {
-                    "text": "Where will your application run?",
+                    "text": "Three ways to get started",
                     "level": "h2",
                     "link": null
                   },
@@ -293,43 +505,13 @@
                       "mobile": "34px"
                     }
                   }
-                },
-                {
-                  "id": "uc7015",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Choose who supplies the machine and where you want to manage the bill.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
                 }
               ]
             }
           ]
         },
         {
-          "id": "uc7018",
+          "id": "ucserveroptionsm20",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -351,7 +533,7 @@
           },
           "columns": [
             {
-              "id": "uc7019",
+              "id": "ucserveroptionsm21",
               "span": {
                 "desktop": 4,
                 "tablet": 12,
@@ -378,10 +560,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc7001",
+                  "id": "ucserveroptionsm22",
                   "type": "paragraph",
                   "props": {
-                    "text": "01",
+                    "text": "Recommended",
                     "link": null
                   },
                   "style": {
@@ -408,7 +590,7 @@
                   }
                 },
                 {
-                  "id": "uc7002",
+                  "id": "ucserveroptionsm23",
                   "type": "heading",
                   "props": {
                     "text": "Managed server",
@@ -439,10 +621,10 @@
                   }
                 },
                 {
-                  "id": "uc7003",
+                  "id": "ucserveroptionsm24",
                   "type": "paragraph",
                   "props": {
-                    "text": "Choose a plan and region. UpentraCloud creates the server and runs the setup for you. Each machine has a monthly charge, and you don’t need a separate provider account.",
+                    "text": "UpentraCloud provisions the machine for you. A practical choice for a first launch or a client project without a cloud account.",
                     "link": null
                   },
                   "style": {
@@ -469,10 +651,10 @@
                   }
                 },
                 {
-                  "id": "uc7004",
+                  "id": "ucserveroptionsm25",
                   "type": "button",
                   "props": {
-                    "label": "View managed setup →",
+                    "label": "Managed hosting →",
                     "action": "url",
                     "url": "/upentra-servers#managed",
                     "targetStepId": null,
@@ -511,7 +693,7 @@
               ]
             },
             {
-              "id": "uc7020",
+              "id": "ucserveroptionsm26",
               "span": {
                 "desktop": 4,
                 "tablet": 12,
@@ -538,10 +720,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc7005",
+                  "id": "ucserveroptionsm27",
                   "type": "paragraph",
                   "props": {
-                    "text": "02",
+                    "text": "Your provider",
                     "link": null
                   },
                   "style": {
@@ -568,7 +750,7 @@
                   }
                 },
                 {
-                  "id": "uc7006",
+                  "id": "ucserveroptionsm28",
                   "type": "heading",
                   "props": {
                     "text": "Your cloud account",
@@ -599,10 +781,10 @@
                   }
                 },
                 {
-                  "id": "uc7007",
+                  "id": "ucserveroptionsm29",
                   "type": "paragraph",
                   "props": {
-                    "text": "Already pay a cloud provider? Connect your account and create a new server there. Your provider bills you directly, while UpentraCloud handles setup and deployments.",
+                    "text": "Keep provider billing and region choices with your team while managing applications through UpentraCloud.",
                     "link": null
                   },
                   "style": {
@@ -629,10 +811,10 @@
                   }
                 },
                 {
-                  "id": "uc7008",
+                  "id": "ucserveroptionsm30",
                   "type": "button",
                   "props": {
-                    "label": "Connect a provider →",
+                    "label": "Cloud accounts →",
                     "action": "url",
                     "url": "/upentra-servers#provider",
                     "targetStepId": null,
@@ -671,7 +853,7 @@
               ]
             },
             {
-              "id": "uc7021",
+              "id": "ucserveroptionsm31",
               "span": {
                 "desktop": 4,
                 "tablet": 12,
@@ -698,10 +880,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc7009",
+                  "id": "ucserveroptionsm32",
                   "type": "paragraph",
                   "props": {
-                    "text": "03",
+                    "text": "Existing hardware",
                     "link": null
                   },
                   "style": {
@@ -728,10 +910,10 @@
                   }
                 },
                 {
-                  "id": "uc7010",
+                  "id": "ucserveroptionsm33",
                   "type": "heading",
                   "props": {
-                    "text": "Bring your own device",
+                    "text": "Bring your own server",
                     "level": "h3",
                     "link": null
                   },
@@ -759,10 +941,10 @@
                   }
                 },
                 {
-                  "id": "uc7011",
+                  "id": "ucserveroptionsm34",
                   "type": "paragraph",
                   "props": {
-                    "text": "Connect an existing server or dedicated computer running Ubuntu 24.04. It must be reachable as root over SSH. You keep the hardware and network under your control.",
+                    "text": "Keep a compatible server with its current host and connect it to the same workspace as your other projects.",
                     "link": null
                   },
                   "style": {
@@ -789,10 +971,10 @@
                   }
                 },
                 {
-                  "id": "uc7012",
+                  "id": "ucserveroptionsm35",
                   "type": "button",
                   "props": {
-                    "label": "Check requirements →",
+                    "label": "Existing servers →",
                     "action": "url",
                     "url": "/upentra-servers#existing",
                     "targetStepId": null,
@@ -838,8 +1020,8 @@
       }
     },
     {
-      "id": "uc55180",
-      "name": "Who should own the server?",
+      "id": "ucserveroptionsm36",
+      "name": "Related features",
       "width": "full",
       "sticky": false,
       "style": {
@@ -863,141 +1045,7 @@
       },
       "rows": [
         {
-          "id": "uc55178",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            },
-            "padding": {
-              "desktop": {
-                "bottom": "32px"
-              }
-            }
-          },
-          "columns": [
-            {
-              "id": "uc55179",
-              "span": {
-                "desktop": 12,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc55175",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "OWNERSHIP GUIDE",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "#70ebcb"
-                    },
-                    "fontSize": {
-                      "desktop": "13px",
-                      "tablet": "13px",
-                      "mobile": "13px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc55176",
-                  "type": "heading",
-                  "props": {
-                    "text": "Who should own the server?",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "fontSize": {
-                      "desktop": "36px",
-                      "tablet": "36px",
-                      "mobile": "34px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc55177",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "A consultant building a client site needs to decide who will pay the infrastructure bill and retain access when the project ends.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#d2e6e3"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "uc55172",
+          "id": "ucserveroptionsm37",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -1018,7 +1066,7 @@
           },
           "columns": [
             {
-              "id": "uc55173",
+              "id": "ucserveroptionsm38",
               "span": {
                 "desktop": 6,
                 "tablet": 12,
@@ -1051,10 +1099,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55166",
+                  "id": "ucserveroptionsm39",
                   "type": "heading",
                   "props": {
-                    "text": "A client-owned account",
+                    "text": "Pricing",
                     "level": "h3",
                     "link": null
                   },
@@ -1082,10 +1130,10 @@
                   }
                 },
                 {
-                  "id": "uc55167",
+                  "id": "ucserveroptionsm40",
                   "type": "paragraph",
                   "props": {
-                    "text": "Connect the client’s provider account so the machine remains in their inventory after the handover.",
+                    "text": "Compare plans for your next project, from a personal site to a growing team.",
                     "link": null
                   },
                   "style": {
@@ -1112,12 +1160,12 @@
                   }
                 },
                 {
-                  "id": "uc55168",
+                  "id": "ucserveroptionsm41",
                   "type": "button",
                   "props": {
-                    "label": "Cloud providers →",
+                    "label": "Explore Pricing →",
                     "action": "url",
-                    "url": "/upentra-providers",
+                    "url": "/upentra-pricing",
                     "targetStepId": null,
                     "targetBlockId": null,
                     "newTab": false,
@@ -1154,7 +1202,7 @@
               ]
             },
             {
-              "id": "uc55174",
+              "id": "ucserveroptionsm42",
               "span": {
                 "desktop": 6,
                 "tablet": 12,
@@ -1187,10 +1235,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55169",
+                  "id": "ucserveroptionsm43",
                   "type": "heading",
                   "props": {
-                    "text": "A managed project",
+                    "text": "Cloud providers",
                     "level": "h3",
                     "link": null
                   },
@@ -1218,10 +1266,10 @@
                   }
                 },
                 {
-                  "id": "uc55170",
+                  "id": "ucserveroptionsm44",
                   "type": "paragraph",
                   "props": {
-                    "text": "Choose a managed plan when the team wants to provision capacity without opening a separate provider account.",
+                    "text": "Run projects across providers while your team works in one familiar dashboard. Your existing provider relationship stays yours.",
                     "link": null
                   },
                   "style": {
@@ -1248,12 +1296,12 @@
                   }
                 },
                 {
-                  "id": "uc55171",
+                  "id": "ucserveroptionsm45",
                   "type": "button",
                   "props": {
-                    "label": "Pricing →",
+                    "label": "Explore Cloud providers →",
                     "action": "url",
-                    "url": "/upentra-pricing",
+                    "url": "/upentra-providers",
                     "targetStepId": null,
                     "targetBlockId": null,
                     "newTab": false,
@@ -1295,370 +1343,6 @@
       "settings": {
         "anchor": "example-server-options"
       }
-    },
-    {
-      "id": "uc23014",
-      "name": "Who handles the bill?",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#ffffff"
-        },
-        "padding": {
-          "desktop": {
-            "top": "56px",
-            "bottom": "56px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc23011",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc23012",
-              "span": {
-                "desktop": 8,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23008",
-                  "type": "heading",
-                  "props": {
-                    "text": "Who handles the bill?",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "30px",
-                      "tablet": "30px",
-                      "mobile": "30px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc23009",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Managed servers have a monthly charge per machine. With a connected cloud account, the provider sends the infrastructure bill directly to you.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc23013",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23010",
-                  "type": "button",
-                  "props": {
-                    "label": "Compare providers →",
-                    "action": "url",
-                    "url": "/upentra-providers",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
-    },
-    {
-      "id": "uc23021",
-      "name": "Before you connect",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "var(--upentra-panel, #e4f7f1)"
-        },
-        "padding": {
-          "desktop": {
-            "top": "56px",
-            "bottom": "56px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc23018",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc23019",
-              "span": {
-                "desktop": 8,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23015",
-                  "type": "heading",
-                  "props": {
-                    "text": "Before you connect",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "30px",
-                      "tablet": "30px",
-                      "mobile": "30px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc23016",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Confirm your project has an available server slot. For an existing machine, check the operating system, preserve current data and confirm access before setup.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc23020",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23017",
-                  "type": "button",
-                  "props": {
-                    "label": "Review server requirements →",
-                    "action": "url",
-                    "url": "/upentra-servers",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sections": [
     {
-      "id": "uc122",
+      "id": "ucserversm1",
       "name": "Servers",
       "width": "full",
       "sticky": false,
@@ -27,7 +27,7 @@
       },
       "rows": [
         {
-          "id": "uc119",
+          "id": "ucserversm2",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -48,7 +48,7 @@
           },
           "columns": [
             {
-              "id": "uc120",
+              "id": "ucserversm3",
               "span": {
                 "desktop": 12,
                 "tablet": 12,
@@ -61,7 +61,7 @@
               },
               "blocks": [
                 {
-                  "id": "uc114",
+                  "id": "ucserversm4",
                   "type": "paragraph",
                   "props": {
                     "text": "SERVERS",
@@ -94,10 +94,10 @@
                   }
                 },
                 {
-                  "id": "uc115",
+                  "id": "ucserversm5",
                   "type": "heading",
                   "props": {
-                    "text": "Which machine serves your site?",
+                    "text": "Meet the machines behind your apps",
                     "level": "h1",
                     "link": null
                   },
@@ -128,10 +128,10 @@
                   }
                 },
                 {
-                  "id": "uc116",
+                  "id": "ucserversm6",
                   "type": "paragraph",
                   "props": {
-                    "text": "Use the server list as a map of your infrastructure. Each entry pairs a public address with its region, size and application count.",
+                    "text": "See where every project runs, from a staging server for your next release to the production hosts your customers rely on.",
                     "link": null
                   },
                   "style": {
@@ -159,80 +159,6 @@
                       "desktop": "center"
                     }
                   }
-                },
-                {
-                  "id": "uc117",
-                  "type": "button",
-                  "props": {
-                    "label": "View full screenshot  ↗",
-                    "action": "url",
-                    "url": "/extensions/themes/modrix/upentra/servers.jpg",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "#70ebcb"
-                    },
-                    "color": {
-                      "desktop": "#092c37"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    },
-                    "textAlign": {
-                      "desktop": "center"
-                    },
-                    "margin": {
-                      "desktop": {
-                        "left": "auto",
-                        "right": "auto"
-                      }
-                    }
-                  }
-                },
-                {
-                  "id": "uc118",
-                  "type": "image",
-                  "props": {
-                    "src": "/extensions/themes/modrix/upentra/servers.jpg",
-                    "alt": "UpentraCloud Servers screen with sample project data",
-                    "caption": null,
-                    "link": null,
-                    "loading": "eager",
-                    "objectFit": "contain"
-                  },
-                  "style": {
-                    "width": {
-                      "desktop": "100%"
-                    },
-                    "borderRadius": {
-                      "desktop": "12px"
-                    },
-                    "margin": {
-                      "desktop": {
-                        "top": "14px"
-                      }
-                    }
-                  }
                 }
               ]
             }
@@ -242,8 +168,8 @@
       "settings": {}
     },
     {
-      "id": "uc130",
-      "name": "How to use Servers",
+      "id": "ucserversm7",
+      "name": "A clear view of your fleet",
       "width": "full",
       "sticky": false,
       "style": {
@@ -273,7 +199,7 @@
       },
       "rows": [
         {
-          "id": "uc127",
+          "id": "ucserversm8",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -296,9 +222,9 @@
           },
           "columns": [
             {
-              "id": "uc128",
+              "id": "ucserversm9",
               "span": {
-                "desktop": 6,
+                "desktop": 5,
                 "tablet": 12,
                 "mobile": 12
               },
@@ -309,10 +235,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc123",
+                  "id": "ucserversm10",
                   "type": "heading",
                   "props": {
-                    "text": "Separate environments",
+                    "text": "A clear view of your fleet",
                     "level": "h2",
                     "link": null
                   },
@@ -340,10 +266,10 @@
                   }
                 },
                 {
-                  "id": "uc124",
+                  "id": "ucserversm11",
                   "type": "paragraph",
                   "props": {
-                    "text": "Tag machines by purpose so a staging server stands out from the live fleet.",
+                    "text": "Names, locations and machine status tell a bigger story together. When a customer asks where their site lives, your team can find the right server without digging through provider accounts.",
                     "link": null
                   },
                   "style": {
@@ -368,385 +294,28 @@
                       "mobile": "18px"
                     }
                   }
-                }
-              ]
-            },
-            {
-              "id": "uc129",
-              "span": {
-                "desktop": 6,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "22px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc125",
-                  "type": "heading",
-                  "props": {
-                    "text": "Locate a region",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "29px",
-                      "tablet": "29px",
-                      "mobile": "29px"
-                    }
-                  }
                 },
                 {
-                  "id": "uc126",
-                  "type": "paragraph",
+                  "id": "ucserversm12",
+                  "type": "button",
                   "props": {
-                    "text": "Filter by provider and location when you need to find a specific instance.",
-                    "link": null
+                    "label": "View servers dashboard ↗",
+                    "action": "url",
+                    "url": "/extensions/themes/modrix/upentra/servers.jpg",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": true,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
                   },
                   "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "18px",
-                      "tablet": "18px",
-                      "mobile": "18px"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
-    },
-    {
-      "id": "uc55030",
-      "name": "Which apps share this machine?",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#092c37"
-        },
-        "padding": {
-          "desktop": {
-            "top": "72px",
-            "bottom": "72px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc55028",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            },
-            "padding": {
-              "desktop": {
-                "bottom": "32px"
-              }
-            }
-          },
-          "columns": [
-            {
-              "id": "uc55029",
-              "span": {
-                "desktop": 12,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc55025",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "MAINTENANCE CHECKLIST",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "#70ebcb"
-                    },
-                    "fontSize": {
-                      "desktop": "13px",
-                      "tablet": "13px",
-                      "mobile": "13px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc55026",
-                  "type": "heading",
-                  "props": {
-                    "text": "Which apps share this machine?",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
                     },
                     "color": {
                       "desktop": "#ffffff"
                     },
-                    "fontSize": {
-                      "desktop": "36px",
-                      "tablet": "36px",
-                      "mobile": "34px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc55027",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Before scheduling maintenance on a server, identify the customer-facing services and background work that depend on it.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#d2e6e3"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "uc55022",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "stretch"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc55023",
-              "span": {
-                "desktop": 6,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                },
-                "backgroundColor": {
-                  "desktop": "#ffffff"
-                },
-                "borderRadius": {
-                  "desktop": "16px"
-                },
-                "padding": {
-                  "desktop": {
-                    "top": "32px",
-                    "bottom": "32px",
-                    "left": "32px",
-                    "right": "32px"
-                  },
-                  "mobile": {
-                    "top": "22px",
-                    "bottom": "22px",
-                    "left": "20px",
-                    "right": "20px"
-                  }
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc55016",
-                  "type": "heading",
-                  "props": {
-                    "text": "List the affected sites",
-                    "level": "h3",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "23px",
-                      "tablet": "23px",
-                      "mobile": "23px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc55017",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Match the server name to each application and note the public addresses you will test afterward.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc55018",
-                  "type": "button",
-                  "props": {
-                    "label": "Applications →",
-                    "action": "url",
-                    "url": "/upentra-apps",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-panel, #e4f7f1)"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
                     "borderRadius": {
                       "desktop": "9px"
                     },
@@ -769,136 +338,35 @@
               ]
             },
             {
-              "id": "uc55024",
+              "id": "ucserversm13",
               "span": {
-                "desktop": 6,
+                "desktop": 7,
                 "tablet": 12,
                 "mobile": 12
               },
               "style": {
                 "gap": {
-                  "desktop": "17px"
-                },
-                "backgroundColor": {
-                  "desktop": "#ffffff"
-                },
-                "borderRadius": {
-                  "desktop": "16px"
-                },
-                "padding": {
-                  "desktop": {
-                    "top": "32px",
-                    "bottom": "32px",
-                    "left": "32px",
-                    "right": "32px"
-                  },
-                  "mobile": {
-                    "top": "22px",
-                    "bottom": "22px",
-                    "left": "20px",
-                    "right": "20px"
-                  }
+                  "desktop": "22px"
                 }
               },
               "blocks": [
                 {
-                  "id": "uc55019",
-                  "type": "heading",
+                  "id": "ucserversm14",
+                  "type": "image",
                   "props": {
-                    "text": "Check recovery coverage",
-                    "level": "h3",
-                    "link": null
+                    "src": "/extensions/themes/modrix/upentra/servers.jpg",
+                    "alt": "UpentraCloud Servers screen with sample project data",
+                    "caption": null,
+                    "link": null,
+                    "loading": "eager",
+                    "objectFit": "contain"
                   },
                   "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "23px",
-                      "tablet": "23px",
-                      "mobile": "23px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc55020",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Compare the last backup time with the latest data changes. Take a fresh copy if the gap is too large.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc55021",
-                  "type": "button",
-                  "props": {
-                    "label": "Backups →",
-                    "action": "url",
-                    "url": "/upentra-backups",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-panel, #e4f7f1)"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
+                    "width": {
+                      "desktop": "100%"
                     },
                     "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
+                      "desktop": "12px"
                     }
                   }
                 }
@@ -908,12 +376,12 @@
         }
       ],
       "settings": {
-        "anchor": "example-servers"
+        "anchor": "showcase-servers"
       }
     },
     {
-      "id": "uc7060",
-      "name": "Practical guide",
+      "id": "ucserversm15",
+      "name": "A workspace for every environment",
       "width": "full",
       "sticky": false,
       "style": {
@@ -923,7 +391,7 @@
         "padding": {
           "desktop": {
             "top": "84px",
-            "bottom": "14px",
+            "bottom": "84px",
             "left": "5%",
             "right": "5%"
           },
@@ -937,7 +405,7 @@
       },
       "rows": [
         {
-          "id": "uc7054",
+          "id": "ucserversm16",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -963,7 +431,7 @@
           },
           "columns": [
             {
-              "id": "uc7055",
+              "id": "ucserversm17",
               "span": {
                 "desktop": 12,
                 "tablet": 12,
@@ -976,10 +444,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc7051",
+                  "id": "ucserversm18",
                   "type": "paragraph",
                   "props": {
-                    "text": "PRACTICAL GUIDE",
+                    "text": "SERVERS",
                     "link": null
                   },
                   "style": {
@@ -1006,10 +474,10 @@
                   }
                 },
                 {
-                  "id": "uc7052",
+                  "id": "ucserversm19",
                   "type": "heading",
                   "props": {
-                    "text": "Before you create a server",
+                    "text": "A workspace for every environment",
                     "level": "h2",
                     "link": null
                   },
@@ -1035,73 +503,13 @@
                       "mobile": "34px"
                     }
                   }
-                },
-                {
-                  "id": "uc7053",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Decide which account will own the machine and make sure the project has room for another server.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
                 }
               ]
             }
           ]
-        }
-      ],
-      "settings": {
-        "anchor": "guide"
-      }
-    },
-    {
-      "id": "uc7068",
-      "name": "Managed setup",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#f2f9f7"
         },
-        "padding": {
-          "desktop": {
-            "top": "64px",
-            "bottom": "64px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
         {
-          "id": "uc7065",
+          "id": "ucserversm20",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -1114,31 +522,46 @@
               }
             },
             "gap": {
-              "desktop": "28px"
+              "desktop": "22px",
+              "mobile": "16px"
             },
             "alignItems": {
-              "desktop": "center"
+              "desktop": "stretch"
             }
           },
           "columns": [
             {
-              "id": "uc7066",
+              "id": "ucserversm21",
               "span": {
-                "desktop": 5,
+                "desktop": 4,
                 "tablet": 12,
                 "mobile": 12
               },
               "style": {
                 "gap": {
                   "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
                 }
               },
               "blocks": [
                 {
-                  "id": "uc7061",
+                  "id": "ucserversm22",
                   "type": "paragraph",
                   "props": {
-                    "text": "01",
+                    "text": "Projects",
                     "link": null
                   },
                   "style": {
@@ -1165,10 +588,409 @@
                   }
                 },
                 {
-                  "id": "uc7062",
+                  "id": "ucserversm23",
                   "type": "heading",
                   "props": {
-                    "text": "Managed setup",
+                    "text": "Client boundaries",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucserversm24",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Project names give each machine a place, even when several clients run the same software.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ucserversm25",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucserversm26",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Locations",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucserversm27",
+                  "type": "heading",
+                  "props": {
+                    "text": "Closer to your audience",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucserversm28",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Region information makes it easy to spot where a service runs and where a new project might fit.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ucserversm29",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucserversm30",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Operations",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucserversm31",
+                  "type": "heading",
+                  "props": {
+                    "text": "A starting point for maintenance",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucserversm32",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "The server connects each site to its running processes, so a maintenance window starts with a clear picture of what’s affected.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "guide"
+      }
+    },
+    {
+      "id": "ucserversm33",
+      "name": "Managed setup",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#f2f9f7"
+        },
+        "padding": {
+          "desktop": {
+            "top": "64px",
+            "bottom": "64px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "ucserversm34",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "ucserversm35",
+              "span": {
+                "desktop": 5,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucserversm36",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "MANAGED HOSTING",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucserversm37",
+                  "type": "heading",
+                  "props": {
+                    "text": "A new server without a separate cloud account",
                     "level": "h2",
                     "link": null
                   },
@@ -1198,7 +1020,7 @@
               ]
             },
             {
-              "id": "uc7067",
+              "id": "ucserversm38",
               "span": {
                 "desktop": 7,
                 "tablet": 12,
@@ -1211,10 +1033,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc7063",
+                  "id": "ucserversm39",
                   "type": "paragraph",
                   "props": {
-                    "text": "Pick an available location and compare the memory and disk included in each plan. Review the monthly cost before checkout.",
+                    "text": "UpentraCloud takes care of provisioning and stack installation. Your team can focus on the first application while the setup view tracks progress.",
                     "link": null
                   },
                   "style": {
@@ -1241,10 +1063,10 @@
                   }
                 },
                 {
-                  "id": "uc7064",
+                  "id": "ucserversm40",
                   "type": "button",
                   "props": {
-                    "label": "Compare plans →",
+                    "label": "Pricing →",
                     "action": "url",
                     "url": "/upentra-pricing",
                     "targetStepId": null,
@@ -1290,7 +1112,7 @@
       }
     },
     {
-      "id": "uc7076",
+      "id": "ucserversm41",
       "name": "Provider connection",
       "width": "full",
       "sticky": false,
@@ -1315,7 +1137,7 @@
       },
       "rows": [
         {
-          "id": "uc7073",
+          "id": "ucserversm42",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -1336,7 +1158,7 @@
           },
           "columns": [
             {
-              "id": "uc7074",
+              "id": "ucserversm43",
               "span": {
                 "desktop": 5,
                 "tablet": 12,
@@ -1349,10 +1171,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc7069",
+                  "id": "ucserversm44",
                   "type": "paragraph",
                   "props": {
-                    "text": "02",
+                    "text": "CONNECTED CLOUD",
                     "link": null
                   },
                   "style": {
@@ -1379,10 +1201,10 @@
                   }
                 },
                 {
-                  "id": "uc7070",
+                  "id": "ucserversm45",
                   "type": "heading",
                   "props": {
-                    "text": "Provider connection",
+                    "text": "Keep your provider relationship",
                     "level": "h2",
                     "link": null
                   },
@@ -1412,7 +1234,7 @@
               ]
             },
             {
-              "id": "uc7075",
+              "id": "ucserversm46",
               "span": {
                 "desktop": 7,
                 "tablet": 12,
@@ -1425,10 +1247,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc7071",
+                  "id": "ucserversm47",
                   "type": "paragraph",
                   "props": {
-                    "text": "Select DigitalOcean, Hetzner Cloud or Contabo in the project’s provider settings. Once the account is connected, choose it when creating a machine.",
+                    "text": "Your cloud account stays in charge of infrastructure billing. UpentraCloud brings provisioning and application management into a single workspace.",
                     "link": null
                   },
                   "style": {
@@ -1455,10 +1277,10 @@
                   }
                 },
                 {
-                  "id": "uc7072",
+                  "id": "ucserversm48",
                   "type": "button",
                   "props": {
-                    "label": "View providers →",
+                    "label": "Cloud providers →",
                     "action": "url",
                     "url": "/upentra-providers",
                     "targetStepId": null,
@@ -1504,7 +1326,7 @@
       }
     },
     {
-      "id": "uc7084",
+      "id": "ucserversm49",
       "name": "An existing machine",
       "width": "full",
       "sticky": false,
@@ -1529,7 +1351,7 @@
       },
       "rows": [
         {
-          "id": "uc7081",
+          "id": "ucserversm50",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -1550,7 +1372,7 @@
           },
           "columns": [
             {
-              "id": "uc7082",
+              "id": "ucserversm51",
               "span": {
                 "desktop": 5,
                 "tablet": 12,
@@ -1563,10 +1385,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc7077",
+                  "id": "ucserversm52",
                   "type": "paragraph",
                   "props": {
-                    "text": "03",
+                    "text": "EXISTING INFRASTRUCTURE",
                     "link": null
                   },
                   "style": {
@@ -1593,10 +1415,10 @@
                   }
                 },
                 {
-                  "id": "uc7078",
+                  "id": "ucserversm53",
                   "type": "heading",
                   "props": {
-                    "text": "An existing machine",
+                    "text": "A familiar home for your apps",
                     "level": "h2",
                     "link": null
                   },
@@ -1626,7 +1448,7 @@
               ]
             },
             {
-              "id": "uc7083",
+              "id": "ucserversm54",
               "span": {
                 "desktop": 7,
                 "tablet": 12,
@@ -1639,10 +1461,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc7079",
+                  "id": "ucserversm55",
                   "type": "paragraph",
                   "props": {
-                    "text": "Check the Ubuntu version and SSH access before connecting. Use a dedicated machine and back up existing data before setup changes its software.",
+                    "text": "A compatible Ubuntu VPS can join your project over SSH, bringing an existing host into the same view as your newly provisioned servers.",
                     "link": null
                   },
                   "style": {
@@ -1669,10 +1491,10 @@
                   }
                 },
                 {
-                  "id": "uc7080",
+                  "id": "ucserversm56",
                   "type": "button",
                   "props": {
-                    "label": "Explore applications →",
+                    "label": "Applications →",
                     "action": "url",
                     "url": "/upentra-apps",
                     "targetStepId": null,
@@ -1718,18 +1540,18 @@
       }
     },
     {
-      "id": "uc23182",
-      "name": "After the machine is ready",
+      "id": "ucserversm57",
+      "name": "Related features",
       "width": "full",
       "sticky": false,
       "style": {
         "backgroundColor": {
-          "desktop": "#ffffff"
+          "desktop": "#092c37"
         },
         "padding": {
           "desktop": {
-            "top": "56px",
-            "bottom": "56px",
+            "top": "72px",
+            "bottom": "72px",
             "left": "5%",
             "right": "5%"
           },
@@ -1743,7 +1565,7 @@
       },
       "rows": [
         {
-          "id": "uc23179",
+          "id": "ucserversm58",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -1759,29 +1581,49 @@
               "desktop": "28px"
             },
             "alignItems": {
-              "desktop": "center"
+              "desktop": "stretch"
             }
           },
           "columns": [
             {
-              "id": "uc23180",
+              "id": "ucserversm59",
               "span": {
-                "desktop": 8,
+                "desktop": 6,
                 "tablet": 12,
                 "mobile": 12
               },
               "style": {
                 "gap": {
                   "desktop": "17px"
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "32px",
+                    "bottom": "32px",
+                    "left": "32px",
+                    "right": "32px"
+                  },
+                  "mobile": {
+                    "top": "22px",
+                    "bottom": "22px",
+                    "left": "20px",
+                    "right": "20px"
+                  }
                 }
               },
               "blocks": [
                 {
-                  "id": "uc23176",
+                  "id": "ucserversm60",
                   "type": "heading",
                   "props": {
-                    "text": "After the machine is ready",
-                    "level": "h2",
+                    "text": "Applications",
+                    "level": "h3",
                     "link": null
                   },
                   "style": {
@@ -1801,176 +1643,17 @@
                       "desktop": "#103532"
                     },
                     "fontSize": {
-                      "desktop": "30px",
-                      "tablet": "30px",
-                      "mobile": "30px"
+                      "desktop": "23px",
+                      "tablet": "23px",
+                      "mobile": "23px"
                     }
                   }
                 },
                 {
-                  "id": "uc23177",
+                  "id": "ucserversm61",
                   "type": "paragraph",
                   "props": {
-                    "text": "Check the public address, confirm metrics are arriving and decide which project should own the first application.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc23181",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23178",
-                  "type": "button",
-                  "props": {
-                    "label": "Add an application →",
-                    "action": "url",
-                    "url": "/upentra-apps",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
-    },
-    {
-      "id": "uc136",
-      "name": "Next feature",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#f2f9f7"
-        },
-        "padding": {
-          "desktop": {
-            "top": "96px",
-            "bottom": "96px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "48px",
-            "bottom": "48px",
-            "left": "18px",
-            "right": "18px"
-          },
-          "tablet": {
-            "top": "67px",
-            "bottom": "67px",
-            "left": "5%",
-            "right": "5%"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc133",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "40px",
-              "mobile": "12px",
-              "tablet": "24px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc134",
-              "span": {
-                "desktop": 8,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "22px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc131",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Next in the tour",
+                    "text": "See your storefront, API and internal tools together, with a direct path from each public address to its source and server.",
                     "link": null
                   },
                   "style": {
@@ -1995,27 +1678,12 @@
                       "mobile": "16px"
                     }
                   }
-                }
-              ]
-            },
-            {
-              "id": "uc135",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "22px"
-                }
-              },
-              "blocks": [
+                },
                 {
-                  "id": "uc132",
+                  "id": "ucserversm62",
                   "type": "button",
                   "props": {
-                    "label": "Applications  →",
+                    "label": "Explore Applications →",
                     "action": "url",
                     "url": "/upentra-apps",
                     "targetStepId": null,
@@ -2027,10 +1695,146 @@
                   },
                   "style": {
                     "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
+                      "desktop": "var(--upentra-panel, #e4f7f1)"
                     },
                     "color": {
-                      "desktop": "#ffffff"
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ucserversm63",
+              "span": {
+                "desktop": 6,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "32px",
+                    "bottom": "32px",
+                    "left": "32px",
+                    "right": "32px"
+                  },
+                  "mobile": {
+                    "top": "22px",
+                    "bottom": "22px",
+                    "left": "20px",
+                    "right": "20px"
+                  }
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucserversm64",
+                  "type": "heading",
+                  "props": {
+                    "text": "Processes",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "23px",
+                      "tablet": "23px",
+                      "mobile": "23px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucserversm65",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Let customers get on with their day while background workers send receipts, process uploads and generate reports.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucserversm66",
+                  "type": "button",
+                  "props": {
+                    "label": "Explore Processes →",
+                    "action": "url",
+                    "url": "/upentra-processes",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-panel, #e4f7f1)"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
                     },
                     "borderRadius": {
                       "desktop": "9px"
@@ -2056,7 +1860,9 @@
           ]
         }
       ],
-      "settings": {}
+      "settings": {
+        "anchor": "example-servers"
+      }
     }
   ]
 }

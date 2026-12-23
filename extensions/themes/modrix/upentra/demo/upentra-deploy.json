@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "sections": [
     {
-      "id": "uc23148",
-      "name": "Deploy",
+      "id": "ucdeploym1",
+      "name": "Deploy overview",
       "width": "full",
       "sticky": false,
       "style": {
@@ -27,7 +27,7 @@
       },
       "rows": [
         {
-          "id": "uc23146",
+          "id": "ucdeploym2",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -48,7 +48,7 @@
           },
           "columns": [
             {
-              "id": "uc23147",
+              "id": "ucdeploym3",
               "span": {
                 "desktop": 12,
                 "tablet": 12,
@@ -61,10 +61,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc23143",
+                  "id": "ucdeploym4",
                   "type": "paragraph",
                   "props": {
-                    "text": "DEPLOY",
+                    "text": "DEPLOY OVERVIEW",
                     "link": null
                   },
                   "style": {
@@ -94,10 +94,10 @@
                   }
                 },
                 {
-                  "id": "uc23144",
+                  "id": "ucdeploym5",
                   "type": "heading",
                   "props": {
-                    "text": "Move from source to a working release.",
+                    "text": "From a commit to a live app",
                     "level": "h1",
                     "link": null
                   },
@@ -128,10 +128,10 @@
                   }
                 },
                 {
-                  "id": "uc23145",
+                  "id": "ucdeploym6",
                   "type": "paragraph",
                   "props": {
-                    "text": "Follow one change from the branch your team pushes to the version visitors receive.",
+                    "text": "Ship your own code from Git or start with a Marketplace app. Follow each release all the way to the server that runs it.",
                     "link": null
                   },
                   "style": {
@@ -168,8 +168,8 @@
       "settings": {}
     },
     {
-      "id": "uc23128",
-      "name": "Define the application",
+      "id": "ucdeploym7",
+      "name": "A release everyone can follow",
       "width": "full",
       "sticky": false,
       "style": {
@@ -178,22 +178,28 @@
         },
         "padding": {
           "desktop": {
-            "top": "56px",
-            "bottom": "56px",
+            "top": "114px",
+            "bottom": "114px",
             "left": "5%",
             "right": "5%"
           },
           "mobile": {
-            "top": "32px",
-            "bottom": "32px",
+            "top": "57px",
+            "bottom": "57px",
             "left": "18px",
             "right": "18px"
+          },
+          "tablet": {
+            "top": "80px",
+            "bottom": "80px",
+            "left": "5%",
+            "right": "5%"
           }
         }
       },
       "rows": [
         {
-          "id": "uc23125",
+          "id": "ucdeploym8",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -206,7 +212,9 @@
               }
             },
             "gap": {
-              "desktop": "28px"
+              "desktop": "40px",
+              "mobile": "12px",
+              "tablet": "24px"
             },
             "alignItems": {
               "desktop": "center"
@@ -214,23 +222,23 @@
           },
           "columns": [
             {
-              "id": "uc23126",
+              "id": "ucdeploym9",
               "span": {
-                "desktop": 8,
+                "desktop": 5,
                 "tablet": 12,
                 "mobile": 12
               },
               "style": {
                 "gap": {
-                  "desktop": "17px"
+                  "desktop": "22px"
                 }
               },
               "blocks": [
                 {
-                  "id": "uc23122",
+                  "id": "ucdeploym10",
                   "type": "heading",
                   "props": {
-                    "text": "Define the application",
+                    "text": "A release everyone can follow",
                     "level": "h2",
                     "link": null
                   },
@@ -251,17 +259,17 @@
                       "desktop": "#103532"
                     },
                     "fontSize": {
-                      "desktop": "30px",
-                      "tablet": "30px",
-                      "mobile": "30px"
+                      "desktop": "29px",
+                      "tablet": "29px",
+                      "mobile": "29px"
                     }
                   }
                 },
                 {
-                  "id": "uc23123",
+                  "id": "ucdeploym11",
                   "type": "paragraph",
                   "props": {
-                    "text": "Connect a repository, choose the branch and confirm the detected framework. Keep production environment settings separate from development.",
+                    "text": "The branch tells you what changed. Build output shows how the release went. The deployment history brings those details together so a teammate can pick up where you left off.",
                     "link": null
                   },
                   "style": {
@@ -281,18 +289,151 @@
                       "desktop": "#425f60"
                     },
                     "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
+                      "desktop": "18px",
+                      "tablet": "18px",
+                      "mobile": "18px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucdeploym12",
+                  "type": "button",
+                  "props": {
+                    "label": "View deployments dashboard ↗",
+                    "action": "url",
+                    "url": "/extensions/themes/modrix/upentra/deployments.jpg",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": true,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
                     }
                   }
                 }
               ]
             },
             {
-              "id": "uc23127",
+              "id": "ucdeploym13",
               "span": {
-                "desktop": 4,
+                "desktop": 7,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucdeploym14",
+                  "type": "image",
+                  "props": {
+                    "src": "/extensions/themes/modrix/upentra/deployments.jpg",
+                    "alt": "UpentraCloud Deployments screen with sample project data",
+                    "caption": null,
+                    "link": null,
+                    "loading": "eager",
+                    "objectFit": "contain"
+                  },
+                  "style": {
+                    "width": {
+                      "desktop": "100%"
+                    },
+                    "borderRadius": {
+                      "desktop": "12px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "showcase-deploy"
+      }
+    },
+    {
+      "id": "ucdeploym15",
+      "name": "Two ways to launch, one place to manage",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#f2f9f7"
+        },
+        "padding": {
+          "desktop": {
+            "top": "84px",
+            "bottom": "84px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "ucdeploym16",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "28px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            },
+            "padding": {
+              "desktop": {
+                "bottom": "32px"
+              }
+            }
+          },
+          "columns": [
+            {
+              "id": "ucdeploym17",
+              "span": {
+                "desktop": 12,
                 "tablet": 12,
                 "mobile": 12
               },
@@ -303,12 +444,537 @@
               },
               "blocks": [
                 {
-                  "id": "uc23124",
+                  "id": "ucdeploym18",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "DEPLOY OVERVIEW",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "13px",
+                      "tablet": "13px",
+                      "mobile": "13px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucdeploym19",
+                  "type": "heading",
+                  "props": {
+                    "text": "Two ways to launch, one place to manage",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "37px",
+                      "tablet": "37px",
+                      "mobile": "34px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ucdeploym20",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "22px",
+              "mobile": "16px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "ucdeploym21",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucdeploym22",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Source code",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucdeploym23",
+                  "type": "heading",
+                  "props": {
+                    "text": "Your Git workflow",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucdeploym24",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "A connected repository gives your team a familiar route from an approved change to a running application.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucdeploym25",
                   "type": "button",
                   "props": {
-                    "label": "Set up an application →",
+                    "label": "Applications →",
                     "action": "url",
                     "url": "/upentra-apps",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ucdeploym26",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucdeploym27",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Marketplace",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucdeploym28",
+                  "type": "heading",
+                  "props": {
+                    "text": "A ready-made starting point",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucdeploym29",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Packaged apps let you launch a blog, a team tool or a customer service platform without creating a repository first.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucdeploym30",
+                  "type": "button",
+                  "props": {
+                    "label": "Marketplace →",
+                    "action": "url",
+                    "url": "/upentra-marketplace",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": false,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ucdeploym31",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucdeploym32",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Releases",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucdeploym33",
+                  "type": "heading",
+                  "props": {
+                    "text": "A record of every rollout",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucdeploym34",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Release status and output stay with the application, ready for the next person who needs to see what shipped.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucdeploym35",
+                  "type": "button",
+                  "props": {
+                    "label": "Deployments →",
+                    "action": "url",
+                    "url": "/upentra-deployments",
                     "targetStepId": null,
                     "targetBlockId": null,
                     "newTab": false,
@@ -347,11 +1013,13 @@
           ]
         }
       ],
-      "settings": {}
+      "settings": {
+        "anchor": "guide"
+      }
     },
     {
-      "id": "uc55255",
-      "name": "Plan a change that touches the database",
+      "id": "ucdeploym36",
+      "name": "Related features",
       "width": "full",
       "sticky": false,
       "style": {
@@ -375,141 +1043,7 @@
       },
       "rows": [
         {
-          "id": "uc55253",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            },
-            "padding": {
-              "desktop": {
-                "bottom": "32px"
-              }
-            }
-          },
-          "columns": [
-            {
-              "id": "uc55254",
-              "span": {
-                "desktop": 12,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc55250",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "RELEASE PLANNING",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "#70ebcb"
-                    },
-                    "fontSize": {
-                      "desktop": "13px",
-                      "tablet": "13px",
-                      "mobile": "13px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc55251",
-                  "type": "heading",
-                  "props": {
-                    "text": "Plan a change that touches the database",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "fontSize": {
-                      "desktop": "36px",
-                      "tablet": "36px",
-                      "mobile": "34px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc55252",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "A release that introduces a new field needs a deployment sequence that works while older requests are still running.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#d2e6e3"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "uc55247",
+          "id": "ucdeploym37",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -530,7 +1064,7 @@
           },
           "columns": [
             {
-              "id": "uc55248",
+              "id": "ucdeploym38",
               "span": {
                 "desktop": 6,
                 "tablet": 12,
@@ -563,10 +1097,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55241",
+                  "id": "ucdeploym39",
                   "type": "heading",
                   "props": {
-                    "text": "Introduce the field first",
+                    "text": "Applications",
                     "level": "h3",
                     "link": null
                   },
@@ -594,10 +1128,10 @@
                   }
                 },
                 {
-                  "id": "uc55242",
+                  "id": "ucdeploym40",
                   "type": "paragraph",
                   "props": {
-                    "text": "Add the new field without removing the old one. Confirm both application versions can read the data during the transition.",
+                    "text": "See your storefront, API and internal tools together, with a direct path from each public address to its source and server.",
                     "link": null
                   },
                   "style": {
@@ -624,12 +1158,12 @@
                   }
                 },
                 {
-                  "id": "uc55243",
+                  "id": "ucdeploym41",
                   "type": "button",
                   "props": {
-                    "label": "Databases →",
+                    "label": "Explore Applications →",
                     "action": "url",
-                    "url": "/upentra-databases",
+                    "url": "/upentra-apps",
                     "targetStepId": null,
                     "targetBlockId": null,
                     "newTab": false,
@@ -666,7 +1200,7 @@
               ]
             },
             {
-              "id": "uc55249",
+              "id": "ucdeploym42",
               "span": {
                 "desktop": 6,
                 "tablet": 12,
@@ -699,10 +1233,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55244",
+                  "id": "ucdeploym43",
                   "type": "heading",
                   "props": {
-                    "text": "Retire the old field later",
+                    "text": "Marketplace",
                     "level": "h3",
                     "link": null
                   },
@@ -730,10 +1264,10 @@
                   }
                 },
                 {
-                  "id": "uc55245",
+                  "id": "ucdeploym44",
                   "type": "paragraph",
                   "props": {
-                    "text": "After the new release is stable, check older workers and scheduled jobs before removing the previous field.",
+                    "text": "Discover ready-to-install apps for publishing, collaboration and commerce.",
                     "link": null
                   },
                   "style": {
@@ -760,12 +1294,12 @@
                   }
                 },
                 {
-                  "id": "uc55246",
+                  "id": "ucdeploym45",
                   "type": "button",
                   "props": {
-                    "label": "Processes →",
+                    "label": "Explore Marketplace →",
                     "action": "url",
-                    "url": "/upentra-processes",
+                    "url": "/upentra-marketplace",
                     "targetStepId": null,
                     "targetBlockId": null,
                     "newTab": false,
@@ -807,370 +1341,6 @@
       "settings": {
         "anchor": "example-deploy"
       }
-    },
-    {
-      "id": "uc23135",
-      "name": "Choose a release trigger",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "var(--upentra-panel, #e4f7f1)"
-        },
-        "padding": {
-          "desktop": {
-            "top": "56px",
-            "bottom": "56px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc23132",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc23133",
-              "span": {
-                "desktop": 8,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23129",
-                  "type": "heading",
-                  "props": {
-                    "text": "Choose a release trigger",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "30px",
-                      "tablet": "30px",
-                      "mobile": "30px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc23130",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Deploy manually for a coordinated launch or use automatic pushes for regular changes. Review the commit and watch the build stages.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc23134",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23131",
-                  "type": "button",
-                  "props": {
-                    "label": "View deployment history →",
-                    "action": "url",
-                    "url": "/upentra-deployments",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
-    },
-    {
-      "id": "uc23142",
-      "name": "Check the live result",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#ffffff"
-        },
-        "padding": {
-          "desktop": {
-            "top": "56px",
-            "bottom": "56px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc23139",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc23140",
-              "span": {
-                "desktop": 8,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23136",
-                  "type": "heading",
-                  "props": {
-                    "text": "Check the live result",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "30px",
-                      "tablet": "30px",
-                      "mobile": "30px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc23137",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Test the public address after release. If requests fail, compare the first error with the deployment timestamp before rolling back.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc23141",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23138",
-                  "type": "button",
-                  "props": {
-                    "label": "Investigate runtime output →",
-                    "action": "url",
-                    "url": "/upentra-logs",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
     }
   ]
 }

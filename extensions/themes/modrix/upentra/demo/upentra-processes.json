@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sections": [
     {
-      "id": "uc374",
+      "id": "ucprocessesm1",
       "name": "Processes",
       "width": "full",
       "sticky": false,
@@ -27,7 +27,7 @@
       },
       "rows": [
         {
-          "id": "uc371",
+          "id": "ucprocessesm2",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -48,7 +48,7 @@
           },
           "columns": [
             {
-              "id": "uc372",
+              "id": "ucprocessesm3",
               "span": {
                 "desktop": 12,
                 "tablet": 12,
@@ -61,7 +61,7 @@
               },
               "blocks": [
                 {
-                  "id": "uc366",
+                  "id": "ucprocessesm4",
                   "type": "paragraph",
                   "props": {
                     "text": "PROCESSES",
@@ -94,10 +94,10 @@
                   }
                 },
                 {
-                  "id": "uc367",
+                  "id": "ucprocessesm5",
                   "type": "heading",
                   "props": {
-                    "text": "Keep background jobs moving",
+                    "text": "Keep work moving after checkout",
                     "level": "h1",
                     "link": null
                   },
@@ -128,10 +128,10 @@
                   }
                 },
                 {
-                  "id": "uc368",
+                  "id": "ucprocessesm6",
                   "type": "paragraph",
                   "props": {
-                    "text": "A web page can load even when queued emails stop sending. Inspect the worker assigned to the task and see its current state.",
+                    "text": "Let customers get on with their day while background workers send receipts, process uploads and generate reports.",
                     "link": null
                   },
                   "style": {
@@ -159,80 +159,6 @@
                       "desktop": "center"
                     }
                   }
-                },
-                {
-                  "id": "uc369",
-                  "type": "button",
-                  "props": {
-                    "label": "View full screenshot  ↗",
-                    "action": "url",
-                    "url": "/extensions/themes/modrix/upentra/processes.jpg",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "#70ebcb"
-                    },
-                    "color": {
-                      "desktop": "#092c37"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    },
-                    "textAlign": {
-                      "desktop": "center"
-                    },
-                    "margin": {
-                      "desktop": {
-                        "left": "auto",
-                        "right": "auto"
-                      }
-                    }
-                  }
-                },
-                {
-                  "id": "uc370",
-                  "type": "image",
-                  "props": {
-                    "src": "/extensions/themes/modrix/upentra/processes.jpg",
-                    "alt": "UpentraCloud Processes screen with sample project data",
-                    "caption": null,
-                    "link": null,
-                    "loading": "eager",
-                    "objectFit": "contain"
-                  },
-                  "style": {
-                    "width": {
-                      "desktop": "100%"
-                    },
-                    "borderRadius": {
-                      "desktop": "12px"
-                    },
-                    "margin": {
-                      "desktop": {
-                        "top": "14px"
-                      }
-                    }
-                  }
                 }
               ]
             }
@@ -242,8 +168,8 @@
       "settings": {}
     },
     {
-      "id": "uc382",
-      "name": "How to use Processes",
+      "id": "ucprocessesm7",
+      "name": "A window into the queue",
       "width": "full",
       "sticky": false,
       "style": {
@@ -273,7 +199,7 @@
       },
       "rows": [
         {
-          "id": "uc379",
+          "id": "ucprocessesm8",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -296,9 +222,9 @@
           },
           "columns": [
             {
-              "id": "uc380",
+              "id": "ucprocessesm9",
               "span": {
-                "desktop": 6,
+                "desktop": 5,
                 "tablet": 12,
                 "mobile": 12
               },
@@ -309,10 +235,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc375",
+                  "id": "ucprocessesm10",
                   "type": "heading",
                   "props": {
-                    "text": "Read the command",
+                    "text": "A window into the queue",
                     "level": "h2",
                     "link": null
                   },
@@ -340,10 +266,10 @@
                   }
                 },
                 {
-                  "id": "uc376",
+                  "id": "ucprocessesm11",
                   "type": "paragraph",
                   "props": {
-                    "text": "Confirm the working directory, command and number of processes for the affected app.",
+                    "text": "A customer’s order is complete, but the work behind it continues. UpentraCloud brings queue workers, Horizon, Reverb and custom services together by server, with status and restart controls close at hand.",
                     "link": null
                   },
                   "style": {
@@ -366,15 +292,55 @@
                       "desktop": "18px",
                       "tablet": "18px",
                       "mobile": "18px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucprocessesm12",
+                  "type": "button",
+                  "props": {
+                    "label": "View processes dashboard ↗",
+                    "action": "url",
+                    "url": "/extensions/themes/modrix/upentra/processes.jpg",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": true,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
                     }
                   }
                 }
               ]
             },
             {
-              "id": "uc381",
+              "id": "ucprocessesm13",
               "span": {
-                "desktop": 6,
+                "desktop": 7,
                 "tablet": 12,
                 "mobile": 12
               },
@@ -385,63 +351,22 @@
               },
               "blocks": [
                 {
-                  "id": "uc377",
-                  "type": "heading",
+                  "id": "ucprocessesm14",
+                  "type": "image",
                   "props": {
-                    "text": "Check before restarting",
-                    "level": "h2",
-                    "link": null
+                    "src": "/extensions/themes/modrix/upentra/processes.jpg",
+                    "alt": "UpentraCloud Processes screen with sample project data",
+                    "caption": null,
+                    "link": null,
+                    "loading": "eager",
+                    "objectFit": "contain"
                   },
                   "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
+                    "width": {
+                      "desktop": "100%"
                     },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "29px",
-                      "tablet": "29px",
-                      "mobile": "29px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc378",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Inspect the worker log for repeated errors so the next restart addresses the cause.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "18px",
-                      "tablet": "18px",
-                      "mobile": "18px"
+                    "borderRadius": {
+                      "desktop": "12px"
                     }
                   }
                 }
@@ -450,21 +375,23 @@
           ]
         }
       ],
-      "settings": {}
+      "settings": {
+        "anchor": "showcase-processes"
+      }
     },
     {
-      "id": "uc55135",
-      "name": "Should you add another worker?",
+      "id": "ucprocessesm15",
+      "name": "More than a running web page",
       "width": "full",
       "sticky": false,
       "style": {
         "backgroundColor": {
-          "desktop": "#092c37"
+          "desktop": "#f2f9f7"
         },
         "padding": {
           "desktop": {
-            "top": "72px",
-            "bottom": "72px",
+            "top": "84px",
+            "bottom": "84px",
             "left": "5%",
             "right": "5%"
           },
@@ -478,7 +405,7 @@
       },
       "rows": [
         {
-          "id": "uc55133",
+          "id": "ucprocessesm16",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -504,7 +431,7 @@
           },
           "columns": [
             {
-              "id": "uc55134",
+              "id": "ucprocessesm17",
               "span": {
                 "desktop": 12,
                 "tablet": 12,
@@ -517,10 +444,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55130",
+                  "id": "ucprocessesm18",
                   "type": "paragraph",
                   "props": {
-                    "text": "WORKER SIZING",
+                    "text": "PROCESSES",
                     "link": null
                   },
                   "style": {
@@ -537,7 +464,7 @@
                       "desktop": "0.06em"
                     },
                     "color": {
-                      "desktop": "#70ebcb"
+                      "desktop": "var(--upentra-action, #056555)"
                     },
                     "fontSize": {
                       "desktop": "13px",
@@ -547,10 +474,10 @@
                   }
                 },
                 {
-                  "id": "uc55131",
+                  "id": "ucprocessesm19",
                   "type": "heading",
                   "props": {
-                    "text": "Should you add another worker?",
+                    "text": "More than a running web page",
                     "level": "h2",
                     "link": null
                   },
@@ -568,20 +495,134 @@
                       "desktop": "-0.035em"
                     },
                     "color": {
-                      "desktop": "#ffffff"
+                      "desktop": "#103532"
                     },
                     "fontSize": {
-                      "desktop": "36px",
-                      "tablet": "36px",
+                      "desktop": "37px",
+                      "tablet": "37px",
                       "mobile": "34px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ucprocessesm20",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "22px",
+              "mobile": "16px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "ucprocessesm21",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucprocessesm22",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Queues",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
                     }
                   }
                 },
                 {
-                  "id": "uc55132",
+                  "id": "ucprocessesm23",
+                  "type": "heading",
+                  "props": {
+                    "text": "Faster customer interactions",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucprocessesm24",
                   "type": "paragraph",
                   "props": {
-                    "text": "More workers may shorten a backlog, but each process uses memory and can add pressure to the database. First identify where jobs spend their time.",
+                    "text": "Work that can wait moves out of the web request, so a large export doesn’t have to hold up the next click.",
                     "link": null
                   },
                   "style": {
@@ -598,21 +639,291 @@
                       "desktop": "0px"
                     },
                     "color": {
-                      "desktop": "#d2e6e3"
+                      "desktop": "#425f60"
                     },
                     "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ucprocessesm25",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucprocessesm26",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Real time",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucprocessesm27",
+                  "type": "heading",
+                  "props": {
+                    "text": "Persistent connections",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucprocessesm28",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Long-running services such as Reverb keep live updates flowing between your application and connected browsers.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ucprocessesm29",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucprocessesm30",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Control",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucprocessesm31",
+                  "type": "heading",
+                  "props": {
+                    "text": "A focused restart",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucprocessesm32",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Individual process controls let you restart a worker after a deployment without restarting the entire machine.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
                     }
                   }
                 }
               ]
             }
           ]
+        }
+      ],
+      "settings": {
+        "anchor": "guide"
+      }
+    },
+    {
+      "id": "ucprocessesm33",
+      "name": "Related features",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#092c37"
         },
+        "padding": {
+          "desktop": {
+            "top": "72px",
+            "bottom": "72px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
         {
-          "id": "uc55127",
+          "id": "ucprocessesm34",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -633,7 +944,7 @@
           },
           "columns": [
             {
-              "id": "uc55128",
+              "id": "ucprocessesm35",
               "span": {
                 "desktop": 6,
                 "tablet": 12,
@@ -666,10 +977,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55121",
+                  "id": "ucprocessesm36",
                   "type": "heading",
                   "props": {
-                    "text": "Jobs are waiting",
+                    "text": "Logs",
                     "level": "h3",
                     "link": null
                   },
@@ -697,10 +1008,10 @@
                   }
                 },
                 {
-                  "id": "uc55122",
+                  "id": "ucprocessesm37",
                   "type": "paragraph",
                   "props": {
-                    "text": "If jobs finish normally but wait too long to start, review available server capacity before increasing concurrency.",
+                    "text": "See the output your applications and services produce, with the context to connect a failed request to a recent change.",
                     "link": null
                   },
                   "style": {
@@ -727,12 +1038,12 @@
                   }
                 },
                 {
-                  "id": "uc55123",
+                  "id": "ucprocessesm38",
                   "type": "button",
                   "props": {
-                    "label": "Servers →",
+                    "label": "Explore Logs →",
                     "action": "url",
-                    "url": "/upentra-servers",
+                    "url": "/upentra-logs",
                     "targetStepId": null,
                     "targetBlockId": null,
                     "newTab": false,
@@ -769,7 +1080,7 @@
               ]
             },
             {
-              "id": "uc55129",
+              "id": "ucprocessesm39",
               "span": {
                 "desktop": 6,
                 "tablet": 12,
@@ -802,10 +1113,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55124",
+                  "id": "ucprocessesm40",
                   "type": "heading",
                   "props": {
-                    "text": "Jobs are retrying",
+                    "text": "Alerts",
                     "level": "h3",
                     "link": null
                   },
@@ -833,10 +1144,10 @@
                   }
                 },
                 {
-                  "id": "uc55125",
+                  "id": "ucprocessesm41",
                   "type": "paragraph",
                   "props": {
-                    "text": "If the same job fails repeatedly, inspect the exception first. More workers can multiply the same failure.",
+                    "text": "Give your team a shared view of current warnings and past incidents across the services you run.",
                     "link": null
                   },
                   "style": {
@@ -863,12 +1174,12 @@
                   }
                 },
                 {
-                  "id": "uc55126",
+                  "id": "ucprocessesm42",
                   "type": "button",
                   "props": {
-                    "label": "Logs →",
+                    "label": "Explore Alerts →",
                     "action": "url",
-                    "url": "/upentra-logs",
+                    "url": "/upentra-alerts",
                     "targetStepId": null,
                     "targetBlockId": null,
                     "newTab": false,
@@ -910,895 +1221,6 @@
       "settings": {
         "anchor": "example-processes"
       }
-    },
-    {
-      "id": "uc7217",
-      "name": "Practical guide",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#f2f9f7"
-        },
-        "padding": {
-          "desktop": {
-            "top": "84px",
-            "bottom": "84px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc7211",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            },
-            "padding": {
-              "desktop": {
-                "bottom": "32px"
-              }
-            }
-          },
-          "columns": [
-            {
-              "id": "uc7212",
-              "span": {
-                "desktop": 12,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc7208",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "PRACTICAL GUIDE",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "fontSize": {
-                      "desktop": "13px",
-                      "tablet": "13px",
-                      "mobile": "13px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7209",
-                  "type": "heading",
-                  "props": {
-                    "text": "Choose how a task should run",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "37px",
-                      "tablet": "37px",
-                      "mobile": "34px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7210",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "A scheduled report, a queued email and a WebSocket connection each need a different process lifecycle.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "uc7213",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "22px",
-              "mobile": "16px"
-            },
-            "alignItems": {
-              "desktop": "stretch"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc7214",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                },
-                "padding": {
-                  "desktop": {
-                    "top": "28px",
-                    "left": "26px",
-                    "right": "26px",
-                    "bottom": "30px"
-                  }
-                },
-                "backgroundColor": {
-                  "desktop": "#ffffff"
-                },
-                "borderRadius": {
-                  "desktop": "16px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc7199",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "01",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "fontSize": {
-                      "desktop": "14px",
-                      "tablet": "14px",
-                      "mobile": "14px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7200",
-                  "type": "heading",
-                  "props": {
-                    "text": "Recurring tasks",
-                    "level": "h3",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "24px",
-                      "tablet": "24px",
-                      "mobile": "24px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7201",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Use an app’s Cron tab for work that begins on a schedule, such as generating a report every morning.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc7215",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                },
-                "padding": {
-                  "desktop": {
-                    "top": "28px",
-                    "left": "26px",
-                    "right": "26px",
-                    "bottom": "30px"
-                  }
-                },
-                "backgroundColor": {
-                  "desktop": "#ffffff"
-                },
-                "borderRadius": {
-                  "desktop": "16px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc7202",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "02",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "fontSize": {
-                      "desktop": "14px",
-                      "tablet": "14px",
-                      "mobile": "14px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7203",
-                  "type": "heading",
-                  "props": {
-                    "text": "Queue workers",
-                    "level": "h3",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "24px",
-                      "tablet": "24px",
-                      "mobile": "24px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7204",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Keep a worker available for jobs that arrive throughout the day. Review process counts and worker logs if a queue starts to grow.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc7216",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                },
-                "padding": {
-                  "desktop": {
-                    "top": "28px",
-                    "left": "26px",
-                    "right": "26px",
-                    "bottom": "30px"
-                  }
-                },
-                "backgroundColor": {
-                  "desktop": "#ffffff"
-                },
-                "borderRadius": {
-                  "desktop": "16px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc7205",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "03",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "fontSize": {
-                      "desktop": "14px",
-                      "tablet": "14px",
-                      "mobile": "14px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7206",
-                  "type": "heading",
-                  "props": {
-                    "text": "Long-running services",
-                    "level": "h3",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "24px",
-                      "tablet": "24px",
-                      "mobile": "24px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7207",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Track Horizon, Reverb and custom daemons in Processes. Check their Supervisor state after a deployment to confirm they resumed.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {
-        "anchor": "guide"
-      }
-    },
-    {
-      "id": "uc23231",
-      "name": "Investigate a restart loop",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#ffffff"
-        },
-        "padding": {
-          "desktop": {
-            "top": "56px",
-            "bottom": "56px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc23228",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc23229",
-              "span": {
-                "desktop": 8,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23225",
-                  "type": "heading",
-                  "props": {
-                    "text": "Investigate a restart loop",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "30px",
-                      "tablet": "30px",
-                      "mobile": "30px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc23226",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Repeated restarts can hide an invalid working directory or a missing configuration value. Review the earliest error before retrying.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc23230",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23227",
-                  "type": "button",
-                  "props": {
-                    "label": "Find worker output →",
-                    "action": "url",
-                    "url": "/upentra-logs",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
-    },
-    {
-      "id": "uc388",
-      "name": "Next feature",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#f2f9f7"
-        },
-        "padding": {
-          "desktop": {
-            "top": "96px",
-            "bottom": "96px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "48px",
-            "bottom": "48px",
-            "left": "18px",
-            "right": "18px"
-          },
-          "tablet": {
-            "top": "67px",
-            "bottom": "67px",
-            "left": "5%",
-            "right": "5%"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc385",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "40px",
-              "mobile": "12px",
-              "tablet": "24px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc386",
-              "span": {
-                "desktop": 8,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "22px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc383",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Next in the tour",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc387",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "22px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc384",
-                  "type": "button",
-                  "props": {
-                    "label": "Alerts  →",
-                    "action": "url",
-                    "url": "/upentra-alerts",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sections": [
     {
-      "id": "uc158",
+      "id": "ucappsm1",
       "name": "Applications",
       "width": "full",
       "sticky": false,
@@ -27,7 +27,7 @@
       },
       "rows": [
         {
-          "id": "uc155",
+          "id": "ucappsm2",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -48,7 +48,7 @@
           },
           "columns": [
             {
-              "id": "uc156",
+              "id": "ucappsm3",
               "span": {
                 "desktop": 12,
                 "tablet": 12,
@@ -61,7 +61,7 @@
               },
               "blocks": [
                 {
-                  "id": "uc150",
+                  "id": "ucappsm4",
                   "type": "paragraph",
                   "props": {
                     "text": "APPLICATIONS",
@@ -94,10 +94,10 @@
                   }
                 },
                 {
-                  "id": "uc151",
+                  "id": "ucappsm5",
                   "type": "heading",
                   "props": {
-                    "text": "Know what each hostname runs",
+                    "text": "All your applications at a glance",
                     "level": "h1",
                     "link": null
                   },
@@ -128,10 +128,10 @@
                   }
                 },
                 {
-                  "id": "uc152",
+                  "id": "ucappsm6",
                   "type": "paragraph",
                   "props": {
-                    "text": "The applications view connects a public URL to its repository and host. Start here when two environments look alike.",
+                    "text": "See your storefront, API and internal tools together, with a direct path from each public address to its source and server.",
                     "link": null
                   },
                   "style": {
@@ -159,80 +159,6 @@
                       "desktop": "center"
                     }
                   }
-                },
-                {
-                  "id": "uc153",
-                  "type": "button",
-                  "props": {
-                    "label": "View full screenshot  ↗",
-                    "action": "url",
-                    "url": "/extensions/themes/modrix/upentra/apps.jpg",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "#70ebcb"
-                    },
-                    "color": {
-                      "desktop": "#092c37"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    },
-                    "textAlign": {
-                      "desktop": "center"
-                    },
-                    "margin": {
-                      "desktop": {
-                        "left": "auto",
-                        "right": "auto"
-                      }
-                    }
-                  }
-                },
-                {
-                  "id": "uc154",
-                  "type": "image",
-                  "props": {
-                    "src": "/extensions/themes/modrix/upentra/apps.jpg",
-                    "alt": "UpentraCloud Applications screen with sample project data",
-                    "caption": null,
-                    "link": null,
-                    "loading": "eager",
-                    "objectFit": "contain"
-                  },
-                  "style": {
-                    "width": {
-                      "desktop": "100%"
-                    },
-                    "borderRadius": {
-                      "desktop": "12px"
-                    },
-                    "margin": {
-                      "desktop": {
-                        "top": "14px"
-                      }
-                    }
-                  }
                 }
               ]
             }
@@ -242,8 +168,8 @@
       "settings": {}
     },
     {
-      "id": "uc166",
-      "name": "How to use Applications",
+      "id": "ucappsm7",
+      "name": "One app, one clear identity",
       "width": "full",
       "sticky": false,
       "style": {
@@ -273,7 +199,7 @@
       },
       "rows": [
         {
-          "id": "uc163",
+          "id": "ucappsm8",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -296,9 +222,9 @@
           },
           "columns": [
             {
-              "id": "uc164",
+              "id": "ucappsm9",
               "span": {
-                "desktop": 6,
+                "desktop": 5,
                 "tablet": 12,
                 "mobile": 12
               },
@@ -309,10 +235,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc159",
+                  "id": "ucappsm10",
                   "type": "heading",
                   "props": {
-                    "text": "Identify the source",
+                    "text": "One app, one clear identity",
                     "level": "h2",
                     "link": null
                   },
@@ -340,10 +266,10 @@
                   }
                 },
                 {
-                  "id": "uc160",
+                  "id": "ucappsm11",
                   "type": "paragraph",
                   "props": {
-                    "text": "Check the repository owner and branch before making a change to the storefront.",
+                    "text": "Two environments can look identical in a browser. UpentraCloud pairs each hostname with its repository, branch and host so the team knows exactly which version a client is reviewing.",
                     "link": null
                   },
                   "style": {
@@ -366,15 +292,55 @@
                       "desktop": "18px",
                       "tablet": "18px",
                       "mobile": "18px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucappsm12",
+                  "type": "button",
+                  "props": {
+                    "label": "View applications dashboard ↗",
+                    "action": "url",
+                    "url": "/extensions/themes/modrix/upentra/apps.jpg",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": true,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
                     }
                   }
                 }
               ]
             },
             {
-              "id": "uc165",
+              "id": "ucappsm13",
               "span": {
-                "desktop": 6,
+                "desktop": 7,
                 "tablet": 12,
                 "mobile": 12
               },
@@ -385,63 +351,22 @@
               },
               "blocks": [
                 {
-                  "id": "uc161",
-                  "type": "heading",
+                  "id": "ucappsm14",
+                  "type": "image",
                   "props": {
-                    "text": "Trace the host",
-                    "level": "h2",
-                    "link": null
+                    "src": "/extensions/themes/modrix/upentra/apps.jpg",
+                    "alt": "UpentraCloud Applications screen with sample project data",
+                    "caption": null,
+                    "link": null,
+                    "loading": "eager",
+                    "objectFit": "contain"
                   },
                   "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
+                    "width": {
+                      "desktop": "100%"
                     },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "29px",
-                      "tablet": "29px",
-                      "mobile": "29px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc162",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Use the server column to see which other services could be affected by maintenance.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "18px",
-                      "tablet": "18px",
-                      "mobile": "18px"
+                    "borderRadius": {
+                      "desktop": "12px"
                     }
                   }
                 }
@@ -450,21 +375,23 @@
           ]
         }
       ],
-      "settings": {}
+      "settings": {
+        "anchor": "showcase-apps"
+      }
     },
     {
-      "id": "uc55045",
-      "name": "One repository, two environments",
+      "id": "ucappsm15",
+      "name": "A home for every kind of project",
       "width": "full",
       "sticky": false,
       "style": {
         "backgroundColor": {
-          "desktop": "#092c37"
+          "desktop": "#f2f9f7"
         },
         "padding": {
           "desktop": {
-            "top": "72px",
-            "bottom": "72px",
+            "top": "84px",
+            "bottom": "84px",
             "left": "5%",
             "right": "5%"
           },
@@ -478,7 +405,7 @@
       },
       "rows": [
         {
-          "id": "uc55043",
+          "id": "ucappsm16",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -504,7 +431,7 @@
           },
           "columns": [
             {
-              "id": "uc55044",
+              "id": "ucappsm17",
               "span": {
                 "desktop": 12,
                 "tablet": 12,
@@ -517,10 +444,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55040",
+                  "id": "ucappsm18",
                   "type": "paragraph",
                   "props": {
-                    "text": "ENVIRONMENT GUIDE",
+                    "text": "APPLICATIONS",
                     "link": null
                   },
                   "style": {
@@ -537,7 +464,7 @@
                       "desktop": "0.06em"
                     },
                     "color": {
-                      "desktop": "#70ebcb"
+                      "desktop": "var(--upentra-action, #056555)"
                     },
                     "fontSize": {
                       "desktop": "13px",
@@ -547,10 +474,10 @@
                   }
                 },
                 {
-                  "id": "uc55041",
+                  "id": "ucappsm19",
                   "type": "heading",
                   "props": {
-                    "text": "One repository, two environments",
+                    "text": "A home for every kind of project",
                     "level": "h2",
                     "link": null
                   },
@@ -568,20 +495,134 @@
                       "desktop": "-0.035em"
                     },
                     "color": {
-                      "desktop": "#ffffff"
+                      "desktop": "#103532"
                     },
                     "fontSize": {
-                      "desktop": "36px",
-                      "tablet": "36px",
+                      "desktop": "37px",
+                      "tablet": "37px",
                       "mobile": "34px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ucappsm20",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "22px",
+              "mobile": "16px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "ucappsm21",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucappsm22",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Frontend",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
                     }
                   }
                 },
                 {
-                  "id": "uc55042",
+                  "id": "ucappsm23",
+                  "type": "heading",
+                  "props": {
+                    "text": "Sites customers see",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucappsm24",
                   "type": "paragraph",
                   "props": {
-                    "text": "Give staging and production separate application entries. Each can use the same codebase while keeping its own hostname, branch and configuration.",
+                    "text": "Static sites and JavaScript frontends sit beside the services that supply their data.",
                     "link": null
                   },
                   "style": {
@@ -598,21 +639,291 @@
                       "desktop": "0px"
                     },
                     "color": {
-                      "desktop": "#d2e6e3"
+                      "desktop": "#425f60"
                     },
                     "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ucappsm25",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucappsm26",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Backend",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucappsm27",
+                  "type": "heading",
+                  "props": {
+                    "text": "APIs and web apps",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucappsm28",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Laravel and Node.js applications keep their own runtime settings and release history, even when they share a server.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ucappsm29",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucappsm30",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Collaboration",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucappsm31",
+                  "type": "heading",
+                  "props": {
+                    "text": "A separate preview",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucappsm32",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "A dedicated staging entry gives reviewers a stable link while the production branch serves live traffic.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
                     }
                   }
                 }
               ]
             }
           ]
+        }
+      ],
+      "settings": {
+        "anchor": "guide"
+      }
+    },
+    {
+      "id": "ucappsm33",
+      "name": "Related features",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#092c37"
         },
+        "padding": {
+          "desktop": {
+            "top": "72px",
+            "bottom": "72px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
         {
-          "id": "uc55037",
+          "id": "ucappsm34",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -633,7 +944,7 @@
           },
           "columns": [
             {
-              "id": "uc55038",
+              "id": "ucappsm35",
               "span": {
                 "desktop": 6,
                 "tablet": 12,
@@ -666,10 +977,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55031",
+                  "id": "ucappsm36",
                   "type": "heading",
                   "props": {
-                    "text": "Staging",
+                    "text": "Deployments",
                     "level": "h3",
                     "link": null
                   },
@@ -697,10 +1008,10 @@
                   }
                 },
                 {
-                  "id": "uc55032",
+                  "id": "ucappsm37",
                   "type": "paragraph",
                   "props": {
-                    "text": "Point a preview hostname at the test branch. Use sample data and check the release before merging it into the production branch.",
+                    "text": "See the source, build output and result of each release. When a change needs another look, the history is already there.",
                     "link": null
                   },
                   "style": {
@@ -727,12 +1038,12 @@
                   }
                 },
                 {
-                  "id": "uc55033",
+                  "id": "ucappsm38",
                   "type": "button",
                   "props": {
-                    "label": "Domains & SSL →",
+                    "label": "Explore Deployments →",
                     "action": "url",
-                    "url": "/upentra-domains",
+                    "url": "/upentra-deployments",
                     "targetStepId": null,
                     "targetBlockId": null,
                     "newTab": false,
@@ -769,7 +1080,7 @@
               ]
             },
             {
-              "id": "uc55039",
+              "id": "ucappsm39",
               "span": {
                 "desktop": 6,
                 "tablet": 12,
@@ -802,10 +1113,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55034",
+                  "id": "ucappsm40",
                   "type": "heading",
                   "props": {
-                    "text": "Production",
+                    "text": "Domains & SSL",
                     "level": "h3",
                     "link": null
                   },
@@ -833,10 +1144,10 @@
                   }
                 },
                 {
-                  "id": "uc55035",
+                  "id": "ucappsm41",
                   "type": "paragraph",
                   "props": {
-                    "text": "Confirm the approved commit on the main branch. After deployment, test a real visitor path and compare the release with staging.",
+                    "text": "Give your website, API and preview environments their own hostnames. Keep domain routing and HTTPS certificates together.",
                     "link": null
                   },
                   "style": {
@@ -863,12 +1174,12 @@
                   }
                 },
                 {
-                  "id": "uc55036",
+                  "id": "ucappsm42",
                   "type": "button",
                   "props": {
-                    "label": "Deployments →",
+                    "label": "Explore Domains & SSL →",
                     "action": "url",
-                    "url": "/upentra-deployments",
+                    "url": "/upentra-domains",
                     "targetStepId": null,
                     "targetBlockId": null,
                     "newTab": false,
@@ -910,895 +1221,6 @@
       "settings": {
         "anchor": "example-apps"
       }
-    },
-    {
-      "id": "uc7103",
-      "name": "Practical guide",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#f2f9f7"
-        },
-        "padding": {
-          "desktop": {
-            "top": "84px",
-            "bottom": "84px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc7097",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            },
-            "padding": {
-              "desktop": {
-                "bottom": "32px"
-              }
-            }
-          },
-          "columns": [
-            {
-              "id": "uc7098",
-              "span": {
-                "desktop": 12,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc7094",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "PRACTICAL GUIDE",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "fontSize": {
-                      "desktop": "13px",
-                      "tablet": "13px",
-                      "mobile": "13px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7095",
-                  "type": "heading",
-                  "props": {
-                    "text": "From repository to live URL",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "37px",
-                      "tablet": "37px",
-                      "mobile": "34px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7096",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "A storefront and its API can share a server while keeping different release branches and configuration.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "uc7099",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "22px",
-              "mobile": "16px"
-            },
-            "alignItems": {
-              "desktop": "stretch"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc7100",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                },
-                "padding": {
-                  "desktop": {
-                    "top": "28px",
-                    "left": "26px",
-                    "right": "26px",
-                    "bottom": "30px"
-                  }
-                },
-                "backgroundColor": {
-                  "desktop": "#ffffff"
-                },
-                "borderRadius": {
-                  "desktop": "16px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc7085",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "01",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "fontSize": {
-                      "desktop": "14px",
-                      "tablet": "14px",
-                      "mobile": "14px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7086",
-                  "type": "heading",
-                  "props": {
-                    "text": "Choose the source",
-                    "level": "h3",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "24px",
-                      "tablet": "24px",
-                      "mobile": "24px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7087",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Select a GitHub repository or paste a Git URL. Pick the branch that should supply this application’s releases.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc7101",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                },
-                "padding": {
-                  "desktop": {
-                    "top": "28px",
-                    "left": "26px",
-                    "right": "26px",
-                    "bottom": "30px"
-                  }
-                },
-                "backgroundColor": {
-                  "desktop": "#ffffff"
-                },
-                "borderRadius": {
-                  "desktop": "16px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc7088",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "02",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "fontSize": {
-                      "desktop": "14px",
-                      "tablet": "14px",
-                      "mobile": "14px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7089",
-                  "type": "heading",
-                  "props": {
-                    "text": "Confirm the runtime",
-                    "level": "h3",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "24px",
-                      "tablet": "24px",
-                      "mobile": "24px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7090",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Review the detected framework. Laravel, PHP, Node.js, static sites and Docker projects have different build and startup requirements.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc7102",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                },
-                "padding": {
-                  "desktop": {
-                    "top": "28px",
-                    "left": "26px",
-                    "right": "26px",
-                    "bottom": "30px"
-                  }
-                },
-                "backgroundColor": {
-                  "desktop": "#ffffff"
-                },
-                "borderRadius": {
-                  "desktop": "16px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc7091",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "03",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "fontSize": {
-                      "desktop": "14px",
-                      "tablet": "14px",
-                      "mobile": "14px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7092",
-                  "type": "heading",
-                  "props": {
-                    "text": "Test the public URL",
-                    "level": "h3",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "24px",
-                      "tablet": "24px",
-                      "mobile": "24px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7093",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "After deployment, run Check Live Now. Review the resolved address, HTTP response and elapsed time before announcing the launch.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {
-        "anchor": "guide"
-      }
-    },
-    {
-      "id": "uc23189",
-      "name": "Prepare the first build",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#ffffff"
-        },
-        "padding": {
-          "desktop": {
-            "top": "56px",
-            "bottom": "56px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc23186",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc23187",
-              "span": {
-                "desktop": 8,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23183",
-                  "type": "heading",
-                  "props": {
-                    "text": "Prepare the first build",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "30px",
-                      "tablet": "30px",
-                      "mobile": "30px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc23184",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Review environment values and the selected branch. Keep a record of the first working release so you can compare future builds against it.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc23188",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23185",
-                  "type": "button",
-                  "props": {
-                    "label": "Inspect releases →",
-                    "action": "url",
-                    "url": "/upentra-deployments",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
-    },
-    {
-      "id": "uc172",
-      "name": "Next feature",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#f2f9f7"
-        },
-        "padding": {
-          "desktop": {
-            "top": "96px",
-            "bottom": "96px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "48px",
-            "bottom": "48px",
-            "left": "18px",
-            "right": "18px"
-          },
-          "tablet": {
-            "top": "67px",
-            "bottom": "67px",
-            "left": "5%",
-            "right": "5%"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc169",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "40px",
-              "mobile": "12px",
-              "tablet": "24px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc170",
-              "span": {
-                "desktop": 8,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "22px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc167",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Next in the tour",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc171",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "22px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc168",
-                  "type": "button",
-                  "props": {
-                    "label": "Deployments  →",
-                    "action": "url",
-                    "url": "/upentra-deployments",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
     }
   ]
 }

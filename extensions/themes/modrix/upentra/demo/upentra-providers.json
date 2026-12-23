@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sections": [
     {
-      "id": "uc23047",
+      "id": "ucprovidersm1",
       "name": "Cloud providers",
       "width": "full",
       "sticky": false,
@@ -27,7 +27,7 @@
       },
       "rows": [
         {
-          "id": "uc23045",
+          "id": "ucprovidersm2",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -48,7 +48,7 @@
           },
           "columns": [
             {
-              "id": "uc23046",
+              "id": "ucprovidersm3",
               "span": {
                 "desktop": 12,
                 "tablet": 12,
@@ -61,7 +61,7 @@
               },
               "blocks": [
                 {
-                  "id": "uc23042",
+                  "id": "ucprovidersm4",
                   "type": "paragraph",
                   "props": {
                     "text": "CLOUD PROVIDERS",
@@ -94,10 +94,10 @@
                   }
                 },
                 {
-                  "id": "uc23043",
+                  "id": "ucprovidersm5",
                   "type": "heading",
                   "props": {
-                    "text": "Match a provider to your project.",
+                    "text": "Keep the cloud account you know",
                     "level": "h1",
                     "link": null
                   },
@@ -128,10 +128,10 @@
                   }
                 },
                 {
-                  "id": "uc23044",
+                  "id": "ucprovidersm6",
                   "type": "paragraph",
                   "props": {
-                    "text": "Choose an integration for a new instance or keep your existing VPS. Your account determines which regions and sizes appear.",
+                    "text": "Run projects across providers while your team works in one familiar dashboard. Your existing provider relationship stays yours.",
                     "link": null
                   },
                   "style": {
@@ -168,8 +168,220 @@
       "settings": {}
     },
     {
-      "id": "uc7041",
-      "name": "Supported providers",
+      "id": "ucprovidersm7",
+      "name": "A choice for every project",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#ffffff"
+        },
+        "padding": {
+          "desktop": {
+            "top": "114px",
+            "bottom": "114px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "57px",
+            "bottom": "57px",
+            "left": "18px",
+            "right": "18px"
+          },
+          "tablet": {
+            "top": "80px",
+            "bottom": "80px",
+            "left": "5%",
+            "right": "5%"
+          }
+        }
+      },
+      "rows": [
+        {
+          "id": "ucprovidersm8",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "40px",
+              "mobile": "12px",
+              "tablet": "24px"
+            },
+            "alignItems": {
+              "desktop": "center"
+            }
+          },
+          "columns": [
+            {
+              "id": "ucprovidersm9",
+              "span": {
+                "desktop": 5,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucprovidersm10",
+                  "type": "heading",
+                  "props": {
+                    "text": "A choice for every project",
+                    "level": "h2",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "29px",
+                      "tablet": "29px",
+                      "mobile": "29px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucprovidersm11",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "An agency can host one client in a dedicated cloud account and another on a managed machine. The server list brings them together with the host, location and status of each machine.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "18px",
+                      "tablet": "18px",
+                      "mobile": "18px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucprovidersm12",
+                  "type": "button",
+                  "props": {
+                    "label": "View servers dashboard ↗",
+                    "action": "url",
+                    "url": "/extensions/themes/modrix/upentra/servers.jpg",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": true,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ucprovidersm13",
+              "span": {
+                "desktop": 7,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "22px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucprovidersm14",
+                  "type": "image",
+                  "props": {
+                    "src": "/extensions/themes/modrix/upentra/servers.jpg",
+                    "alt": "UpentraCloud Servers screen with sample project data",
+                    "caption": null,
+                    "link": null,
+                    "loading": "eager",
+                    "objectFit": "contain"
+                  },
+                  "style": {
+                    "width": {
+                      "desktop": "100%"
+                    },
+                    "borderRadius": {
+                      "desktop": "12px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "settings": {
+        "anchor": "showcase-providers"
+      }
+    },
+    {
+      "id": "ucprovidersm15",
+      "name": "Cloud providers you can connect",
       "width": "full",
       "sticky": false,
       "style": {
@@ -193,7 +405,7 @@
       },
       "rows": [
         {
-          "id": "uc7035",
+          "id": "ucprovidersm16",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -219,7 +431,7 @@
           },
           "columns": [
             {
-              "id": "uc7036",
+              "id": "ucprovidersm17",
               "span": {
                 "desktop": 12,
                 "tablet": 12,
@@ -232,10 +444,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc7032",
+                  "id": "ucprovidersm18",
                   "type": "paragraph",
                   "props": {
-                    "text": "SUPPORTED PROVIDERS",
+                    "text": "CLOUD PROVIDERS",
                     "link": null
                   },
                   "style": {
@@ -262,10 +474,10 @@
                   }
                 },
                 {
-                  "id": "uc7033",
+                  "id": "ucprovidersm19",
                   "type": "heading",
                   "props": {
-                    "text": "Keep your cloud account",
+                    "text": "Cloud providers you can connect",
                     "level": "h2",
                     "link": null
                   },
@@ -291,43 +503,13 @@
                       "mobile": "34px"
                     }
                   }
-                },
-                {
-                  "id": "uc7034",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "These integrations let you provision a new machine directly. For another host, use the existing server option with a compatible Ubuntu machine.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
                 }
               ]
             }
           ]
         },
         {
-          "id": "uc7037",
+          "id": "ucprovidersm20",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -349,7 +531,7 @@
           },
           "columns": [
             {
-              "id": "uc7038",
+              "id": "ucprovidersm21",
               "span": {
                 "desktop": 4,
                 "tablet": 12,
@@ -376,7 +558,7 @@
               },
               "blocks": [
                 {
-                  "id": "uc7023",
+                  "id": "ucprovidersm22",
                   "type": "image",
                   "props": {
                     "src": "/extensions/themes/modrix/upentra/digitalocean.png",
@@ -399,7 +581,7 @@
                   }
                 },
                 {
-                  "id": "uc7024",
+                  "id": "ucprovidersm23",
                   "type": "heading",
                   "props": {
                     "text": "DigitalOcean",
@@ -430,10 +612,10 @@
                   }
                 },
                 {
-                  "id": "uc7025",
+                  "id": "ucprovidersm24",
                   "type": "paragraph",
                   "props": {
-                    "text": "Create a Droplet in your team’s account. Choose a region near your customers and a size that fits the app.",
+                    "text": "Launch a Droplet in a region close to your customers and keep the infrastructure charges on your DigitalOcean account.",
                     "link": null
                   },
                   "style": {
@@ -462,7 +644,7 @@
               ]
             },
             {
-              "id": "uc7039",
+              "id": "ucprovidersm25",
               "span": {
                 "desktop": 4,
                 "tablet": 12,
@@ -489,7 +671,7 @@
               },
               "blocks": [
                 {
-                  "id": "uc7026",
+                  "id": "ucprovidersm26",
                   "type": "image",
                   "props": {
                     "src": "/extensions/themes/modrix/upentra/hetzner.png",
@@ -512,7 +694,7 @@
                   }
                 },
                 {
-                  "id": "uc7027",
+                  "id": "ucprovidersm27",
                   "type": "heading",
                   "props": {
                     "text": "Hetzner Cloud",
@@ -543,10 +725,10 @@
                   }
                 },
                 {
-                  "id": "uc7028",
+                  "id": "ucprovidersm28",
                   "type": "paragraph",
                   "props": {
-                    "text": "Connect a Hetzner Cloud project and select a server type and location from the available catalog.",
+                    "text": "Keep infrastructure grouped in your Hetzner Cloud project while your developers manage sites and releases in UpentraCloud.",
                     "link": null
                   },
                   "style": {
@@ -575,7 +757,7 @@
               ]
             },
             {
-              "id": "uc7040",
+              "id": "ucprovidersm29",
               "span": {
                 "desktop": 4,
                 "tablet": 12,
@@ -602,7 +784,7 @@
               },
               "blocks": [
                 {
-                  "id": "uc7029",
+                  "id": "ucprovidersm30",
                   "type": "image",
                   "props": {
                     "src": "/extensions/themes/modrix/upentra/contabo.png",
@@ -625,7 +807,7 @@
                   }
                 },
                 {
-                  "id": "uc7030",
+                  "id": "ucprovidersm31",
                   "type": "heading",
                   "props": {
                     "text": "Contabo",
@@ -656,10 +838,10 @@
                   }
                 },
                 {
-                  "id": "uc7031",
+                  "id": "ucprovidersm32",
                   "type": "paragraph",
                   "props": {
-                    "text": "Choose a VPS from the configured monthly plans. Allow extra time for the provider to assign its first IP address.",
+                    "text": "Choose an available VPS plan from the Contabo catalog for projects that need a predictable monthly hosting cost.",
                     "link": null
                   },
                   "style": {
@@ -695,8 +877,8 @@
       }
     },
     {
-      "id": "uc55195",
-      "name": "Size a server for launch day",
+      "id": "ucprovidersm33",
+      "name": "Related features",
       "width": "full",
       "sticky": false,
       "style": {
@@ -720,141 +902,7 @@
       },
       "rows": [
         {
-          "id": "uc55193",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            },
-            "padding": {
-              "desktop": {
-                "bottom": "32px"
-              }
-            }
-          },
-          "columns": [
-            {
-              "id": "uc55194",
-              "span": {
-                "desktop": 12,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc55190",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "CAPACITY PLANNING",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "#70ebcb"
-                    },
-                    "fontSize": {
-                      "desktop": "13px",
-                      "tablet": "13px",
-                      "mobile": "13px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc55191",
-                  "type": "heading",
-                  "props": {
-                    "text": "Size a server for launch day",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "fontSize": {
-                      "desktop": "36px",
-                      "tablet": "36px",
-                      "mobile": "34px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc55192",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "A demo store may be quiet most of the week but busy during imports. Consider what runs at the same time before selecting a size.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#d2e6e3"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "uc55187",
+          "id": "ucprovidersm34",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -875,7 +923,7 @@
           },
           "columns": [
             {
-              "id": "uc55188",
+              "id": "ucprovidersm35",
               "span": {
                 "desktop": 6,
                 "tablet": 12,
@@ -908,10 +956,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55181",
+                  "id": "ucprovidersm36",
                   "type": "heading",
                   "props": {
-                    "text": "Estimate the baseline",
+                    "text": "Server setup options",
                     "level": "h3",
                     "link": null
                   },
@@ -939,10 +987,10 @@
                   }
                 },
                 {
-                  "id": "uc55182",
+                  "id": "ucprovidersm37",
                   "type": "paragraph",
                   "props": {
-                    "text": "Start with the template’s minimum RAM. Leave room for the operating system and any database sharing the machine.",
+                    "text": "Launch a managed server, use the cloud account your team already pays for or bring a compatible VPS.",
                     "link": null
                   },
                   "style": {
@@ -969,12 +1017,12 @@
                   }
                 },
                 {
-                  "id": "uc55183",
+                  "id": "ucprovidersm38",
                   "type": "button",
                   "props": {
-                    "label": "Marketplace →",
+                    "label": "Explore Server setup options →",
                     "action": "url",
-                    "url": "/upentra-marketplace",
+                    "url": "/upentra-server-options",
                     "targetStepId": null,
                     "targetBlockId": null,
                     "newTab": false,
@@ -1011,7 +1059,7 @@
               ]
             },
             {
-              "id": "uc55189",
+              "id": "ucprovidersm39",
               "span": {
                 "desktop": 6,
                 "tablet": 12,
@@ -1044,10 +1092,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55184",
+                  "id": "ucprovidersm40",
                   "type": "heading",
                   "props": {
-                    "text": "Allow for peaks",
+                    "text": "Servers",
                     "level": "h3",
                     "link": null
                   },
@@ -1075,10 +1123,10 @@
                   }
                 },
                 {
-                  "id": "uc55185",
+                  "id": "ucprovidersm41",
                   "type": "paragraph",
                   "props": {
-                    "text": "Imports, builds and queue workers can overlap. Review process activity during a representative workload before committing to a larger instance.",
+                    "text": "See where every project runs, from a staging server for your next release to the production hosts your customers rely on.",
                     "link": null
                   },
                   "style": {
@@ -1105,12 +1153,12 @@
                   }
                 },
                 {
-                  "id": "uc55186",
+                  "id": "ucprovidersm42",
                   "type": "button",
                   "props": {
-                    "label": "Processes →",
+                    "label": "Explore Servers →",
                     "action": "url",
-                    "url": "/upentra-processes",
+                    "url": "/upentra-servers",
                     "targetStepId": null,
                     "targetBlockId": null,
                     "newTab": false,
@@ -1152,370 +1200,6 @@
       "settings": {
         "anchor": "example-providers"
       }
-    },
-    {
-      "id": "uc23034",
-      "name": "Choose a region first",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#ffffff"
-        },
-        "padding": {
-          "desktop": {
-            "top": "56px",
-            "bottom": "56px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc23031",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc23032",
-              "span": {
-                "desktop": 8,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23028",
-                  "type": "heading",
-                  "props": {
-                    "text": "Choose a region first",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "30px",
-                      "tablet": "30px",
-                      "mobile": "30px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc23029",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Locate the application near its users and its database. Check which sizes are available there, then allow memory for both your app and its background jobs.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc23033",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23030",
-                  "type": "button",
-                  "props": {
-                    "label": "Review the server list →",
-                    "action": "url",
-                    "url": "/upentra-servers",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
-    },
-    {
-      "id": "uc23041",
-      "name": "Using another host?",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "var(--upentra-panel, #e4f7f1)"
-        },
-        "padding": {
-          "desktop": {
-            "top": "56px",
-            "bottom": "56px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc23038",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc23039",
-              "span": {
-                "desktop": 8,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23035",
-                  "type": "heading",
-                  "props": {
-                    "text": "Using another host?",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "30px",
-                      "tablet": "30px",
-                      "mobile": "30px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc23036",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "A compatible VPS can join as an existing server. You retain provider-side tasks such as billing, resizing and network configuration.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc23040",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23037",
-                  "type": "button",
-                  "props": {
-                    "label": "Compare setup options →",
-                    "action": "url",
-                    "url": "/upentra-server-options",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
     }
   ]
 }

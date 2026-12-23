@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "sections": [
     {
-      "id": "uc302",
+      "id": "ucbackupsm1",
       "name": "Backups",
       "width": "full",
       "sticky": false,
@@ -27,7 +27,7 @@
       },
       "rows": [
         {
-          "id": "uc299",
+          "id": "ucbackupsm2",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -48,7 +48,7 @@
           },
           "columns": [
             {
-              "id": "uc300",
+              "id": "ucbackupsm3",
               "span": {
                 "desktop": 12,
                 "tablet": 12,
@@ -61,7 +61,7 @@
               },
               "blocks": [
                 {
-                  "id": "uc294",
+                  "id": "ucbackupsm4",
                   "type": "paragraph",
                   "props": {
                     "text": "BACKUPS",
@@ -94,10 +94,10 @@
                   }
                 },
                 {
-                  "id": "uc295",
+                  "id": "ucbackupsm5",
                   "type": "heading",
                   "props": {
-                    "text": "Plan a restore before you need it",
+                    "text": "A way back when data changes",
                     "level": "h1",
                     "link": null
                   },
@@ -128,10 +128,10 @@
                   }
                 },
                 {
-                  "id": "uc296",
+                  "id": "ucbackupsm6",
                   "type": "paragraph",
                   "props": {
-                    "text": "Choose the scope of a backup according to what you might need to recover, from a single database to a complete machine.",
+                    "text": "Schedule database backups and see the recovery points available to your team before your next big release.",
                     "link": null
                   },
                   "style": {
@@ -159,80 +159,6 @@
                       "desktop": "center"
                     }
                   }
-                },
-                {
-                  "id": "uc297",
-                  "type": "button",
-                  "props": {
-                    "label": "View full screenshot  ↗",
-                    "action": "url",
-                    "url": "/extensions/themes/modrix/upentra/backups.jpg",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "#70ebcb"
-                    },
-                    "color": {
-                      "desktop": "#092c37"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    },
-                    "textAlign": {
-                      "desktop": "center"
-                    },
-                    "margin": {
-                      "desktop": {
-                        "left": "auto",
-                        "right": "auto"
-                      }
-                    }
-                  }
-                },
-                {
-                  "id": "uc298",
-                  "type": "image",
-                  "props": {
-                    "src": "/extensions/themes/modrix/upentra/backups.jpg",
-                    "alt": "UpentraCloud Backups screen with sample project data",
-                    "caption": null,
-                    "link": null,
-                    "loading": "eager",
-                    "objectFit": "contain"
-                  },
-                  "style": {
-                    "width": {
-                      "desktop": "100%"
-                    },
-                    "borderRadius": {
-                      "desktop": "12px"
-                    },
-                    "margin": {
-                      "desktop": {
-                        "top": "14px"
-                      }
-                    }
-                  }
                 }
               ]
             }
@@ -242,8 +168,8 @@
       "settings": {}
     },
     {
-      "id": "uc310",
-      "name": "How to use Backups",
+      "id": "ucbackupsm7",
+      "name": "Yesterday’s work is worth keeping",
       "width": "full",
       "sticky": false,
       "style": {
@@ -273,7 +199,7 @@
       },
       "rows": [
         {
-          "id": "uc307",
+          "id": "ucbackupsm8",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -296,9 +222,9 @@
           },
           "columns": [
             {
-              "id": "uc308",
+              "id": "ucbackupsm9",
               "span": {
-                "desktop": 6,
+                "desktop": 5,
                 "tablet": 12,
                 "mobile": 12
               },
@@ -309,10 +235,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc303",
+                  "id": "ucbackupsm10",
                   "type": "heading",
                   "props": {
-                    "text": "Set the destination",
+                    "text": "Yesterday’s work is worth keeping",
                     "level": "h2",
                     "link": null
                   },
@@ -340,10 +266,10 @@
                   }
                 },
                 {
-                  "id": "uc304",
+                  "id": "ucbackupsm11",
                   "type": "paragraph",
                   "props": {
-                    "text": "Pick a storage destination and check the last successful run against the schedule.",
+                    "text": "A product import can change thousands of records in seconds. A dated backup history gives your team a way to locate a copy from before the import and weigh the impact of restoring it.",
                     "link": null
                   },
                   "style": {
@@ -366,15 +292,55 @@
                       "desktop": "18px",
                       "tablet": "18px",
                       "mobile": "18px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucbackupsm12",
+                  "type": "button",
+                  "props": {
+                    "label": "View backups dashboard ↗",
+                    "action": "url",
+                    "url": "/extensions/themes/modrix/upentra/backups.jpg",
+                    "targetStepId": null,
+                    "targetBlockId": null,
+                    "newTab": true,
+                    "fullWidth": false,
+                    "size": "md",
+                    "variant": "primary"
+                  },
+                  "style": {
+                    "backgroundColor": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "color": {
+                      "desktop": "#ffffff"
+                    },
+                    "borderRadius": {
+                      "desktop": "9px"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "fontSize": {
+                      "desktop": "15px"
+                    },
+                    "padding": {
+                      "desktop": {
+                        "top": "12px",
+                        "bottom": "12px",
+                        "left": "18px",
+                        "right": "18px"
+                      }
                     }
                   }
                 }
               ]
             },
             {
-              "id": "uc309",
+              "id": "ucbackupsm13",
               "span": {
-                "desktop": 6,
+                "desktop": 7,
                 "tablet": 12,
                 "mobile": 12
               },
@@ -385,63 +351,22 @@
               },
               "blocks": [
                 {
-                  "id": "uc305",
-                  "type": "heading",
+                  "id": "ucbackupsm14",
+                  "type": "image",
                   "props": {
-                    "text": "Decide what to retain",
-                    "level": "h2",
-                    "link": null
+                    "src": "/extensions/themes/modrix/upentra/backups.jpg",
+                    "alt": "UpentraCloud Backups screen with sample project data",
+                    "caption": null,
+                    "link": null,
+                    "loading": "eager",
+                    "objectFit": "contain"
                   },
                   "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
+                    "width": {
+                      "desktop": "100%"
                     },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "29px",
-                      "tablet": "29px",
-                      "mobile": "29px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc306",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Keep enough history to recover from a late discovery while staying within your plan’s retention limit.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "18px",
-                      "tablet": "18px",
-                      "mobile": "18px"
+                    "borderRadius": {
+                      "desktop": "12px"
                     }
                   }
                 }
@@ -450,21 +375,23 @@
           ]
         }
       ],
-      "settings": {}
+      "settings": {
+        "anchor": "showcase-backups"
+      }
     },
     {
-      "id": "uc55105",
-      "name": "Which copy should you restore?",
+      "id": "ucbackupsm15",
+      "name": "Protection for everyday changes",
       "width": "full",
       "sticky": false,
       "style": {
         "backgroundColor": {
-          "desktop": "#092c37"
+          "desktop": "#f2f9f7"
         },
         "padding": {
           "desktop": {
-            "top": "72px",
-            "bottom": "72px",
+            "top": "84px",
+            "bottom": "84px",
             "left": "5%",
             "right": "5%"
           },
@@ -478,7 +405,7 @@
       },
       "rows": [
         {
-          "id": "uc55103",
+          "id": "ucbackupsm16",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -504,7 +431,7 @@
           },
           "columns": [
             {
-              "id": "uc55104",
+              "id": "ucbackupsm17",
               "span": {
                 "desktop": 12,
                 "tablet": 12,
@@ -517,10 +444,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55100",
+                  "id": "ucbackupsm18",
                   "type": "paragraph",
                   "props": {
-                    "text": "RECOVERY EXAMPLE",
+                    "text": "BACKUPS",
                     "link": null
                   },
                   "style": {
@@ -537,7 +464,7 @@
                       "desktop": "0.06em"
                     },
                     "color": {
-                      "desktop": "#70ebcb"
+                      "desktop": "var(--upentra-action, #056555)"
                     },
                     "fontSize": {
                       "desktop": "13px",
@@ -547,10 +474,10 @@
                   }
                 },
                 {
-                  "id": "uc55101",
+                  "id": "ucbackupsm19",
                   "type": "heading",
                   "props": {
-                    "text": "Which copy should you restore?",
+                    "text": "Protection for everyday changes",
                     "level": "h2",
                     "link": null
                   },
@@ -568,20 +495,134 @@
                       "desktop": "-0.035em"
                     },
                     "color": {
-                      "desktop": "#ffffff"
+                      "desktop": "#103532"
                     },
                     "fontSize": {
-                      "desktop": "36px",
-                      "tablet": "36px",
+                      "desktop": "37px",
+                      "tablet": "37px",
                       "mobile": "34px"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ucbackupsm20",
+          "stackBelow": "tablet",
+          "style": {
+            "maxWidth": {
+              "desktop": "1160px"
+            },
+            "margin": {
+              "desktop": {
+                "left": "auto",
+                "right": "auto"
+              }
+            },
+            "gap": {
+              "desktop": "22px",
+              "mobile": "16px"
+            },
+            "alignItems": {
+              "desktop": "stretch"
+            }
+          },
+          "columns": [
+            {
+              "id": "ucbackupsm21",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucbackupsm22",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Scheduling",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
                     }
                   }
                 },
                 {
-                  "id": "uc55102",
+                  "id": "ucbackupsm23",
+                  "type": "heading",
+                  "props": {
+                    "text": "A dependable routine",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucbackupsm24",
                   "type": "paragraph",
                   "props": {
-                    "text": "Suppose a product import at 14:00 overwrites prices. The latest backup may already contain the incorrect values.",
+                    "text": "Recurring backups keep data protection on the calendar even when the team is busy shipping features.",
                     "link": null
                   },
                   "style": {
@@ -598,21 +639,291 @@
                       "desktop": "0px"
                     },
                     "color": {
-                      "desktop": "#d2e6e3"
+                      "desktop": "#425f60"
                     },
                     "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ucbackupsm25",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucbackupsm26",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "History",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucbackupsm27",
+                  "type": "heading",
+                  "props": {
+                    "text": "A visible timeline",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucbackupsm28",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Timestamps help distinguish a recent copy from an older snapshot that predates a change.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ucbackupsm29",
+              "span": {
+                "desktop": 4,
+                "tablet": 12,
+                "mobile": 12
+              },
+              "style": {
+                "gap": {
+                  "desktop": "17px"
+                },
+                "padding": {
+                  "desktop": {
+                    "top": "28px",
+                    "left": "26px",
+                    "right": "26px",
+                    "bottom": "30px"
+                  }
+                },
+                "backgroundColor": {
+                  "desktop": "#ffffff"
+                },
+                "borderRadius": {
+                  "desktop": "16px"
+                }
+              },
+              "blocks": [
+                {
+                  "id": "ucbackupsm30",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Recovery",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "600"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0.06em"
+                    },
+                    "color": {
+                      "desktop": "var(--upentra-action, #056555)"
+                    },
+                    "fontSize": {
+                      "desktop": "14px",
+                      "tablet": "14px",
+                      "mobile": "14px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucbackupsm31",
+                  "type": "heading",
+                  "props": {
+                    "text": "Room to recover",
+                    "level": "h3",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "700"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.09"
+                    },
+                    "letterSpacing": {
+                      "desktop": "-0.035em"
+                    },
+                    "color": {
+                      "desktop": "#103532"
+                    },
+                    "fontSize": {
+                      "desktop": "24px",
+                      "tablet": "24px",
+                      "mobile": "24px"
+                    }
+                  }
+                },
+                {
+                  "id": "ucbackupsm32",
+                  "type": "paragraph",
+                  "props": {
+                    "text": "Available restore points give the team options when a migration or bulk update has an unexpected result.",
+                    "link": null
+                  },
+                  "style": {
+                    "fontFamily": {
+                      "desktop": "Inter, system-ui, sans-serif"
+                    },
+                    "fontWeight": {
+                      "desktop": "400"
+                    },
+                    "lineHeight": {
+                      "desktop": "1.55"
+                    },
+                    "letterSpacing": {
+                      "desktop": "0px"
+                    },
+                    "color": {
+                      "desktop": "#425f60"
+                    },
+                    "fontSize": {
+                      "desktop": "16px",
+                      "tablet": "16px",
+                      "mobile": "16px"
                     }
                   }
                 }
               ]
             }
           ]
+        }
+      ],
+      "settings": {
+        "anchor": "guide"
+      }
+    },
+    {
+      "id": "ucbackupsm33",
+      "name": "Related features",
+      "width": "full",
+      "sticky": false,
+      "style": {
+        "backgroundColor": {
+          "desktop": "#092c37"
         },
+        "padding": {
+          "desktop": {
+            "top": "72px",
+            "bottom": "72px",
+            "left": "5%",
+            "right": "5%"
+          },
+          "mobile": {
+            "top": "32px",
+            "bottom": "32px",
+            "left": "18px",
+            "right": "18px"
+          }
+        }
+      },
+      "rows": [
         {
-          "id": "uc55097",
+          "id": "ucbackupsm34",
           "stackBelow": "tablet",
           "style": {
             "maxWidth": {
@@ -633,7 +944,7 @@
           },
           "columns": [
             {
-              "id": "uc55098",
+              "id": "ucbackupsm35",
               "span": {
                 "desktop": 6,
                 "tablet": 12,
@@ -666,10 +977,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55091",
+                  "id": "ucbackupsm36",
                   "type": "heading",
                   "props": {
-                    "text": "Find the last good copy",
+                    "text": "Databases",
                     "level": "h3",
                     "link": null
                   },
@@ -697,10 +1008,10 @@
                   }
                 },
                 {
-                  "id": "uc55092",
+                  "id": "ucbackupsm37",
                   "type": "paragraph",
                   "props": {
-                    "text": "Use the import timestamp to identify a successful backup from before the change. Check which newer orders would be missing.",
+                    "text": "Manage databases and access alongside the sites they serve. Keep production records separate from staging experiments.",
                     "link": null
                   },
                   "style": {
@@ -727,12 +1038,12 @@
                   }
                 },
                 {
-                  "id": "uc55093",
+                  "id": "ucbackupsm38",
                   "type": "button",
                   "props": {
-                    "label": "Logs →",
+                    "label": "Explore Databases →",
                     "action": "url",
-                    "url": "/upentra-logs",
+                    "url": "/upentra-databases",
                     "targetStepId": null,
                     "targetBlockId": null,
                     "newTab": false,
@@ -769,7 +1080,7 @@
               ]
             },
             {
-              "id": "uc55099",
+              "id": "ucbackupsm39",
               "span": {
                 "desktop": 6,
                 "tablet": 12,
@@ -802,10 +1113,10 @@
               },
               "blocks": [
                 {
-                  "id": "uc55094",
+                  "id": "ucbackupsm40",
                   "type": "heading",
                   "props": {
-                    "text": "Rehearse the recovery",
+                    "text": "Deployments",
                     "level": "h3",
                     "link": null
                   },
@@ -833,10 +1144,10 @@
                   }
                 },
                 {
-                  "id": "uc55095",
+                  "id": "ucbackupsm41",
                   "type": "paragraph",
                   "props": {
-                    "text": "Restore into a separate environment first. Compare product prices and order totals before deciding what to recover.",
+                    "text": "See the source, build output and result of each release. When a change needs another look, the history is already there.",
                     "link": null
                   },
                   "style": {
@@ -863,12 +1174,12 @@
                   }
                 },
                 {
-                  "id": "uc55096",
+                  "id": "ucbackupsm42",
                   "type": "button",
                   "props": {
-                    "label": "Databases →",
+                    "label": "Explore Deployments →",
                     "action": "url",
-                    "url": "/upentra-databases",
+                    "url": "/upentra-deployments",
                     "targetStepId": null,
                     "targetBlockId": null,
                     "newTab": false,
@@ -910,895 +1221,6 @@
       "settings": {
         "anchor": "example-backups"
       }
-    },
-    {
-      "id": "uc7179",
-      "name": "Practical guide",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#f2f9f7"
-        },
-        "padding": {
-          "desktop": {
-            "top": "84px",
-            "bottom": "84px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc7173",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            },
-            "padding": {
-              "desktop": {
-                "bottom": "32px"
-              }
-            }
-          },
-          "columns": [
-            {
-              "id": "uc7174",
-              "span": {
-                "desktop": 12,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc7170",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "PRACTICAL GUIDE",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "fontSize": {
-                      "desktop": "13px",
-                      "tablet": "13px",
-                      "mobile": "13px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7171",
-                  "type": "heading",
-                  "props": {
-                    "text": "Build a recovery routine",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "37px",
-                      "tablet": "37px",
-                      "mobile": "34px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7172",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Decide how much recent work you could afford to lose. That interval guides how often you need a new copy.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "uc7175",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "22px",
-              "mobile": "16px"
-            },
-            "alignItems": {
-              "desktop": "stretch"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc7176",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                },
-                "padding": {
-                  "desktop": {
-                    "top": "28px",
-                    "left": "26px",
-                    "right": "26px",
-                    "bottom": "30px"
-                  }
-                },
-                "backgroundColor": {
-                  "desktop": "#ffffff"
-                },
-                "borderRadius": {
-                  "desktop": "16px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc7161",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "01",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "fontSize": {
-                      "desktop": "14px",
-                      "tablet": "14px",
-                      "mobile": "14px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7162",
-                  "type": "heading",
-                  "props": {
-                    "text": "Choose storage",
-                    "level": "h3",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "24px",
-                      "tablet": "24px",
-                      "mobile": "24px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7163",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Connect an S3-compatible destination and identify the bucket where the copies belong. Keep it separate from the machine being backed up.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc7177",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                },
-                "padding": {
-                  "desktop": {
-                    "top": "28px",
-                    "left": "26px",
-                    "right": "26px",
-                    "bottom": "30px"
-                  }
-                },
-                "backgroundColor": {
-                  "desktop": "#ffffff"
-                },
-                "borderRadius": {
-                  "desktop": "16px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc7164",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "02",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "fontSize": {
-                      "desktop": "14px",
-                      "tablet": "14px",
-                      "mobile": "14px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7165",
-                  "type": "heading",
-                  "props": {
-                    "text": "Select a frequency",
-                    "level": "h3",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "24px",
-                      "tablet": "24px",
-                      "mobile": "24px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7166",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Use daily schedules for slower changes or hourly database backups on eligible plans. Review the retention window for your project.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc7178",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                },
-                "padding": {
-                  "desktop": {
-                    "top": "28px",
-                    "left": "26px",
-                    "right": "26px",
-                    "bottom": "30px"
-                  }
-                },
-                "backgroundColor": {
-                  "desktop": "#ffffff"
-                },
-                "borderRadius": {
-                  "desktop": "16px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc7167",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "03",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0.06em"
-                    },
-                    "color": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "fontSize": {
-                      "desktop": "14px",
-                      "tablet": "14px",
-                      "mobile": "14px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7168",
-                  "type": "heading",
-                  "props": {
-                    "text": "Check the result",
-                    "level": "h3",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "24px",
-                      "tablet": "24px",
-                      "mobile": "24px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc7169",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Confirm the most recent run finished and rehearse recovery in a separate environment. A server snapshot covers a different scope from a database export.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {
-        "anchor": "guide"
-      }
-    },
-    {
-      "id": "uc23217",
-      "name": "Document a recovery test",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#ffffff"
-        },
-        "padding": {
-          "desktop": {
-            "top": "56px",
-            "bottom": "56px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "32px",
-            "bottom": "32px",
-            "left": "18px",
-            "right": "18px"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc23214",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "28px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc23215",
-              "span": {
-                "desktop": 8,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23211",
-                  "type": "heading",
-                  "props": {
-                    "text": "Document a recovery test",
-                    "level": "h2",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "700"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.09"
-                    },
-                    "letterSpacing": {
-                      "desktop": "-0.035em"
-                    },
-                    "color": {
-                      "desktop": "#103532"
-                    },
-                    "fontSize": {
-                      "desktop": "30px",
-                      "tablet": "30px",
-                      "mobile": "30px"
-                    }
-                  }
-                },
-                {
-                  "id": "uc23212",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Record the source, the restore time and the checks that proved the data was usable. Revisit the procedure after a schema change.",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "17px",
-                      "tablet": "17px",
-                      "mobile": "17px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc23216",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "17px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc23213",
-                  "type": "button",
-                  "props": {
-                    "label": "Check database connections →",
-                    "action": "url",
-                    "url": "/upentra-databases",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
-    },
-    {
-      "id": "uc316",
-      "name": "Next feature",
-      "width": "full",
-      "sticky": false,
-      "style": {
-        "backgroundColor": {
-          "desktop": "#f2f9f7"
-        },
-        "padding": {
-          "desktop": {
-            "top": "96px",
-            "bottom": "96px",
-            "left": "5%",
-            "right": "5%"
-          },
-          "mobile": {
-            "top": "48px",
-            "bottom": "48px",
-            "left": "18px",
-            "right": "18px"
-          },
-          "tablet": {
-            "top": "67px",
-            "bottom": "67px",
-            "left": "5%",
-            "right": "5%"
-          }
-        }
-      },
-      "rows": [
-        {
-          "id": "uc313",
-          "stackBelow": "tablet",
-          "style": {
-            "maxWidth": {
-              "desktop": "1160px"
-            },
-            "margin": {
-              "desktop": {
-                "left": "auto",
-                "right": "auto"
-              }
-            },
-            "gap": {
-              "desktop": "40px",
-              "mobile": "12px",
-              "tablet": "24px"
-            },
-            "alignItems": {
-              "desktop": "center"
-            }
-          },
-          "columns": [
-            {
-              "id": "uc314",
-              "span": {
-                "desktop": 8,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "22px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc311",
-                  "type": "paragraph",
-                  "props": {
-                    "text": "Next in the tour",
-                    "link": null
-                  },
-                  "style": {
-                    "fontFamily": {
-                      "desktop": "Inter, system-ui, sans-serif"
-                    },
-                    "fontWeight": {
-                      "desktop": "400"
-                    },
-                    "lineHeight": {
-                      "desktop": "1.55"
-                    },
-                    "letterSpacing": {
-                      "desktop": "0px"
-                    },
-                    "color": {
-                      "desktop": "#425f60"
-                    },
-                    "fontSize": {
-                      "desktop": "16px",
-                      "tablet": "16px",
-                      "mobile": "16px"
-                    }
-                  }
-                }
-              ]
-            },
-            {
-              "id": "uc315",
-              "span": {
-                "desktop": 4,
-                "tablet": 12,
-                "mobile": 12
-              },
-              "style": {
-                "gap": {
-                  "desktop": "22px"
-                }
-              },
-              "blocks": [
-                {
-                  "id": "uc312",
-                  "type": "button",
-                  "props": {
-                    "label": "Marketplace  →",
-                    "action": "url",
-                    "url": "/upentra-marketplace",
-                    "targetStepId": null,
-                    "targetBlockId": null,
-                    "newTab": false,
-                    "fullWidth": false,
-                    "size": "md",
-                    "variant": "primary"
-                  },
-                  "style": {
-                    "backgroundColor": {
-                      "desktop": "var(--upentra-action, #056555)"
-                    },
-                    "color": {
-                      "desktop": "#ffffff"
-                    },
-                    "borderRadius": {
-                      "desktop": "9px"
-                    },
-                    "fontWeight": {
-                      "desktop": "600"
-                    },
-                    "fontSize": {
-                      "desktop": "15px"
-                    },
-                    "padding": {
-                      "desktop": {
-                        "top": "12px",
-                        "bottom": "12px",
-                        "left": "18px",
-                        "right": "18px"
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "settings": {}
     }
   ]
 }
